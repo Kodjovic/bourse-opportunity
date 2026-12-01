@@ -59,11 +59,31 @@ Réponds uniquement en JSON valide avec cette structure :
   "content": "Le guide complet formaté en Markdown"
 }`;
 
+/**
+ * Extrait un guide structuré à partir d'un texte brut via l'API DeepSeek.
+ *
+ * Outil d'édition locale uniquement : cette route relaie l'appel payant avec
+ * `DEEPSEEK_API_KEY`. En production elle n'a aucun usage légitime (le contenu
+ * publié vient de l'admin local puis d'un `git push`), on répond donc 404 pour
+ * ne pas exposer la clé ni offrir un relais gratuit de l'API.
+ */
 export async function POST(request: Request) {
+  if (process.env.NODE_ENV === "production") {
+    return NextResponse.json({ error: "Not found" }, { status: 404 });
+  }
+
   const { text } = await request.json();
 
   if (!text) {
     return NextResponse.json({ error: "Texte manquant" }, { status: 400 });
+  }
+
+  const apiKey = process.env.DEEPSEEK_API_KEY;
+  if (!apiKey) {
+    return NextResponse.json(
+      { error: "DEEPSEEK_API_KEY manquante dans l'environnement." },
+      { status: 500 }
+    );
   }
 
   try {
@@ -71,7 +91,7 @@ export async function POST(request: Request) {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        Authorization: `Bearer ${process.env.DEEPSEEK_API_KEY}`,
+        Authorization: `Bearer ${apiKey}`,
       },
       body: JSON.stringify({
         model: "deepseek-chat",
@@ -84,7 +104,7 @@ export async function POST(request: Request) {
     });
 
     const data = await response.json();
-    let guide = JSON.parse(data.choices[0].message.content);
+    const guide = JSON.parse(data.choices[0].message.content);
 
     // Nettoyage final pour garantir l'absence de tirets longs (—)
     // même si l'IA les utilise malgré le prompt.

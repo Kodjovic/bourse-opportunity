@@ -37,7 +37,9 @@ export default async function PageBoursesOuvertes() {
           Toutes les bourses pour étudiants et chercheurs africains qui
           acceptent encore les candidatures. Affine ta recherche par niveau
           d&apos;études ou pays éligible pour cibler celles qui te correspondent,
-          puis prépare ton dossier avant la date limite.
+          puis prépare ton dossier avant la date limite. Quand l&apos;organisme
+          n&apos;a pas encore annoncé sa date limite, la fiche l&apos;indique :
+          vérifie toujours la page officielle avant de te lancer.
         </p>
       </header>
 

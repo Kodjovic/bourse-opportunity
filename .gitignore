@@ -24,6 +24,9 @@
 .DS_Store
 *.pem
 
+# sauvegardes locales de data/*.json (chantier 2 : slugs, statuts)
+.backup/
+
 # debug
 npm-debug.log*
 yarn-debug.log*

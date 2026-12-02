@@ -11,13 +11,20 @@
  */
 
 /**
- * Le module « Opportunités » n'est pas encore développé : la section entière
- * est retirée du menu tant que la route `/opportunites` n'existe pas.
+ * Module « Opportunités » — Phase 1 : seule la rubrique « Formations » est
+ * ouverte, et elle dispose bien de ses pages (`/opportunites`,
+ * `/opportunites/formations`, `/opportunites/formations/[slug]`).
  *
- * → Passer à `true` le jour du lancement (après création de `/opportunites`,
- *   `/opportunites/emplois`, `/opportunites/stages`, `/opportunites/formations`).
+ * Les rubriques Emplois et Stages restent masquées tant que leurs routes
+ * n'existent pas : aucun lien du menu principal ne doit mener à une 404.
+ *
+ * → Passer `EMPLOIS_DISPONIBLE` / `STAGES_DISPONIBLE` à `true` après création
+ *   des pages correspondantes.
  */
-export const OPPORTUNITES_ACTIVES = false;
+export const OPPORTUNITES_ACTIVES = true;
+export const FORMATIONS_DISPONIBLE = true;
+export const EMPLOIS_DISPONIBLE = false;
+export const STAGES_DISPONIBLE = false;
 
 /**
  * Les pages d'index `/bourses/niveau` et `/bourses/pays` n'existent pas encore
@@ -116,24 +123,49 @@ const SECTION_BOURSES: NavSection = {
 };
 
 /**
- * Section prête pour le lancement du module Opportunités.
- * Elle n'apparaît dans `NAV_PRINCIPALE` que si `OPPORTUNITES_ACTIVES` est `true`.
+ * Colonnes de la section Opportunités : construites uniquement avec les
+ * rubriques dont la page existe réellement (même logique que
+ * `colonnesParcourir`). Une rubrique absente ne produit aucun lien mort.
+ */
+function colonneOpportunites(): NavColonne[] {
+  const liens: NavLien[] = [];
+
+  if (FORMATIONS_DISPONIBLE) {
+    liens.push({
+      label: "Formations",
+      href: "/opportunites/formations",
+      description: "Programmes ouverts aux candidatures",
+    });
+  }
+
+  if (EMPLOIS_DISPONIBLE) {
+    liens.push({
+      label: "Emplois",
+      href: "/opportunites/emplois",
+      description: "Offres en Afrique et à distance",
+    });
+  }
+
+  if (STAGES_DISPONIBLE) {
+    liens.push({
+      label: "Stages",
+      href: "/opportunites/stages",
+      description: "Premières expériences professionnelles",
+    });
+  }
+
+  return liens.length > 0 ? [{ titre: "Explorer", liens }] : [];
+}
+
+/**
+ * Section Opportunités. `href` pointe vers le hub `/opportunites` : le libellé
+ * est donc cliquable et le chevron ouvre la liste des rubriques disponibles.
  */
 const SECTION_OPPORTUNITES: NavSection = {
   id: "opportunites",
   label: "Opportunités",
   href: "/opportunites",
-  colonnes: [
-    {
-      titre: "Explorer",
-      liens: [
-        { label: "Toutes les opportunités", href: "/opportunites" },
-        { label: "Emplois", href: "/opportunites/emplois" },
-        { label: "Stages", href: "/opportunites/stages" },
-        { label: "Formations", href: "/opportunites/formations" },
-      ],
-    },
-  ],
+  colonnes: colonneOpportunites(),
 };
 
 const SECTION_RESSOURCES: NavSection = {
@@ -176,6 +208,20 @@ export const NAV_PRINCIPALE: NavSection[] = [
 
 /** Lien discret « À propos » (déjà présent dans le Footer, conservé ici). */
 export const LIEN_A_PROPOS: NavLien = { label: "À propos", href: "/a-propos" };
+
+/**
+ * Section active par identifiant (ex. `opportunites`).
+ * Permet au Footer de réutiliser exactement les mêmes liens que le menu, sans
+ * dupliquer la structure.
+ */
+export function getSectionNav(id: string): NavSection | undefined {
+  return NAV_PRINCIPALE.find((section) => section.id === id);
+}
+
+/** Tous les liens d'une section, colonnes aplaties. */
+export function liensDeSection(section: NavSection): NavLien[] {
+  return section.colonnes.flatMap((colonne) => colonne.liens);
+}
 
 /** Identifiant DOM du panneau d'une section (cible de `aria-controls`). */
 export function idPanneau(idSection: string): string {

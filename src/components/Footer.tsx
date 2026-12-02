@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 import { getNiveauxUniques, getPaysUniques } from "@/lib/bourses";
+import { getSectionNav, liensDeSection } from "@/lib/navigation";
 import { SITE_NAME } from "@/lib/site";
 import { capitalize, slugifyClient } from "@/lib/utils";
 
@@ -12,10 +13,17 @@ export async function Footer() {
   const niveaux = await getNiveauxUniques();
   const paysTop = (await getPaysUniques()).slice(0, 10);
 
+  // Les liens du module Opportunités viennent de `lib/navigation.ts` : le menu
+  // et le footer ne peuvent donc pas diverger (ni pointer vers une 404).
+  const sectionOpportunites = getSectionNav("opportunites");
+  const liensOpportunites = sectionOpportunites
+    ? liensDeSection(sectionOpportunites)
+    : [];
+
   return (
     <footer className="mt-20 border-t border-stone-200 bg-white">
       <div className="mx-auto max-w-6xl px-6 py-12">
-        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-5">
           <div className="lg:col-span-1">
             <div className="font-serif text-xl font-semibold text-stone-900">
               <span aria-hidden className="mr-1.5">🌍</span>
@@ -38,6 +46,16 @@ export async function Footer() {
               { href: "/bourses", label: "Toutes les bourses" },
             ]}
           />
+
+          {sectionOpportunites && liensOpportunites.length > 0 && (
+            <ColonneLiens
+              titre={sectionOpportunites.label}
+              liens={liensOpportunites.map((lien) => ({
+                href: lien.href,
+                label: lien.label,
+              }))}
+            />
+          )}
 
           {niveaux.length > 0 && (
             <ColonneLiens

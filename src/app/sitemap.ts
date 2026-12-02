@@ -7,6 +7,7 @@ import {
 } from "@/lib/bourses";
 import { getActualites } from "@/lib/actualites";
 import { getAllDocuments } from "@/lib/epreuves";
+import { getAllFormations } from "@/lib/formations";
 import { SITE_URL } from "@/lib/site";
 import { slugifyClient } from "@/lib/utils";
 
@@ -19,6 +20,7 @@ import { slugifyClient } from "@/lib/utils";
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const bourses = await getAllBourses();
   const actualites = getActualites();
+  const formations = await getAllFormations();
 
   const statiques: MetadataRoute.Sitemap = [
     { url: `${SITE_URL}/`, changeFrequency: "daily", priority: 1 },
@@ -30,6 +32,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.7,
     },
     { url: `${SITE_URL}/actualites`, changeFrequency: "daily", priority: 0.8 },
+    { url: `${SITE_URL}/opportunites`, changeFrequency: "weekly", priority: 0.7 },
+    {
+      url: `${SITE_URL}/opportunites/formations`,
+      changeFrequency: "daily",
+      priority: 0.8,
+    },
     { url: `${SITE_URL}/epreuves`, changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/guides`, changeFrequency: "monthly", priority: 0.5 },
     { url: `${SITE_URL}/a-propos`, changeFrequency: "monthly", priority: 0.3 },
@@ -52,6 +60,20 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "daily",
       priority: 0.8,
     }));
+
+  // Fiches formations : prérendues en SSG via `generateStaticParams`.
+  const fichesFormations: MetadataRoute.Sitemap = formations
+    .filter((formation) => formation.slug)
+    .map((formation) => {
+      const date = formation.extrait_le ? new Date(formation.extrait_le) : null;
+      const valide = date !== null && !Number.isNaN(date.getTime());
+      return {
+        url: `${SITE_URL}/opportunites/formations/${formation.slug}`,
+        lastModified: valide ? (date as Date) : undefined,
+        changeFrequency: "weekly" as const,
+        priority: 0.7,
+      };
+    });
 
   const niveaux: MetadataRoute.Sitemap = (await getNiveauxUniques()).map((n) => ({
     url: `${SITE_URL}/bourses/niveau/${slugifyClient(n)}`,
@@ -84,6 +106,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...statiques,
     ...fiches,
     ...fichesActualites,
+    ...fichesFormations,
     ...niveaux,
     ...pays,
     ...fichesEpreuves,

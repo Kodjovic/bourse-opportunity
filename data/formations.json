@@ -1,0 +1,27 @@
+[
+  {
+    "titre": "Construire un agent de bureau des ventes avec n8n",
+    "seo_slug": "formation-agent-ventes-n8n-2026",
+    "organisation": "n8n",
+    "description_courte": "Apprenez à créer un agent IA pour automatiser les tâches du bureau des ventes, de la théorie à la pratique, sans code.",
+    "description": "## Présentation\n\nCe cours vous guide dans la construction de **Rivet**, un agent de bureau des ventes pour l'équipe de Buchholz Industrial, depuis une page blanche jusqu'à un outil utilisé quotidiennement. Le bureau des ventes traite toute la journée des questions telles que la disponibilité d'une pièce, l'expédition d'une commande ou le renvoi d'une facture. À la fin, vous serez prêt à construire un agent similaire pour votre propre entreprise.\n\n## Objectifs d'apprentissage\n\nÀ la fin de ce cours, vous serez capable de :\n\n- Décider si un travail nécessite un workflow, un workflow avec une étape d'IA, ou un agent.\n- Construire et publier un agent, et choisir la bonne façon d'annuler un mauvais changement.\n- Connecter votre agent à Slack ou n8n Chat, et prédire comment il répondra.\n- Donner des outils à votre agent, décider quelles actions nécessitent l'approbation d'une personne, et déterminer ce qu'il pourrait faire en cas de problème.\n- Décider si une indication doit figurer dans les instructions de l'agent, une compétence, un outil ou une description d'outil.\n- Lire une session pour découvrir ce que votre agent a fait, résoudre le problème et le corriger.\n\n## Prérequis\n\n- Aucune expérience en code ou en workflow n'est nécessaire.\n- Vous avez besoin d'un compte n8n Cloud. Si vous n'en avez pas, un [essai gratuit](https://go.n8n.io/dBKLwn) fonctionne et inclut des crédits IA utilisables.\n- Le cours fonctionne également sur n8n auto-hébergé, mais cela nécessite une configuration supplémentaire non couverte par ce cours.\n\n## Informations complémentaires\n\n- **Numéro de cours** : AI201\n- **Début des cours** : non précisé\n- **Inscription** : via le bouton « Enroll » sur la page du cours.",
+    "format": "en ligne",
+    "niveau_requis": "Débutant",
+    "domaines": [
+      "Intelligence artificielle",
+      "Automatisation",
+      "Ventes"
+    ],
+    "langue": "Anglais",
+    "cout": null,
+    "devise": null,
+    "est_gratuit": null,
+    "deadline": null,
+    "deadline_texte": null,
+    "pays": "En ligne",
+    "lien_candidature": null,
+    "source_url": "https://learn.n8n.io/courses/course-v1:n8n%2BAI201%2B2026/about?fbclid=IwY2xjawV9LjhleHRuA2FlbQIxMABwZG9mAWJyaWQRMVNYcUFFOUxjaGJmQ3RaelNzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfD1fXIahE3zyCN--DlcPrASA8uVIKRoWDm7eu18nLNn3Gq5Sxatbe0aN8a-Q_aem_Ib9U0KdwkotqJCSfAIF8QA",
+    "slug": "formation-agent-ventes-n8n-2026",
+    "extrait_le": "2026-12-02T18:02:23"
+  }
+]

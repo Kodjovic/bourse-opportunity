@@ -2431,7 +2431,8 @@
       "Génie électrique (track Microélectronique)"
     ],
     "pays_eligibles": [
-      "International (tous pays)"
+      "International (tous pays)",
+      "International"
     ],
     "age_maximum": null,
     "langue_requise": "Anglais (certificat requis, sauf exemption)",
@@ -6838,7 +6839,9 @@
       "Tous les domaines (programmes participants)"
     ],
     "pays_eligibles": [
-      "Pays hors UE/EEE, Suisse ou Suriname"
+      "Pays hors UE/EEE, Suisse ou Suriname",
+      "Suisse",
+      "Suriname"
     ],
     "age_maximum": 35,
     "langue_requise": "Anglais (les programmes sont en anglais)",
@@ -10244,7 +10247,13 @@
       "Tous domaines"
     ],
     "pays_eligibles": [
-      "Tous pays"
+      "Tous pays",
+      "Azerbaïdjan",
+      "Irak",
+      "Oman",
+      "Libye",
+      "Pakistan",
+      "Qatar"
     ],
     "age_maximum": null,
     "langue_requise": "Anglais",
@@ -10712,7 +10721,8 @@
       "Développement durable"
     ],
     "pays_eligibles": [
-      "Toutes nationalités"
+      "Toutes nationalités",
+      "Tous les pays"
     ],
     "age_maximum": 45,
     "langue_requise": "Anglais",
@@ -21258,7 +21268,8 @@
       "Théologie"
     ],
     "pays_eligibles": [
-      "Tous les pays (programme Erasmus Mundus ouvert aux candidats internationaux)"
+      "Tous les pays (programme Erasmus Mundus ouvert aux candidats internationaux)",
+      "Tous les pays"
     ],
     "age_maximum": null,
     "langue_requise": "Anglais (niveau avancé, test requis sauf exemption)",
@@ -30165,7 +30176,8 @@
       "Tous les domaines prioritaires pour Ras Al Khaimah"
     ],
     "pays_eligibles": [
-      "Émirats Arabes Unis (nationaux de Ras Al Khaimah)"
+      "Émirats Arabes Unis (nationaux de Ras Al Khaimah)",
+      "Émirats Arabes Unis"
     ],
     "age_maximum": null,
     "langue_requise": "Anglais (IELTS 6.0-7.0 selon le programme)",
@@ -44040,7 +44052,8 @@
       "Tanzanie (Rép.-Unie de)",
       "Togo",
       "Ouganda",
-      "Zambie"
+      "Zambie",
+      "Tanzanie (Rép.-Unie)"
     ],
     "age_maximum": null,
     "langue_requise": "Anglais (IELTS 7.0 ou 7.5 selon le cours)",

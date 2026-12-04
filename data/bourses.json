@@ -1,94 +1,5 @@
 [
   {
-    "titre": "Bourses postdoctorales Simons en biologie végétale",
-    "seo_slug": "bourse-simons-biologie-vegetale-postdoc-2027",
-    "organisation": "Simons Foundation",
-    "montant": 85000,
-    "devise": "USD",
-    "type_financement": "bourse complète",
-    "deadline": "2026-12-03",
-    "deadline_texte": "3 décembre 2026 à 12h00 (midi) heure de l'Est",
-    "niveau_etudes": [
-      "Postdoctorat"
-    ],
-    "domaines": [
-      "Biologie végétale",
-      "Ingénierie",
-      "Modélisation computationnelle",
-      "Théorie",
-      "Chimie",
-      "Biologie synthétique",
-      "Physique"
-    ],
-    "pays_eligibles": [
-      "États-Unis"
-    ],
-    "age_maximum": null,
-    "langue_requise": "Anglais",
-    "documents_requis": [
-      "Candidature complète via le Simons Award Manager (SAM)"
-    ],
-    "avantages": [
-      "Allocation annuelle de 85 000 USD",
-      "Indemnité annuelle pouvant atteindre 35 000 USD",
-      "Assurance santé pour le boursier et sa famille",
-      "Frais de recherche, petit équipement (y compris ordinateurs), coûts de séquençage",
-      "Participation à des réunions scientifiques et autres voyages liés à la recherche",
-      "Assistants de recherche undergraduates (si justifié)",
-      "Jusqu'à 2 000 USD pour les frais de déménagement du boursier et de sa famille",
-      "Durée de trois ans",
-      "Aucun coût indirect ou frais généraux ne peut être facturé"
-    ],
-    "eligibilite": [
-      "Avoir obtenu un doctorat (Ph.D.) ou un diplôme équivalent depuis au plus trois (3) ans avant la date limite de candidature",
-      "Les candidats qui n'ont pas encore obtenu leur doctorat mais qui l'obtiendront avant la date de début de la bourse sont éligibles",
-      "Les citoyens américains et les candidats étrangers sont invités à postuler pour travailler avec un ou des sponsors de recherche postdoctorale aux États-Unis",
-      "Les bourses ne peuvent être attribuées qu'à des universités ou institutions de recherche à but non lucratif aux États-Unis",
-      "Le(s) sponsor(s) de recherche postdoctorale ne peu(ven)t pas être le directeur de thèse du candidat",
-      "Une seule candidature par sponsor de recherche postdoctorale sera considérée par an",
-      "Les employés de la Simons Foundation (y compris ceux de l'Institut Flatiron) ne peuvent pas postuler en tant que chercheur principal",
-      "Les candidats doivent s'inscrire dans l'une des deux voies : (i) déjà en biologie végétale et cherchant à acquérir de nouvelles compétences auprès de mentors hors biologie végétale, ou (ii) venant d'un autre domaine et appliquant leur expertise à la biologie végétale",
-      "Chaque voie peut avoir un ou deux mentors ; si deux mentors, l'un d'eux doit faire de la recherche en biologie végétale"
-    ],
-    "procedure_etapes": [
-      "Vérifier son éligibilité (doctorat récent, sponsor(s) aux États-Unis, etc.)",
-      "Identifier un ou deux sponsors de recherche postdoctorale aux États-Unis (ne pas inclure son directeur de thèse)",
-      "Préparer une candidature complète",
-      "Soumettre la candidature électroniquement via le Simons Award Manager (SAM) avant le 3 décembre 2026, 12h00 (midi) heure de l'Est",
-      "Les candidatures seront examinées par le personnel scientifique de la Simons Foundation et un comité d'examen expert"
-    ],
-    "contacts": [],
-    "liens_utiles": [
-      {
-        "label": "Portail de candidature (Simons Award Manager)",
-        "url": "https://sam.simonsfoundation.org/"
-      },
-      {
-        "label": "Politiques et procédures de la Simons Foundation",
-        "url": "https://www.simonsfoundation.org/funding-opportunities/policies-and-procedures/"
-      }
-    ],
-    "mots_cles": [
-      "bourse postdoctorale",
-      "biologie végétale",
-      "Simons Foundation",
-      "recherche fondamentale",
-      "États-Unis",
-      "bourse de recherche",
-      "postdoc",
-      "sciences végétales"
-    ],
-    "lien_candidature": "https://sam.simonsfoundation.org/",
-    "source_url": "https://www.simonsfoundation.org/funding/simons-postdoctoral-fellowships-in-plant-biology-2027/?fbclid=IwY2xjawVl6E5leHRuA2FlbQIxMABwZG9mAWJyaWQRMTJlUlNzczJtYm93dU5SZTVzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfu9SXnqaCmYc4fL_-Y8RhZ-3w9b4fj7eu2DJ80KaN3isrZxtrbyEz9k-o3ps_aem_kf0MtBGlRyjoj36PaEnE2g",
-    "statut": "ouvert",
-    "resume": "La Simons Foundation offre des bourses postdoctorales pour soutenir des chercheurs souhaitant mener une carrière en recherche fondamentale sur des problèmes fondamentaux de biologie végétale. Le programme est flexible et encourage les candidats de disciplines variées (ingénierie, modélisation, chimie, physique, etc.) à appliquer leurs compétences à la biologie végétale. Les bourses, d'une durée de trois ans, comprennent un salaire annuel de 85 000 USD et une allocation de recherche pouvant atteindre 35 000 USD par an. Les candidatures sont à soumettre via le Simons Award Manager avant le 3 décembre 2026.",
-    "imageUrl": "/docs/bourses-postdoctorales-simons-en-biologie-v-g-tale-appel-candidatures-2027.png",
-    "pdfUrl": null,
-    "pdfLabel": null,
-    "extrait_le": "2026-11-15T02:24:58",
-    "slug": "bourse-simons-biologie-vegetale-postdoc-2027"
-  },
-  {
     "titre": "Programme de bourses postdoctorales et de recherche 2027-2028 du Center for Information Technology Policy (CITP) de l'Université de Princeton",
     "seo_slug": "bourse-citp-princeton-2027-2028",
     "organisation": "Center for Information Technology Policy (CITP), Princeton University",
@@ -1826,6 +1737,117 @@
     "pdfLabel": null,
     "extrait_le": "2026-11-24T23:48:05",
     "slug": "bourse-erasmus-mundus-planthealth-master-2026"
+  },
+  {
+    "titre": "Bourses de mobilité académique INTERACT-Africa pour doctorat et master (Cohorte 3, 2026/2027)",
+    "seo_slug": "bourse-interact-africa-doctorat-master-2026",
+    "organisation": "INTERACT-Africa (financé par l'Union européenne)",
+    "montant": 1230,
+    "devise": "EUR",
+    "type_financement": "bourse complète",
+    "deadline": "2027-01-01",
+    "deadline_texte": "1er janvier 2027 à 23h59 EAT (heure d'Afrique de l'Est)",
+    "niveau_etudes": [
+      "Master",
+      "Doctorat"
+    ],
+    "domaines": [
+      "Chimie",
+      "Biologie",
+      "Technologies de l'information",
+      "Agroécologie",
+      "Pathologie végétale",
+      "Bioéconomie"
+    ],
+    "pays_eligibles": [
+      "Kenya",
+      "Ouganda",
+      "Tanzanie",
+      "Éthiopie",
+      "République démocratique du Congo",
+      "Côte d'Ivoire",
+      "Soudan",
+      "Somalie",
+      "Mozambique",
+      "Algérie"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais (niveau B environ, non éliminatoire)",
+    "documents_requis": [
+      "Preuve de nationalité africaine et de résidence en Afrique (copie du passeport ou carte d'identité nationale avec photo, date de naissance et pays de citoyenneté)",
+      "Déclaration de non-bénéfice antérieur d'une bourse étudiante dans le cadre du programme Intra-Africa Academic Mobility Scheme 2022-2027",
+      "Relevés de notes complets détaillant toutes les qualifications d'enseignement supérieur, y compris les relevés à jour pour les cours en cours, avec traductions certifiées si non en anglais",
+      "Déclaration de motivation d'une page reflétant les technologies innovantes dans l'atténuation du changement climatique et la bioéconomie durable",
+      "Lettre de recommandation et/ou de référence (une) en format PDF, d'un conseiller académique ou professeur/chargé de cours où le candidat est inscrit",
+      "Preuve de besoins spéciaux (le cas échéant)",
+      "Attestations académiques complètes (signées et tamponnées par l'université d'origine), y compris les relevés de notes de première année de master (pour les candidats au master) et de première année ou première et deuxième année de doctorat (pour les candidats au doctorat)",
+      "Copie de la page de données du passeport ou de la carte d'identité nationale",
+      "Curriculum Vitae détaillé",
+      "Preuve d'inscription en deuxième année de master (ou preuve d'éligibilité à s'inscrire) de l'établissement d'origine (pour les candidats au master)",
+      "Preuve d'inscription en deuxième ou troisième année de doctorat (ou preuve d'éligibilité à s'inscrire) de l'établissement d'origine (pour les candidats au doctorat)",
+      "Lettre de soutien de l'établissement d'enseignement supérieur d'origine (d'une autorité de l'université, vice-chancelier, doyen, vice-doyen ou chef de département)"
+    ],
+    "avantages": [
+      "Bourse mensuelle de 1 230 EUR pour les doctorants et 890 EUR pour les étudiants en master",
+      "Frais de voyage aller-retour vers l'institution d'accueil",
+      "Frais de visa",
+      "Frais de permis d'étudiant",
+      "Frais d'hébergement",
+      "Indemnité d'installation",
+      "Assurance maladie et accident complète pendant la durée du séjour",
+      "Soutien modeste à la recherche (selon accord entre les superviseurs et le coordinateur)",
+      "Soutien financier supplémentaire pour les participants ayant des besoins spéciaux (assistance par des tiers, adaptation de l'environnement de travail, frais de voyage supplémentaires)"
+    ],
+    "eligibilite": [
+      "Être ressortissant africain et résider en Afrique au moment de la candidature",
+      "Pour le master : être inscrit et poursuivre un programme de master dans une université accréditée et qualifiante en Afrique, et être titulaire d'une licence dans les domaines de la chimie analytique/chimie, pathologie végétale ou domaines connexes",
+      "Pour le doctorat : être inscrit et poursuivre un programme de doctorat dans les domaines de la chimie/chimie analytique dans une université accréditée et qualifiante en Afrique, et être titulaire d'un master dans un domaine pertinent",
+      "Ne pas avoir déjà bénéficié d'une bourse étudiante dans le cadre des projets sélectionnés dans le cadre du programme Intra-Africa Academic Mobility Scheme 2022-2027",
+      "Fournir tous les documents requis avant la date limite",
+      "Être disposé à étudier dans un pays éligible (Kenya, Ouganda, Tanzanie ou Éthiopie) autre que son pays de citoyenneté ou de résidence",
+      "Les candidats ne peuvent pas postuler à plus d'un programme de mobilité",
+      "Les candidats des groupes cibles TG-1 (universités partenaires) et TG-2 (autres universités africaines, priorité aux pays en conflit et défavorisés) sont éligibles",
+      "Les femmes, les personnes défavorisées, marginalisées et les candidats ayant des besoins spéciaux sont encouragés à postuler"
+    ],
+    "procedure_etapes": [
+      "Vérifier son éligibilité et rassembler tous les documents requis",
+      "Remplir le formulaire de candidature en ligne via le lien fourni",
+      "Téléverser tous les documents justificatifs demandés",
+      "Soumettre la candidature avant la date limite du 1er janvier 2027 à 23h59 EAT",
+      "Attendre l'évaluation par le comité de sélection INTERACT-Africa",
+      "Les candidats retenus seront contactés pour la suite de la procédure"
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Formulaire de candidature en ligne",
+        "url": "https://tinyurl.com/26jps52x"
+      },
+      {
+        "label": "Site officiel du projet INTERACT-Africa",
+        "url": "https://interactafrica.mu.ac.ke/"
+      }
+    ],
+    "mots_cles": [
+      "bourse INTERACT-Africa",
+      "bourse mobilité académique Afrique",
+      "bourse doctorat chimie",
+      "bourse master biologie",
+      "bourse Union européenne Afrique",
+      "bourse 2026 2027",
+      "bourse échange Afrique",
+      "bourse recherche climat",
+      "bourse bioéconomie"
+    ],
+    "lien_candidature": "https://tinyurl.com/26jps52x",
+    "source_url": "https://interactafrica.mu.ac.ke/call-for-applications-cohort-3-credit-seeking-postgraduate-mobility-scholarships-2026-2027/",
+    "statut": "ouvert",
+    "resume": "Le projet INTERACT-Africa, financé par l'Union européenne, offre 17 bourses de mobilité académique pour des étudiants africains inscrits en master ou en doctorat. Les bourses permettent de réaliser des recherches de 6 à 10 mois dans l'une des universités partenaires au Kenya, en Ouganda, en Tanzanie ou en Éthiopie, dans les domaines de la chimie, de la biologie et des technologies de l'information appliquées à la bioéconomie durable. Les bénéficiaires reçoivent une allocation mensuelle de 1 230 EUR (doctorat) ou 890 EUR (master), ainsi que la prise en charge des frais de voyage, de visa, de permis d'étudiant, d'hébergement et une assurance. La date limite de candidature est fixée au 1er janvier 2027 à 23h59 EAT.",
+    "imageUrl": "/docs/interact-africa-project.png",
+    "pdfUrl": "/docs/interact-africa-short-mobilities-advert-_17.11.2026.pdf",
+    "pdfLabel": null,
+    "extrait_le": "2026-12-04T05:04:40",
+    "slug": "bourse-interact-africa-doctorat-master-2026"
   },
   {
     "titre": "Calendrier d'admission de l'Université KAUST 2026-2027",
@@ -39245,7 +39267,8 @@
       "Sciences"
     ],
     "pays_eligibles": [
-      "Tous les pays"
+      "Tous les pays",
+      "Tous les pays (national et international)"
     ],
     "age_maximum": null,
     "langue_requise": "Anglais",
@@ -44672,6 +44695,95 @@
     "pdfLabel": null,
     "extrait_le": "2026-11-24T23:56:19",
     "slug": "bourse-tu-delft-master-2027"
+  },
+  {
+    "titre": "Bourses postdoctorales Simons en biologie végétale",
+    "seo_slug": "bourse-simons-biologie-vegetale-postdoc-2027",
+    "organisation": "Simons Foundation",
+    "montant": 85000,
+    "devise": "USD",
+    "type_financement": "bourse complète",
+    "deadline": "2026-12-03",
+    "deadline_texte": "3 décembre 2026 à 12h00 (midi) heure de l'Est",
+    "niveau_etudes": [
+      "Postdoctorat"
+    ],
+    "domaines": [
+      "Biologie végétale",
+      "Ingénierie",
+      "Modélisation computationnelle",
+      "Théorie",
+      "Chimie",
+      "Biologie synthétique",
+      "Physique"
+    ],
+    "pays_eligibles": [
+      "États-Unis"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais",
+    "documents_requis": [
+      "Candidature complète via le Simons Award Manager (SAM)"
+    ],
+    "avantages": [
+      "Allocation annuelle de 85 000 USD",
+      "Indemnité annuelle pouvant atteindre 35 000 USD",
+      "Assurance santé pour le boursier et sa famille",
+      "Frais de recherche, petit équipement (y compris ordinateurs), coûts de séquençage",
+      "Participation à des réunions scientifiques et autres voyages liés à la recherche",
+      "Assistants de recherche undergraduates (si justifié)",
+      "Jusqu'à 2 000 USD pour les frais de déménagement du boursier et de sa famille",
+      "Durée de trois ans",
+      "Aucun coût indirect ou frais généraux ne peut être facturé"
+    ],
+    "eligibilite": [
+      "Avoir obtenu un doctorat (Ph.D.) ou un diplôme équivalent depuis au plus trois (3) ans avant la date limite de candidature",
+      "Les candidats qui n'ont pas encore obtenu leur doctorat mais qui l'obtiendront avant la date de début de la bourse sont éligibles",
+      "Les citoyens américains et les candidats étrangers sont invités à postuler pour travailler avec un ou des sponsors de recherche postdoctorale aux États-Unis",
+      "Les bourses ne peuvent être attribuées qu'à des universités ou institutions de recherche à but non lucratif aux États-Unis",
+      "Le(s) sponsor(s) de recherche postdoctorale ne peu(ven)t pas être le directeur de thèse du candidat",
+      "Une seule candidature par sponsor de recherche postdoctorale sera considérée par an",
+      "Les employés de la Simons Foundation (y compris ceux de l'Institut Flatiron) ne peuvent pas postuler en tant que chercheur principal",
+      "Les candidats doivent s'inscrire dans l'une des deux voies : (i) déjà en biologie végétale et cherchant à acquérir de nouvelles compétences auprès de mentors hors biologie végétale, ou (ii) venant d'un autre domaine et appliquant leur expertise à la biologie végétale",
+      "Chaque voie peut avoir un ou deux mentors ; si deux mentors, l'un d'eux doit faire de la recherche en biologie végétale"
+    ],
+    "procedure_etapes": [
+      "Vérifier son éligibilité (doctorat récent, sponsor(s) aux États-Unis, etc.)",
+      "Identifier un ou deux sponsors de recherche postdoctorale aux États-Unis (ne pas inclure son directeur de thèse)",
+      "Préparer une candidature complète",
+      "Soumettre la candidature électroniquement via le Simons Award Manager (SAM) avant le 3 décembre 2026, 12h00 (midi) heure de l'Est",
+      "Les candidatures seront examinées par le personnel scientifique de la Simons Foundation et un comité d'examen expert"
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Portail de candidature (Simons Award Manager)",
+        "url": "https://sam.simonsfoundation.org/"
+      },
+      {
+        "label": "Politiques et procédures de la Simons Foundation",
+        "url": "https://www.simonsfoundation.org/funding-opportunities/policies-and-procedures/"
+      }
+    ],
+    "mots_cles": [
+      "bourse postdoctorale",
+      "biologie végétale",
+      "Simons Foundation",
+      "recherche fondamentale",
+      "États-Unis",
+      "bourse de recherche",
+      "postdoc",
+      "sciences végétales"
+    ],
+    "lien_candidature": "https://sam.simonsfoundation.org/",
+    "source_url": "https://www.simonsfoundation.org/funding/simons-postdoctoral-fellowships-in-plant-biology-2027/?fbclid=IwY2xjawVl6E5leHRuA2FlbQIxMABwZG9mAWJyaWQRMTJlUlNzczJtYm93dU5SZTVzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfu9SXnqaCmYc4fL_-Y8RhZ-3w9b4fj7eu2DJ80KaN3isrZxtrbyEz9k-o3ps_aem_kf0MtBGlRyjoj36PaEnE2g",
+    "statut": "fermé",
+    "resume": "La Simons Foundation offre des bourses postdoctorales pour soutenir des chercheurs souhaitant mener une carrière en recherche fondamentale sur des problèmes fondamentaux de biologie végétale. Le programme est flexible et encourage les candidats de disciplines variées (ingénierie, modélisation, chimie, physique, etc.) à appliquer leurs compétences à la biologie végétale. Les bourses, d'une durée de trois ans, comprennent un salaire annuel de 85 000 USD et une allocation de recherche pouvant atteindre 35 000 USD par an. Les candidatures sont à soumettre via le Simons Award Manager avant le 3 décembre 2026.",
+    "imageUrl": "/docs/bourses-postdoctorales-simons-en-biologie-v-g-tale-appel-candidatures-2027.png",
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-11-15T02:24:58",
+    "slug": "bourse-simons-biologie-vegetale-postdoc-2027"
   },
   {
     "titre": "Bourse Rhodes 2027 pour les candidats internationaux (hors pays spécifiques)",

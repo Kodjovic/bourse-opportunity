@@ -18,8 +18,19 @@ WORKDIR /app
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
 
+# Variables publiques lues AU MOMENT DU BUILD (inlinées dans le HTML/bundle).
+# Docker ignore un --build-arg qui n'est pas déclaré : ces deux lignes sont donc
+# indispensables pour que Coolify puisse transmettre NEXT_PUBLIC_ONESIGNAL_APP_ID
+# à `npm run build`. Défaut vide : sans identifiant, NotificationsPush renvoie
+# null et le site fonctionne normalement, simplement sans notifications.
+ARG NEXT_PUBLIC_ONESIGNAL_APP_ID=""
+ENV NEXT_PUBLIC_ONESIGNAL_APP_ID=$NEXT_PUBLIC_ONESIGNAL_APP_ID
+
 # On s'assure que NEXT_PUBLIC_SITE_URL est défini au build si nécessaire
-# ENV NEXT_PUBLIC_SITE_URL=https://ton-domaine.com
+# ATTENTION : ne pas déclarer d'ARG vide ici — une variable définie mais vide
+# casserait metadataBase (lib/site.ts utilise `??`, qui ne rattrape pas "").
+# ARG NEXT_PUBLIC_SITE_URL=""
+# ENV NEXT_PUBLIC_SITE_URL=$NEXT_PUBLIC_SITE_URL
 
 # Utilise Webpack car Turbopack requiert des liaisons natives non disponibles sur cette plate-forme Alpine Docker.
 RUN npm run build -- --webpack
@@ -29,6 +40,11 @@ FROM node:20-alpine AS runner
 WORKDIR /app
 
 ENV NODE_ENV=production
+
+# Valeur publique également disponible au runtime : les pages rendues à la
+# demande (non prérendues) relisent process.env à chaque requête.
+ARG NEXT_PUBLIC_ONESIGNAL_APP_ID=""
+ENV NEXT_PUBLIC_ONESIGNAL_APP_ID=$NEXT_PUBLIC_ONESIGNAL_APP_ID
 
 RUN addgroup --system --gid 1001 nodejs
 RUN adduser --system --uid 1001 nextjs

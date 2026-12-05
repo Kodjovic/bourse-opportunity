@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { FormulaireContact } from "@/components/FormulaireContact";
@@ -40,6 +41,14 @@ export default function PageAPropos() {
         </p>
         <p>
           Notre objectif est de maintenir un annuaire transparent, entièrement gratuit et mis à jour régulièrement pour propulser les futurs leaders et universitaires du continent.
+        </p>
+        <p>
+          Le détail des données traitées (notifications push, mesure
+          d&apos;audience, formulaire de contact) est décrit dans notre{" "}
+          <Link href="/confidentialite" className="underline hover:text-stone-900">
+            politique de confidentialité
+          </Link>
+          .
         </p>
       </section>
 

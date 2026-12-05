@@ -6,6 +6,7 @@ import { GoogleAnalytics } from "@next/third-parties/google";
 
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { NotificationsPush } from "@/components/NotificationsPush";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 const inter = Inter({
@@ -66,6 +67,7 @@ export default function RootLayout({
         <div className="flex-1">{children}</div>
         <Footer />
         <GoogleAnalytics gaId="G-1QSR4WKDWT" />
+        <NotificationsPush />
       </body>
     </html>
   );

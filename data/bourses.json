@@ -5402,6 +5402,123 @@
     "slug": "bourse-anso-cas-twas-unesco-doctorat-chine-2027"
   },
   {
+    "titre": "Bourse Erasmus Mundus IMSOGLO - Master en Gouvernance des Sols et des Eaux",
+    "seo_slug": "bourse-erasmus-mundus-imsoglo-master-2027",
+    "organisation": "IMSOGLO Consortium (Université de Gand, etc.)",
+    "montant": null,
+    "devise": "EUR",
+    "type_financement": "bourse complète",
+    "deadline": "2027-02-28",
+    "deadline_texte": "28 février 2027 pour les candidats à la bourse Erasmus Mundus et les non-EEE en autofinancement; 31 mai 2027 pour les candidats EEE en autofinancement.",
+    "niveau_etudes": [
+      "Master"
+    ],
+    "domaines": [
+      "Sciences pures ou appliquées",
+      "Chimie",
+      "Biologie",
+      "Géologie",
+      "Géographie physique",
+      "Géo-écologie",
+      "Génie civil",
+      "Génie agricole",
+      "Sciences environnementales",
+      "Sciences agricoles"
+    ],
+    "pays_eligibles": [
+      "Tous les pays (bourse Erasmus Mundus)",
+      "Pays de l'Espace économique européen (EEE) pour l'autofinancement"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais",
+    "documents_requis": [
+      "Diplôme de bachelor (ou preuve d'inscription en dernière année pour les ressortissants de l'EEE)",
+      "Relevés de notes",
+      "Certificat de langue anglaise (TOEFL iBT, IELTS Academic, Cambridge C1 Advanced) ou certificat de langue d'enseignement",
+      "CV",
+      "Lettre de motivation",
+      "Passeport",
+      "Documents légalisés (diplôme et relevés de notes) après admission"
+    ],
+    "avantages": [
+      "Bourse Erasmus Mundus (montant non spécifié dans le texte)",
+      "Prise en charge des frais de scolarité",
+      "Indemnité mensuelle de subsistance",
+      "Couverture santé",
+      "Frais de voyage",
+      "Mobilité dans les pays Schengen"
+    ],
+    "eligibilite": [
+      "Diplôme de bachelor (minimum 180 crédits ECTS) en sciences pures ou appliquées ou équivalent",
+      "Au moins 40 crédits ECTS en sciences naturelles couvrant au moins quatre disciplines parmi: physique, chimie, mathématiques, écologie, biologie, géologie, géographie physique, sciences environnementales, sciences agricoles",
+      "Certificat de langue anglaise: TOEFL iBT (min 90/120), IELTS Academic (min 6.5 avec min 6.0 dans chaque partie), Cambridge C1 Advanced",
+      "Les ressortissants de l'EEE sont exemptés de l'obtention du diplôme de bachelor avant la date limite s'ils fournissent une preuve d'inscription en dernière année et un relevé de notes",
+      "Les candidats ayant obtenu leur diplôme dans un pays anglophone listé sont exemptés du test de langue s'ils fournissent un certificat de langue d'enseignement signé par leur université",
+      "Les certificats de langue doivent être valides au moment de l'inscription; s'ils n'ont pas de date de validité, ils ne doivent pas avoir plus de 4 années académiques",
+      "Pour la bourse Erasmus Mundus, les candidats doivent avoir d'excellentes notes de bachelor (généralement première classe ou dans le top 30% de leur promotion)"
+    ],
+    "procedure_etapes": [
+      "1. Vérifier les conditions d'admission et de langue",
+      "2. Lire le manuel de candidature IMSOGLO",
+      "3. Remplir le formulaire de candidature en ligne sur le portail",
+      "4. Téléverser tous les documents requis sur le portail",
+      "5. Soumettre la candidature avant la date limite (28 février 2027 pour la bourse et les non-EEE; 31 mai 2027 pour les EEE en autofinancement)",
+      "6. Attendre la notification des résultats de sélection (au plus tard le 15 avril 2027)",
+      "7. En cas d'admission, faire légaliser le diplôme et les relevés de notes et les envoyer avant le 31 mai 2027",
+      "8. Recevoir la lettre d'admission et demander un visa étudiant de type D (code B35) si nécessaire",
+      "9. Signer l'accord étudiant IMSOGLO et consulter le manuel de l'étudiant"
+    ],
+    "contacts": [
+      "imsoglo@ugent.be",
+      "international@ugent.be"
+    ],
+    "liens_utiles": [
+      {
+        "label": "Manuel de candidature IMSOGLO",
+        "url": "https://imsoglo.eu/wp-content/uploads/2026/09/IMSOGLO-Application-Manual-2027.pdf"
+      },
+      {
+        "label": "Manuel de l'étudiant IMSOGLO",
+        "url": "https://imsoglo.eu/wp-content/uploads/2026/11/IMSOGLO-Student-Handbook-2026-2028.pdf"
+      },
+      {
+        "label": "Méthode de légalisation par pays",
+        "url": "https://www.ugent.be/prospect/en/administration/application/application-degree/legalisation.htm"
+      },
+      {
+        "label": "Ambassades et consulats belges",
+        "url": "https://diplomatie.belgium.be/en/embassies-and-consulates"
+      },
+      {
+        "label": "Informations sur le visa et le permis de séjour",
+        "url": "https://www.ugent.be/prospect/en/administration/visa-residence-permit"
+      },
+      {
+        "label": "Preuve de moyens de subsistance",
+        "url": "https://www.ugent.be/prospect/en/administration/visa-residence-permit/subsistence.htm"
+      }
+    ],
+    "mots_cles": [
+      "bourse Erasmus Mundus",
+      "IMSOGLO",
+      "master gouvernance des sols et des eaux",
+      "bourse master Europe",
+      "bourse études environnement",
+      "bourse 2027",
+      "bourse complète",
+      "candidature IMSOGLO"
+    ],
+    "lien_candidature": "https://imsoglo.eu/admission-application/",
+    "source_url": "https://imsoglo.eu/admission-application/?fbclid=IwY2xjawWDacVleHRuA2FlbQIxMABwZG9mAWJyaWQRMVAxQTFENWg4MVlpVExGS0lzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfbbQLSxwr4uIY-3DHSVNANYmrC9taEFCq-3Ni4jXPSsZxmPjCz9J5VM4iDXQ_aem_YIwAVVynshaAkCZaxggaSw",
+    "statut": "ouvert",
+    "resume": "Le programme IMSOGLO (International Master of Science in Soils and Global Change) offre une bourse Erasmus Mundus complète pour un master en gouvernance des sols et des eaux. Les candidats doivent posséder un bachelor en sciences pures ou appliquées avec une solide base en sciences naturelles, et justifier d'un niveau d'anglais élevé. La date limite de candidature pour la bourse est le 28 février 2027. Les étudiants sélectionnés bénéficient d'une prise en charge des frais de scolarité, d'une allocation mensuelle et d'une mobilité en Europe.",
+    "imageUrl": null,
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-07T11:30:10",
+    "slug": "bourse-erasmus-mundus-imsoglo-master-2027"
+  },
+  {
     "titre": "Bourses de doctorat du Président de l'Imperial College London",
     "seo_slug": "bourse-president-phd-imperial-2027",
     "organisation": "Imperial College London",
@@ -21591,6 +21708,104 @@
     "pdfLabel": null,
     "extrait_le": "2026-11-28T00:13:13",
     "slug": "bourse-skoll-mba-oxford-2026"
+  },
+  {
+    "titre": "Master conjoint Erasmus Mundus Euroculture",
+    "seo_slug": "bourse-erasmus-mundus-euroculture-2027",
+    "organisation": "Consortium Euroculture (Erasmus Mundus)",
+    "montant": null,
+    "devise": "EUR",
+    "type_financement": "bourse complète",
+    "deadline": null,
+    "deadline_texte": "Date limite non spécifiée dans le texte fourni. Les candidatures pour la promotion 2027-2029 sont ouvertes ; consultez le site officiel pour les dates exactes.",
+    "niveau_etudes": [
+      "Master"
+    ],
+    "domaines": [
+      "Relations internationales",
+      "Études européennes",
+      "Histoire",
+      "Études culturelles",
+      "Littérature",
+      "Sociologie",
+      "Science politique",
+      "Anthropologie",
+      "Philosophie",
+      "Arts libéraux (profil sciences humaines)",
+      "Communication et médias",
+      "Droit international ou européen",
+      "Théologie"
+    ],
+    "pays_eligibles": [
+      "Monde entier"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais (niveau avancé, certificat requis)",
+    "documents_requis": [
+      "Diplôme de Bachelor (ou preuve de son obtention avant le 15 janvier pour les candidats à la bourse)",
+      "Relevés de notes",
+      "Certificat de compétence en anglais (IELTS, TOEFL, Cambridge CAE/CPE, PTE Academic ou LanguageCert Academic)",
+      "CV",
+      "Lettre de motivation",
+      "Lettres de recommandation (non explicitement mentionnées mais souvent requises)",
+      "Proposition de recherche (non explicitement mentionnée)"
+    ],
+    "avantages": [
+      "Bourse Erasmus Mundus couvrant les frais de scolarité",
+      "Allocation mensuelle de subsistance",
+      "Frais de voyage et d'installation",
+      "Assurance"
+    ],
+    "eligibilite": [
+      "Être titulaire d'un Bachelor (ou équivalent) d'une institution reconnue, avec au moins 3 ans d'études équivalentes à un Bachelor néerlandais WO",
+      "Diplôme dans un domaine pertinent en sciences humaines ou sociales (liste indicative : relations internationales, études européennes, histoire, études culturelles, littérature, sociologie, science politique, anthropologie, philosophie, arts libéraux, communication, droit, théologie)",
+      "Les diplômes en économie, psychologie, management, éducation, travail social, administration des affaires, comptabilité, traduction, tourisme, ingénierie ou sciences exactes ne sont généralement pas éligibles, sauf si le programme comporte une part substantielle de sciences humaines",
+      "Maîtrise de l'anglais : IELTS Academic 6.5 (aucune section <6.5), TOEFL iBT <2026 : 93, TOEFL iBT >2026 : aucune section <5.0, Cambridge CAE/CPE (moins de 5 ans), PTE Academic 71 (écrit min 61, moins de 2 ans), LanguageCert Academic 75 (moins de 2 ans, non reconnu à Uppsala)",
+      "Pas de note minimale fixe mais les résultats académiques et la qualité de l'écriture sont pris en compte",
+      "Les expériences professionnelles ou extrascolaires ne compensent pas un diplôme non éligible"
+    ],
+    "procedure_etapes": [
+      "1. Vérifier les conditions d'admission (diplôme, domaine, niveau d'anglais)",
+      "2. Consulter le site officiel pour les dates limites et le formulaire de candidature",
+      "3. Préparer les documents requis (diplôme, relevés, certificat d'anglais, CV, lettre de motivation, etc.)",
+      "4. Soumettre la candidature en ligne avant la date limite (pour la bourse Erasmus Mundus, la preuve d'obtention du Bachelor doit être téléversée avant le 15 janvier)",
+      "5. Attendre la décision du comité d'admission"
+    ],
+    "contacts": [
+      "euroculture@rug.nl"
+    ],
+    "liens_utiles": [
+      {
+        "label": "Page officielle de candidature Euroculture",
+        "url": "https://www.euroculturemaster.eu/application-procedure/"
+      },
+      {
+        "label": "FAQ Euroculture",
+        "url": "https://www.euroculturemaster.eu/faq/"
+      },
+      {
+        "label": "Aperçu des systèmes éducatifs internationaux (Nuffic)",
+        "url": "https://www.nuffic.nl/en/study-and-work-abroad/education-systems"
+      }
+    ],
+    "mots_cles": [
+      "bourse Erasmus Mundus",
+      "master Euroculture",
+      "bourse études européennes",
+      "bourse master Europe",
+      "Erasmus Mundus 2027",
+      "bourse sciences humaines",
+      "financement master international"
+    ],
+    "lien_candidature": "https://www.euroculturemaster.eu/application-procedure/",
+    "source_url": "https://www.euroculturemaster.eu/application-procedure/?fbclid=IwY2xjawWDag5leHRuA2FlbQIxMABwZG9mAWJyaWQRMVAxQTFENWg4MVlpVExGS0lzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfM8Adjmtx0bagZ68CPvpJH9W3t8ZBseMSmg_BCArc5zZ5_OPNQ7gCPyKgWnA_aem_rpr96kOYQJZA1SD9FugmBw",
+    "statut": "ouvert",
+    "resume": "Le master conjoint Erasmus Mundus Euroculture est un programme interdisciplinaire de deux ans (120 ECTS) offert par un consortium d'universités européennes. Il forme des étudiants en sciences humaines et sociales à comprendre les enjeux culturels, politiques et sociaux de l'Europe. Les candidats peuvent postuler pour une bourse Erasmus Mundus couvrant les frais de scolarité, une allocation mensuelle, les voyages et l'assurance. Les candidatures pour la promotion 2027-2029 sont ouvertes ; les dates limites sont à vérifier sur le site officiel.",
+    "imageUrl": null,
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-07T11:41:23",
+    "slug": "bourse-erasmus-mundus-euroculture-2027-3624fd"
   },
   {
     "titre": "Master conjoint Erasmus Mundus en biodiversité animale et génomique (EMABG)",

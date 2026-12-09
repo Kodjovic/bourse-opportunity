@@ -1,467 +1,5 @@
 [
   {
-    "titre": "Programme de bourses postdoctorales et de recherche 2027-2028 du Center for Information Technology Policy (CITP) de l'Université de Princeton",
-    "seo_slug": "bourse-citp-princeton-2027-2028",
-    "organisation": "Center for Information Technology Policy (CITP), Princeton University",
-    "montant": null,
-    "devise": "USD",
-    "type_financement": "bourse complète",
-    "deadline": "2026-12-07",
-    "deadline_texte": "7 décembre 2026 à 23h59 EST",
-    "niveau_etudes": [
-      "Doctorat",
-      "Postdoctorat"
-    ],
-    "domaines": [
-      "Technologie",
-      "Politique publique",
-      "Sciences sociales",
-      "Informatique",
-      "Intelligence artificielle",
-      "Science des données",
-      "Confidentialité et sécurité"
-    ],
-    "pays_eligibles": [
-      "Tous les pays"
-    ],
-    "age_maximum": null,
-    "langue_requise": "Anglais",
-    "documents_requis": [],
-    "avantages": [
-      "Programme entièrement financé",
-      "Recherche en personne à Princeton, New Jersey",
-      "Collaboration avec des professeurs, chercheurs, étudiants et autres fellows",
-      "Participation aux programmes publics (ateliers, séminaires, conférences)",
-      "Poste de postdoctorant ou de chercheur plus senior",
-      "Nomination typique de 12 mois, renouvelable une seconde année selon performance et financement",
-      "Option d'enseignement pour les postdoctorants, sous réserve d'inscriptions suffisantes et d'approbation du doyen de la faculté"
-    ],
-    "eligibilite": [
-      "Pour la piste Postdoctoral Research Associate : avoir récemment obtenu ou être sur le point d'obtenir un doctorat (Ph.D.)",
-      "Travailler sur la compréhension et l'amélioration de la relation entre technologie et société",
-      "Les candidats doivent être en mesure de participer en personne au CITP sur le campus de l'Université de Princeton à Princeton, New Jersey",
-      "Les candidats peuvent postuler à plusieurs pistes"
-    ],
-    "procedure_etapes": [
-      "1. Choisir la ou les pistes de bourse (Postdoctoral Research Associate, Visiting Research Scholar, Microsoft Visiting Research Scholar)",
-      "2. Préparer les documents requis (non spécifiés dans le texte)",
-      "3. Soumettre la candidature via le lien Interfolio correspondant à chaque piste",
-      "4. Respecter la date limite du 7 décembre 2026, 23h59 EST pour une considération complète"
-    ],
-    "contacts": [],
-    "liens_utiles": [
-      {
-        "label": "Candidature Postdoctoral Research Associate",
-        "url": "https://apply.interfolio.com/194712"
-      },
-      {
-        "label": "Candidature Visiting Research Scholar (Visiting Professional)",
-        "url": "https://apply.interfolio.com/194737"
-      },
-      {
-        "label": "Candidature Microsoft Visiting Research Scholar (Visiting Professor)",
-        "url": "https://apply.interfolio.com/194745"
-      },
-      {
-        "label": "Site officiel du CITP",
-        "url": "https://citp.princeton.edu"
-      },
-      {
-        "label": "Blog du CITP",
-        "url": "https://blog.citp.princeton.edu"
-      },
-      {
-        "label": "DeCenter (embauche conjointe)",
-        "url": "https://decenter.princeton.edu/"
-      }
-    ],
-    "mots_cles": [
-      "bourse Princeton",
-      "CITP fellowship",
-      "bourse postdoctorale",
-      "bourse technologie et société",
-      "bourse politique publique",
-      "bourse intelligence artificielle",
-      "bourse science des données",
-      "bourse confidentialité et sécurité",
-      "bourse États-Unis",
-      "bourse 2027-2028"
-    ],
-    "lien_candidature": "https://apply.interfolio.com/194712",
-    "source_url": "https://blog.citp.princeton.edu/2026/11/03/2027-28-fellows-applications-are-now-open/?fbclid=IwY2xjawVl6UJleHRuA2FlbQIxMABwZG9mAWJyaWQRMTJlUlNzczJtYm93dU5SZTVzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfoWP49gH1LeeFDayaoXc3XIDMiisGUvYDhO2Zi9AgCltbNGtEkw_JTxYtzjY_aem_KbxlYZITejiU6YyLqbm0og",
-    "statut": "ouvert",
-    "resume": "Le Center for Information Technology Policy (CITP) de l'Université de Princeton ouvre les candidatures pour son programme de bourses 2027-2028, destiné aux chercheurs et praticiens travaillant à l'intersection de la technologie, de la politique publique et de la société. Ce programme compétitif et entièrement financé offre un environnement de recherche interdisciplinaire à Princeton, New Jersey, avec trois pistes : chercheur postdoctoral, chercheur invité et chercheur invité Microsoft. Les candidats doivent soumettre leur dossier via Interfolio avant le 7 décembre 2026 à 23h59 EST pour une considération complète.",
-    "imageUrl": "/docs/le-programme-fellows-au-citp.png",
-    "pdfUrl": null,
-    "pdfLabel": null,
-    "extrait_le": "2026-11-15T02:27:08",
-    "slug": "bourse-citp-princeton-2027-2028"
-  },
-  {
-    "titre": "Bourses de l'Université de Maastricht pour étudiants internationaux",
-    "seo_slug": "bourses-universite-maastricht-internationaux-2027",
-    "organisation": "Maastricht University (UM)",
-    "montant": null,
-    "devise": "EUR",
-    "type_financement": "bourse partielle ou complète",
-    "deadline": "2026-12-08",
-    "deadline_texte": "8 décembre 2026 (pour la bourse Maastricht University NL-High Potential et UM Social Justice Scholarship)",
-    "niveau_etudes": [
-      "Bachelor",
-      "Master"
-    ],
-    "domaines": [
-      "Tous les domaines",
-      "Global Studies",
-      "Globalisation et droit",
-      "Politiques publiques",
-      "Développement humain",
-      "Sciences et ingénierie",
-      "Sciences de la santé",
-      "Droit",
-      "Psychologie et neurosciences",
-      "Économie et gestion",
-      "Arts et sciences sociales"
-    ],
-    "pays_eligibles": [
-      "Tous les pays",
-      "Non-UE/EEE",
-      "UE/EEE",
-      "Suisse",
-      "Suriname",
-      "Chine",
-      "Allemagne",
-      "Belgique",
-      "Luxembourg",
-      "France",
-      "Pays-Bas",
-      "États-Unis"
-    ],
-    "age_maximum": null,
-    "langue_requise": "Anglais",
-    "documents_requis": [
-      "CV",
-      "Lettre de motivation",
-      "Relevés de notes",
-      "Preuve de compétences linguistiques",
-      "Preuve de besoin financier",
-      "Formulaire de candidature en ligne"
-    ],
-    "avantages": [
-      "Frais de scolarité",
-      "Frais de subsistance",
-      "Assurance",
-      "Visa",
-      "Billet d'avion",
-      "Bourse mensuelle"
-    ],
-    "eligibilite": [
-      "Excellence académique",
-      "Engagement extrascolaire",
-      "Citoyenneté active",
-      "Besoin financier",
-      "Être admis dans un programme d'études de l'UM",
-      "Nationalité éligible",
-      "Programme d'études éligible",
-      "Ne pas avoir déjà obtenu un diplôme de l'UM",
-      "Ne pas être éligible à d'autres bourses UM"
-    ],
-    "procedure_etapes": [
-      "1. Vérifier les critères d'éligibilité",
-      "2. Postuler à un programme d'études de l'UM",
-      "3. Trouver une bourse via le guide des bourses",
-      "4. Soumettre une demande de bourse en ligne",
-      "5. Fournir les documents requis",
-      "6. Attendre la décision"
-    ],
-    "contacts": [
-      "scholarships@maastrichtuniversity.nl"
-    ],
-    "liens_utiles": [
-      {
-        "label": "Guide des bourses",
-        "url": "https://www.maastrichtuniversity.nl/support/your-studies-begin/international-students-coming-maastricht/scholarships/scholarship-guide"
-      },
-      {
-        "label": "Programmes de master participants (NL-High Potential)",
-        "url": "https://www.maastrichtuniversity.nl/media/58116"
-      },
-      {
-        "label": "Programmes de master participants (Brightlands)",
-        "url": "https://www.maastrichtuniversity.nl/file/um-brightlands-studyprogrammes-2026-2027-0pdf"
-      },
-      {
-        "label": "Programmes participants (Changemaker)",
-        "url": "https://www.maastrichtuniversity.nl/file/participating-programmes-changemaker-scholarshipdocx"
-      },
-      {
-        "label": "Programmes de bachelor participants (FGS)",
-        "url": "https://www.maastrichtuniversity.nl/file/lijstje-ba-programmas-26-270docx"
-      }
-    ],
-    "mots_cles": [
-      "bourse université maastricht",
-      "bourse master international",
-      "bourse bachelor international",
-      "bourse non-UE",
-      "bourse 2027",
-      "bourse Maastricht University",
-      "bourse NL-High Potential",
-      "bourse UM"
-    ],
-    "lien_candidature": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships",
-    "source_url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships?fbclid=IwY2xjawTdJutleHRuA2FlbQIxMABicmlkETE5WmdFWlFWUkdPMkJXVkhPc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHgsj2DHb8r9NXqip-TdedKDzPea-mJ0SPtE8t53N7aXYk4VcDgGX_XnE0n4R_aem_So07DmVe2w0r5AjfIyOSMg",
-    "statut": "ouvert",
-    "resume": "L'Université de Maastricht (UM) offre une variété de bourses aux étudiants internationaux de tous niveaux (Bachelor et Master) pour favoriser l'excellence académique et l'engagement citoyen. Les bourses UM comprennent notamment la prestigieuse bourse NL-High Potential, qui couvre les frais de scolarité et les frais de subsistance, ainsi que d'autres bourses spécifiques comme la UM Brightlands Talent Scholarship et la UM Social Justice Scholarship. Les candidats doivent d'abord être admis dans un programme d'études de l'UM, puis postuler à une seule bourse. Les critères de sélection incluent l'excellence académique, l'engagement extrascolaire, la citoyenneté active et le besoin financier. Les candidatures pour l'année académique 2027/28 ouvrent en octobre 2026, avec des dates limites variables selon la bourse.",
-    "imageUrl": null,
-    "extrait_le": "2026-08-03T15:33:52",
-    "slug": "bourses-universite-maastricht-internationaux-2027"
-  },
-  {
-    "titre": "Bourses de doctorat NERC financées par le programme CREATES DLA de l'Université de Cambridge",
-    "seo_slug": "bourse-nerc-doctorat-cambridge-2027",
-    "organisation": "University of Cambridge (NERC CREATES DLA)",
-    "montant": null,
-    "devise": null,
-    "type_financement": "bourse complète",
-    "deadline": "2026-12-08",
-    "deadline_texte": "8 décembre 2026 ou 6 janvier 2027 (selon le cours de premier choix)",
-    "niveau_etudes": [
-      "Doctorat"
-    ],
-    "domaines": [
-      "Changement climatique et processus environnementaux",
-      "Biologie et conservation",
-      "Terre solide et risques géologiques",
-      "Sciences de l'environnement"
-    ],
-    "pays_eligibles": [
-      "Royaume-Uni",
-      "International"
-    ],
-    "age_maximum": null,
-    "langue_requise": "Anglais",
-    "documents_requis": [
-      "Formulaire de candidature en ligne",
-      "Relevés de notes",
-      "Deux références académiques",
-      "Preuve de maîtrise de l'anglais",
-      "Résumé de 250 mots des intérêts de recherche",
-      "Liste des directeurs de recherche potentiels",
-      "Liste des sujets de recherche"
-    ],
-    "avantages": [
-      "Financement complet pour 3,5 ans",
-      "Frais de scolarité",
-      "Allocation de subsistance",
-      "Frais de recherche",
-      "Formation avancée"
-    ],
-    "eligibilite": [
-      "Diplôme de premier cycle avec mention 2.1 ou équivalent (CGPA 3.5/4.0)",
-      "Deux références exceptionnelles",
-      "Maîtrise de l'anglais",
-      "Sujet de recherche dans le domaine du NERC"
-    ],
-    "procedure_etapes": [
-      "1. Parcourir la liste des sujets et directeurs de recherche pour trouver ceux qui vous intéressent.",
-      "2. Contacter les directeurs de recherche potentiels avant de postuler.",
-      "3. Vérifier votre éligibilité à l'admission (diplôme, références, anglais).",
-      "4. Postuler via le portail de candidature de l'Université de Cambridge.",
-      "5. Sélectionner le trimestre Michaelmas 2027 (01-oct-2027).",
-      "6. Dans la section financement, cocher 'Oui - Je souhaite postuler pour un financement'.",
-      "7. Remplir la section UKRI en répondant 'oui' et lister les sujets et directeurs du CREATES DLA.",
-      "8. Fournir un résumé de 250 mots de vos intérêts de recherche dans le domaine du NERC.",
-      "9. Indiquer les sujets et directeurs par ordre de priorité.",
-      "10. Soumettre tous les documents justificatifs, y compris les références, avant la date limite."
-    ],
-    "contacts": [
-      "dtp-admin@esc.cam.ac.uk"
-    ],
-    "liens_utiles": [
-      {
-        "label": "Portail de candidature",
-        "url": "https://www.postgraduate.study.cam.ac.uk/application-process/applicant-portal-and-self-service-account"
-      },
-      {
-        "label": "Informations sur le financement",
-        "url": "https://nercdtp.esc.cam.ac.uk/prospective-students/funding-information-0"
-      },
-      {
-        "label": "Liste des directeurs de recherche",
-        "url": "https://nercdtp.esc.cam.ac.uk/creates-dla-welcoming-students-subject-funding-decision-expected-late-september/dla-supervisors"
-      },
-      {
-        "label": "Thème Changement climatique et processus environnementaux",
-        "url": "https://nercdtp.esc.cam.ac.uk/StaffDirectory/climate-and-environmental-science"
-      },
-      {
-        "label": "Thème Biologie et conservation",
-        "url": "https://nercdtp.esc.cam.ac.uk/StaffDirectory/biology-and-conservation"
-      },
-      {
-        "label": "Thème Terre solide et risques géologiques",
-        "url": "https://nercdtp.esc.cam.ac.uk/StaffDirectory/solid-earth-and-natural-hazards"
-      },
-      {
-        "label": "Domaine de recherche du NERC",
-        "url": "https://www.ukri.org/councils/nerc/guidance-for-applicants/how-to-submit-your-application/research-area-selection-in-je-s/"
-      },
-      {
-        "label": "Exigences linguistiques",
-        "url": "https://www.graduate.study.cam.ac.uk/international-students/competence-english/will-i-have-language-requirement"
-      },
-      {
-        "label": "Admissions postgraduées",
-        "url": "http://www.graduate.study.cam.ac.uk/"
-      },
-      {
-        "label": "Département de chimie - dates limites",
-        "url": "https://www.ch.cam.ac.uk/pgapp/postgraduate-admissions-home"
-      },
-      {
-        "label": "Département de géographie - dates limites",
-        "url": "https://www.geog.cam.ac.uk/graduate/phd/"
-      },
-      {
-        "label": "Gates Cambridge - calendrier",
-        "url": "https://www.gatescambridge.org/apply/timeline"
-      }
-    ],
-    "mots_cles": [
-      "bourse doctorat Cambridge",
-      "NERC CREATES DLA",
-      "financement PhD environnement",
-      "bourse sciences environnementales",
-      "doctorat Royaume-Uni",
-      "bourse NERC",
-      "Cambridge PhD funding",
-      "bourse études doctorales"
-    ],
-    "lien_candidature": "https://www.postgraduate.study.cam.ac.uk/application-process/applicant-portal-and-self-service-account",
-    "source_url": "https://nercdtp.esc.cam.ac.uk/prospective-students/how-apply-updated-2026-entry?fbclid=IwY2xjawU7wz5leHRuA2FlbQIxMABwZG9mAWJyaWQRMWZuWllWdDlJZ1l5bU9ydVBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEe7CdG1J7mKHsAL3f-THa6a94hzrZ35q1gtwMW-zRVLJ1NkyaQj-gzSI6eD3M_aem_VsVPcCeRlrZfjFlf-NmWAw",
-    "statut": "ouvert",
-    "resume": "L'Université de Cambridge offre quinze bourses de doctorat de 3,5 ans financées par le NERC dans le cadre du programme CREATES Doctoral Landscape Award (DLA). Ces bourses couvrent les frais de scolarité, une allocation de subsistance et les frais de recherche pour les étudiants débutant en octobre 2027. Les candidats doivent postuler via le portail de candidature de l'Université et respecter la date limite du cours choisi, soit le 8 décembre 2026 ou le 6 janvier 2027. Le programme encourage la diversité et l'inclusion, et les sujets de recherche doivent s'inscrire dans le domaine du NERC.",
-    "imageUrl": null,
-    "extrait_le": "2026-10-14T04:10:19",
-    "slug": "bourse-nerc-doctorat-cambridge-2027"
-  },
-  {
-    "titre": "Financement des études postuniversitaires à l'Université de Cambridge",
-    "seo_slug": "bourse-postgraduate-cambridge-2027",
-    "organisation": "University of Cambridge",
-    "montant": null,
-    "devise": null,
-    "type_financement": "bourse complète ou partielle",
-    "deadline": "2026-12-08",
-    "deadline_texte": "8 décembre 2026 (date limite principale pour l'admission 2027/28) et 6 janvier 2027 (deuxième date limite). Pour les citoyens américains candidats à la bourse Gates Cambridge, la date limite est le 14 octobre 2026. Les candidatures doivent être soumises avant 23h59 GMT.",
-    "niveau_etudes": [
-      "Master",
-      "Doctorat"
-    ],
-    "domaines": [
-      "Tous les domaines"
-    ],
-    "pays_eligibles": [
-      "Tous les pays"
-    ],
-    "age_maximum": null,
-    "langue_requise": "Anglais (niveau requis selon le programme)",
-    "documents_requis": [
-      "Formulaire de candidature en ligne",
-      "Relevés de notes",
-      "Lettres de recommandation",
-      "CV",
-      "Lettre de motivation",
-      "Preuve de proficiency en anglais",
-      "Autres documents spécifiques au programme"
-    ],
-    "avantages": [
-      "Prise en charge totale ou partielle des frais de scolarité",
-      "Prise en charge des frais de vie",
-      "Possibilité de bourse complète couvrant frais de scolarité et frais de vie",
-      "Autres avantages selon la bourse spécifique"
-    ],
-    "eligibilite": [
-      "Être admis à un programme de troisième cycle à l'Université de Cambridge",
-      "Répondre aux critères spécifiques de chaque bourse",
-      "Souvent réservé aux nouveaux étudiants",
-      "Certaines bourses peuvent exiger la sélection d'un collège spécifique",
-      "Les citoyens américains peuvent postuler à la bourse Gates Cambridge avec une date limite spécifique"
-    ],
-    "procedure_etapes": [
-      "1. Rechercher les opportunités de financement au moins un an avant le début du cours.",
-      "2. Vérifier la date limite de financement spécifique à votre cours sur la page du cours.",
-      "3. Remplir la demande d'admission au cours via le portail de candidature (Applicant Portal).",
-      "4. Cocher la case 'Oui - Je souhaite postuler pour un financement' dans la section financement du portail.",
-      "5. Pour certaines bourses, fournir des informations supplémentaires ou répondre à des questions additionnelles.",
-      "6. Soumettre la candidature complète (y compris les références) avant la date limite de financement à 23h59 GMT.",
-      "7. Pour les bourses nécessitant une candidature séparée, remplir le formulaire spécifique et respecter les dates limites indiquées.",
-      "8. Contacter directement les organismes de financement externes pour leurs propres procédures.",
-      "9. Suivre l'état de la candidature et attendre les décisions de financement (généralement entre février et juin)."
-    ],
-    "contacts": [],
-    "liens_utiles": [
-      {
-        "label": "Recherche de financement (Funding Search)",
-        "url": "https://www.student-funding.cam.ac.uk/"
-      },
-      {
-        "label": "Page du cours pour vérifier la date limite",
-        "url": "https://www.postgraduate.study.cam.ac.uk/node/2627"
-      },
-      {
-        "label": "Statistiques de financement 2025/26",
-        "url": "/download/postgraduate-funding-statistics"
-      },
-      {
-        "label": "Sites des départements",
-        "url": "https://www.postgraduate.study.cam.ac.uk/node/81"
-      },
-      {
-        "label": "Sites des collèges",
-        "url": "https://www.postgraduate.study.cam.ac.uk/node/208"
-      },
-      {
-        "label": "Programmes de formation doctorale",
-        "url": "https://www.postgraduate.study.cam.ac.uk/node/38342"
-      },
-      {
-        "label": "Bourses et projets de recherche financés",
-        "url": "https://www.jobs.cam.ac.uk/job/?category=6"
-      },
-      {
-        "label": "Centre de ressources pour l'accessibilité et le handicap",
-        "url": "https://www.disability.admin.cam.ac.uk/funding"
-      },
-      {
-        "label": "Financement externe et prêts",
-        "url": "https://www.postgraduate.study.cam.ac.uk/node/41652"
-      },
-      {
-        "label": "FAQ sur le financement",
-        "url": "https://camadmissions.zendesk.com/hc/en-gb/categories/7225552078994-Funding"
-      }
-    ],
-    "mots_cles": [
-      "bourse Cambridge",
-      "financement postgraduate",
-      "bourse master Cambridge",
-      "bourse doctorat Cambridge",
-      "bourse Gates Cambridge",
-      "financement études supérieures",
-      "bourse internationale Cambridge",
-      "comment financer ses études à Cambridge"
-    ],
-    "lien_candidature": "https://www.postgraduate.study.cam.ac.uk/funding",
-    "source_url": "https://www.postgraduate.study.cam.ac.uk/funding?fbclid=IwY2xjawVe0-1leHRuA2FlbQIxMABwZG9mAWJyaWQRMWR2TU9IdUozd1Y2M1pwcFNzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfP4quGK26Ec4DWZW5i_ZVkSMDSlmwo566nNwrq366GXmTaxmZpcGZ0DkkaWY_aem_L4FHkDVLkIh1AYgUzcfrng",
-    "statut": "ouvert",
-    "resume": "L'Université de Cambridge offre de nombreuses opportunités de financement pour les études postuniversitaires, couvrant jusqu'à la totalité des frais de scolarité et de vie. Environ 64% des doctorants et 14% des étudiants en master bénéficient d'un financement complet. Les candidats doivent postuler via le portail de candidature en cochant la case de financement et respecter les dates limites spécifiques à leur cours, généralement en décembre ou janvier. Les bourses les plus prestigieuses, comme la bourse Gates Cambridge, ont des dates limites anticipées. Il est conseillé de commencer ses recherches au moins un an à l'avance.",
-    "imageUrl": null,
-    "extrait_le": "2026-11-09T17:28:47",
-    "slug": "bourse-postgraduate-cambridge-2027"
-  },
-  {
     "titre": "Programme de bourses Mastercard Foundation à Sciences Po - Études supérieures",
     "seo_slug": "bourse-mastercard-foundation-sciences-po-2026",
     "organisation": "Sciences Po",
@@ -1033,6 +571,123 @@
     "imageUrl": null,
     "extrait_le": "2026-11-11T15:15:32",
     "slug": "bourse-eugen-ionescu-doctorat-postdoctorat-roumanie-2026"
+  },
+  {
+    "titre": "Bourses MOPGA 2027 : séjour de recherche pour jeunes chercheurs",
+    "seo_slug": "bourse-mopga-recherche-france-2027",
+    "organisation": "Ministère de l'Europe et des Affaires étrangères (MEAE), en partenariat avec le MESRE et Campus France",
+    "montant": 2500,
+    "devise": "EUR",
+    "type_financement": "bourse complète",
+    "deadline": "2026-12-15",
+    "deadline_texte": "15 décembre 2026 (clôture de l'appel à candidatures)",
+    "niveau_etudes": [
+      "Post-doctorat"
+    ],
+    "domaines": [
+      "Sciences du système terrestre",
+      "Sciences du changement climatique et science de la durabilité",
+      "Transition énergétique",
+      "Enjeux sociétaux des questions environnementales",
+      "Santé humaine, animale et environnementale (approche One Health)"
+    ],
+    "pays_eligibles": [
+      "Toutes les nationalités sauf française"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais ou français",
+    "documents_requis": [
+      "CV avec liste des publications (4 pages max.)",
+      "Diplôme de doctorat (ou attestation de diplôme)",
+      "CV du référent scientifique au sein du laboratoire d'accueil (2 pages max.)",
+      "Lettre de soutien du référent scientifique, co-signée par le directeur du laboratoire ou accompagnée d'une lettre d'engagement de ce dernier, attestant de la mise à disposition de l'environnement scientifique et des moyens nécessaires à la bonne conduite du projet de recherche et de la cohérence avec les objectifs du laboratoire",
+      "Lettre de recommandation (1 minimum - 3 maximum)",
+      "Copie du passeport ou document national d'identité"
+    ],
+    "avantages": [
+      "Allocation mensuelle de 2 500 €",
+      "Allocation d'installation de 500 €",
+      "Couverture santé : assurance santé, responsabilité civile et assistance rapatriement (puis complémentaire santé une fois l'affiliation à la sécurité sociale effectuée)",
+      "Statut de boursier du gouvernement français (BGF)",
+      "Bourse versée directement par Campus France",
+      "Convention de séjour de recherche à établir entre l'institution d'accueil en France et le chercheur",
+      "Environnement scientifique adapté fourni par le laboratoire d'accueil pendant toute la durée du séjour"
+    ],
+    "eligibilite": [
+      "Être titulaire d'un diplôme de doctorat obtenu depuis moins de 5 ans à la date de dépôt du dossier (thèse soutenue entre décembre 2021 et décembre 2026 inclus)",
+      "Être exclusivement de nationalité étrangère (toutes les nationalités sont éligibles à l'exception de la nationalité française)",
+      "Candidater dans le cadre d'une mobilité internationale vers la France",
+      "Ne pas résider ni exercer son activité professionnelle en France au moment de la candidature",
+      "Ne pas avoir déjà bénéficié d'une bourse MOPGA"
+    ],
+    "procedure_etapes": [
+      "Vérifier son éligibilité (doctorat obtenu depuis moins de 5 ans, nationalité étrangère non française, mobilité internationale, non-résidence en France, ne pas avoir déjà bénéficié de MOPGA)",
+      "Trouver un laboratoire d'accueil en France et obtenir une lettre de soutien du référent scientifique co-signée par le directeur du laboratoire",
+      "Préparer le projet de recherche (titre, mots-clés, résumé, contexte et motivation, objectifs scientifiques, méthodologie et calendrier, positionnement par rapport à MOPGA, collaboration internationale/retombées)",
+      "Rassembler les documents requis (CV avec publications, diplôme de doctorat, CV du référent, lettre de soutien, lettres de recommandation, copie du passeport)",
+      "Soumettre la candidature en ligne sur la plateforme Campus France Smapply",
+      "Consulter la FAQ et télécharger le guide de candidature",
+      "Attendre les résultats (notification en mai-juin 2027)",
+      "Si sélectionné, arriver en France entre septembre et décembre 2027 pour débuter le séjour de recherche"
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Formulaire de candidature en ligne",
+        "url": "https://campusfrance.smapply.io/prog/mopga_2027/"
+      },
+      {
+        "label": "Guide de candidature (PDF)",
+        "url": "https://www.campusfrance.org/system/files/medias/documents/2026-09/MOPGA%202027%20-%20Application%20Guide.pdf"
+      },
+      {
+        "label": "Thématiques MOPGA",
+        "url": "https://www.campusfrance.org/fr/les-thematiques-mopga-make-our-planet-great-again"
+      },
+      {
+        "label": "Circulaire MESRE sur la mise en œuvre du séjour de recherche",
+        "url": "https://www.enseignementsup-recherche.gouv.fr/fr/bo/22/Hebdo19/ESRS2207381C.htm#item5%C2%A0%C2%A0"
+      },
+      {
+        "label": "Programme de bourses France Excellence Eiffel",
+        "url": "https://www.campusfrance.org/fr/le-programme-de-bourses-france-excellence-eiffel"
+      },
+      {
+        "label": "Campus Bourse - bourses pour étudiants étrangers",
+        "url": "https://www.campusfrance.org/fr/bourses-etudiants-etrangers"
+      },
+      {
+        "label": "Portail de la recherche en France",
+        "url": "https://www.campusfrance.org/fr/portail-Recherche-en-France"
+      },
+      {
+        "label": "Plateforme doctorat.gouv.fr",
+        "url": "http://doctorat.gouv.fr"
+      },
+      {
+        "label": "Annuaires des laboratoires",
+        "url": "https://www.campusfrance.org/fr/trouver-laboratoire-recherche-France"
+      }
+    ],
+    "mots_cles": [
+      "bourse MOPGA",
+      "bourse recherche France",
+      "bourse postdoctorale",
+      "Make Our Planet Great Again",
+      "bourse gouvernement français",
+      "recherche climat",
+      "transition énergétique",
+      "One Health",
+      "Campus France",
+      "bourse 2027"
+    ],
+    "lien_candidature": "https://campusfrance.smapply.io/prog/mopga_2027/",
+    "source_url": "manuel",
+    "statut": "ouvert",
+    "resume": "Le programme MOPGA (Make Our Planet Great Again) lance son dixième appel à candidatures pour 2027, offrant des bourses de séjour de recherche postdoctorale en France. Financé par le ministère de l'Europe et des Affaires étrangères et mis en œuvre par Campus France, il vise à accueillir de jeunes chercheurs internationaux travaillant sur les enjeux environnementaux et climatiques. Les lauréats bénéficient d'une allocation mensuelle de 2 500 € pendant 12 mois, d'une allocation d'installation de 500 € et d'une couverture santé. Les candidatures sont ouvertes du 15 septembre au 15 décembre 2026, pour un début de séjour entre septembre et décembre 2027.",
+    "imageUrl": null,
+    "extrait_le": "2026-11-11T15:19:15",
+    "slug": "bourse-mopga-recherche-france-2027"
   },
   {
     "titre": "Bourse postdoctorale Society of Science Fellows de l'Université de Notre Dame",
@@ -6110,6 +5765,148 @@
     "slug": "bourse-durham-masters-future-leader-2027"
   },
   {
+    "titre": "Bourses postdoctorales FAPESP-TWAS pour les chercheurs des pays en développement",
+    "seo_slug": "bourse-postdoctorale-fapesp-twas-bresil-2026",
+    "organisation": "Fondation de soutien à la recherche de l'État de São Paulo (FAPESP) et TWAS",
+    "montant": null,
+    "devise": null,
+    "type_financement": "bourse postdoctorale",
+    "deadline": "2027-04-01",
+    "deadline_texte": "1er avril 2027 à minuit BRT (heure de Brasília) pour la soumission des propositions complètes. La date limite pour les manifestations d'intérêt des superviseurs est le 1er novembre 2026.",
+    "niveau_etudes": [
+      "Postdoctorat"
+    ],
+    "domaines": [
+      "Sciences agricoles",
+      "Biologie structurelle, cellulaire et moléculaire",
+      "Systèmes et organismes biologiques",
+      "Sciences médicales et de la santé incl. neurosciences",
+      "Sciences chimiques",
+      "Sciences d'ingénieur",
+      "Astronomie, espace et sciences de la Terre",
+      "Sciences mathématiques",
+      "Physique",
+      "Sciences sociales et économiques"
+    ],
+    "pays_eligibles": [
+      "Pays en développement (liste complète sur https://twas.org/subset/all-developing-countrys)"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais (maîtrise orale et écrite suffisante pour l'exécution du projet, prouvée par une déclaration officielle du superviseur)",
+    "documents_requis": [
+      "Résumé du projet de subvention de recherche liée (en anglais)",
+      "Projet de recherche (max 4 pages, en anglais)",
+      "Résumé du CV du superviseur (en anglais)",
+      "Dossier académique de doctorat complet (document officiel avec timbre et signature ou code d'authenticité, incluant noms des disciplines, échecs/annulations, critères d'approbation)",
+      "Si le superviseur n'est pas l'IP de la subvention en cours liée, une déclaration signée par le chercheur responsable de la subvention acceptant de relier les deux propositions (en portugais)",
+      "Déclaration du directeur du siège de l'établissement d'accueil (modèle disponible dans SAGE, en portugais)",
+      "Informations approuvées par l'institution d'accueil sur l'infrastructure institutionnelle (modèle annexe II dans SAGE, en portugais)",
+      "Plan de gestion des données (max 2 pages, selon les directives disponibles à www.fapesp.br/gestaodedados, en anglais)",
+      "Déclaration de compétence en langue étrangère (déclaration formelle du responsable attestant de la compétence du bénéficiaire en anglais)",
+      "Certificat de fin de doctorat du bénéficiaire (uniquement pour les propositions approuvées)",
+      "Preuve de congé ou de démission pour les candidats ayant un contrat de travail (uniquement pour les propositions approuvées, en anglais)",
+      "Plan de développement du programme postdoctoral (modèle disponible dans SAGE, en anglais)"
+    ],
+    "avantages": [
+      "Bourse postdoctorale d'une durée allant jusqu'à 12 mois",
+      "Soutien financier fourni par la FAPESP (détails dans le document de l'appel)"
+    ],
+    "eligibilite": [
+      "Être résident permanent et natif d'un pays en développement (liste: https://twas.org/subset/all-developing-countrys)",
+      "Ne pas avoir de visa de résidence temporaire ou permanent au Brésil ou dans un pays développé",
+      "Les candidats déjà au Brésil ne sont pas éligibles",
+      "Être titulaire d'un doctorat ou diplôme équivalent dans un domaine des sciences naturelles, appliquées ou sociales",
+      "Demander la bourse dans les sept (7) ans suivant l'obtention du doctorat",
+      "Avoir l'acceptation officielle par un superviseur d'une institution d'accueil dans l'État de São Paulo, Brésil",
+      "Avoir une maîtrise orale et écrite de l'anglais à un niveau suffisant, prouvée par une déclaration officielle du superviseur"
+    ],
+    "procedure_etapes": [
+      "1. Les superviseurs potentiels soumettent une manifestation d'intérêt via le formulaire disponible à https://fapesp.br/18367 avant le 1er novembre 2026.",
+      "2. La liste des superviseurs admissibles est publiée le 1er décembre 2026 sur la page de l'appel et diffusée par l'UNESCO.",
+      "3. Les candidats postdoctoraux contactent les superviseurs potentiels pour obtenir une lettre d'acceptation conditionnelle.",
+      "4. Après accord avec le superviseur, la proposition complète est soumise par le superviseur via SAGE (Nouvelle proposition initiale > Autres lignes de financement > Accords de coopération > UNESCO/TWAS > Bourses dans le pays > Bourse postdoctorale) avant le 1er avril 2027.",
+      "5. Le candidat doit s'inscrire préalablement à SAGE (via ORCID ou inscription complète).",
+      "6. Les documents obligatoires doivent être joints à la proposition.",
+      "7. Les propositions sélectionnées sont publiées en août 2027, et les projets débutent à partir d'août 2027."
+    ],
+    "contacts": [
+      "chamada-twas@fapesp.br",
+      "fellowships@twas.org",
+      "+39 040 2240-3555"
+    ],
+    "liens_utiles": [
+      {
+        "label": "Formulaire de manifestation d'intérêt",
+        "url": "https://fapesp.br/18367"
+      },
+      {
+        "label": "Page de l'appel UNESCO-TWAS/FAPESP",
+        "url": "https://fapesp.br/18367/unesco-twas"
+      },
+      {
+        "label": "Exigences FAPESP pour les bourses postdoctorales (portugais)",
+        "url": "https://fapesp.br/bolsas/pd"
+      },
+      {
+        "label": "Exigences FAPESP pour les bourses postdoctorales (anglais)",
+        "url": "https://fapesp.br/en/postdoc"
+      },
+      {
+        "label": "Liste des pays en développement éligibles",
+        "url": "https://twas.org/subset/all-developing-countrys"
+      },
+      {
+        "label": "Directives pour le plan de gestion des données",
+        "url": "https://www.fapesp.br/gestaodedados"
+      },
+      {
+        "label": "Universidade Federal do ABC (UFABC)",
+        "url": "https://www.ufabc.edu.br/"
+      },
+      {
+        "label": "Universidade Federal de São Carlos (UFSCAR)",
+        "url": "https://www.ufscar.br/"
+      },
+      {
+        "label": "Universidade Estadual Paulista (UNESP)",
+        "url": "https://www2.unesp.br/"
+      },
+      {
+        "label": "Universidade Estadual de Campinas (UNICAMP)",
+        "url": "https://www.unicamp.br/unicamp/"
+      },
+      {
+        "label": "Universidade de São Paulo (USP)",
+        "url": "https://www5.usp.br/"
+      },
+      {
+        "label": "Universidade Federal de São Paulo (Unifesp)",
+        "url": "https://www.unifesp.br/"
+      }
+    ],
+    "mots_cles": [
+      "bourse postdoctorale",
+      "FAPESP",
+      "TWAS",
+      "Brésil",
+      "pays en développement",
+      "recherche",
+      "sciences naturelles",
+      "sciences appliquées",
+      "sciences sociales",
+      "bourse internationale"
+    ],
+    "lien_candidature": "https://fapesp.br/18367",
+    "source_url": "manuel",
+    "statut": "ouvert",
+    "resume": "La Fondation de soutien à la recherche de l'État de São Paulo (FAPESP) et TWAS offrent des bourses postdoctorales d'une durée maximale de 12 mois à des chercheurs des pays en développement. Les recherches se déroulent dans des institutions de l'État de São Paulo, au Brésil, dans tous les domaines des sciences naturelles, appliquées et sociales. Les candidats doivent être titulaires d'un doctorat obtenu depuis moins de sept ans, ne pas résider au Brésil et obtenir une acceptation conditionnelle d'un superviseur brésilien. La date limite de soumission des propositions complètes est le 1er avril 2027.",
+    "imageUrl": null,
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-07T12:23:27",
+    "slug": "bourse-postdoctorale-fapesp-twas-bresil-2026"
+  },
+  {
     "titre": "Bourses de l'Université Sophia pour étudiants avant l'entrée (2027)",
     "seo_slug": "bourses-universite-sophia-2027",
     "organisation": "Université Sophia",
@@ -7554,148 +7351,6 @@
     "resume": "L'Université de Tasmanie propose des bourses de recherche pour les étudiants de master et doctorat. Les candidats doivent trouver un projet et un superviseur, puis soumettre une proposition de recherche. Les bourses incluent une allocation de subsistance et une exonération des frais de scolarité. Les candidatures sont ouvertes toute l'année avec des dates limites spécifiques selon les projets.",
     "extrait_le": "2026-06-15T03:27:30",
     "slug": "bourse-recherche-tasmanie-2026"
-  },
-  {
-    "titre": "Programme doctoral TERRA-MED : 33 postes de doctorat entièrement financés entre la France et l'Espagne",
-    "seo_slug": "bourse-doctorat-terra-med-2026",
-    "organisation": "TERRA-MED (Euroregió) - Programme MSCA",
-    "montant": null,
-    "devise": "EUR",
-    "type_financement": "bourse complète",
-    "deadline": null,
-    "deadline_texte": "Non spécifiée dans le texte fourni",
-    "niveau_etudes": [
-      "Doctorat"
-    ],
-    "domaines": [
-      "Gestion de l'eau",
-      "Traitement de l'eau",
-      "Énergie",
-      "Environnement",
-      "Climat",
-      "Géographie",
-      "Sociologie",
-      "Économie politique",
-      "Ingénierie",
-      "Biotechnologie",
-      "Océanographie",
-      "Hydrologie",
-      "Télédétection",
-      "Intelligence artificielle",
-      "Agriculture durable"
-    ],
-    "pays_eligibles": [
-      "France",
-      "Espagne",
-      "Union européenne",
-      "International"
-    ],
-    "age_maximum": null,
-    "langue_requise": "Anglais (probablement) et français/espagnol selon l'institution",
-    "documents_requis": [
-      "CV",
-      "Lettre de motivation",
-      "Diplômes et relevés de notes",
-      "Proposition de recherche (selon l'offre)",
-      "Références",
-      "Preuve de niveau d'anglais"
-    ],
-    "avantages": [
-      "Financement complet pour 3 ans",
-      "Salaire compétitif selon les normes MSCA",
-      "Couverture sociale",
-      "Indemnité de mobilité",
-      "Frais de voyage",
-      "Formation et développement de carrière",
-      "Double diplôme de doctorat possible",
-      "Mobilité internationale"
-    ],
-    "eligibilite": [
-      "Être titulaire d'un master ou équivalent",
-      "Ne pas avoir résidé plus de 12 mois dans le pays d'accueil au cours des 3 dernières années (règle de mobilité MSCA)",
-      "Respecter les conditions MSCA",
-      "Anglais courant",
-      "Motivation pour la recherche interdisciplinaire"
-    ],
-    "procedure_etapes": [
-      "1. Consulter la liste des 33 offres de doctorat",
-      "2. Vérifier les conditions d'éligibilité MSCA",
-      "3. Préparer les documents requis",
-      "4. Postuler en ligne via le portail de candidature",
-      "5. Suivre les instructions spécifiques à chaque offre"
-    ],
-    "contacts": [],
-    "liens_utiles": [
-      {
-        "label": "Site officiel TERRA-MED",
-        "url": "https://terra-med.euroregio.eu/"
-      },
-      {
-        "label": "Liste complète des offres de doctorat (PDF)",
-        "url": "https://terra-med.euroregio.eu/phd-offer-list"
-      },
-      {
-        "label": "Conditions MSCA et éligibilité",
-        "url": "https://terra-med.euroregio.eu/msca-conditions-and-eligibility"
-      },
-      {
-        "label": "Comment postuler",
-        "url": "https://terra-med.euroregio.eu/how-to-apply"
-      },
-      {
-        "label": "FAQ",
-        "url": "https://terra-med.euroregio.eu/faq"
-      },
-      {
-        "label": "Offre UOC4 (PDF)",
-        "url": "https://terra-med.euroregio.eu/wp-content/uploads/2026/10/UOC4_PhD_offer_UOC_H.pdf"
-      },
-      {
-        "label": "Offre UDG1 (PDF)",
-        "url": "https://terra-med.euroregio.eu/wp-content/uploads/2026/10/UDG1_PhD-offer-template-UdG-UIB.pdf"
-      },
-      {
-        "label": "Offre UDG3 (PDF)",
-        "url": "https://terra-med.euroregio.eu/wp-content/uploads/2026/10/UDG3_PhD-offer_.pdf"
-      },
-      {
-        "label": "Offre UDG4 (PDF)",
-        "url": "https://terra-med.euroregio.eu/wp-content/uploads/2026/10/UDG4_-PhD-offer-UdG4-TB-gl.pdf"
-      },
-      {
-        "label": "Offre UM5 (PDF)",
-        "url": "https://terra-med.euroregio.eu/wp-content/uploads/2026/10/UM5_MICHEL_PhD-offer-template.pdf"
-      },
-      {
-        "label": "Offre UIB4 (PDF)",
-        "url": "https://terra-med.euroregio.eu/wp-content/uploads/2026/10/UIB4-PhD-offer-TERRA-MED.pdf"
-      },
-      {
-        "label": "Offre UPVD2 (PDF)",
-        "url": "https://terra-med.euroregio.eu/wp-content/uploads/2026/10/UPVD2_PhD_research_challenge_ECCOFI.pdf"
-      }
-    ],
-    "mots_cles": [
-      "bourse doctorat",
-      "TERRA-MED",
-      "MSCA",
-      "France Espagne",
-      "doctorat financé",
-      "gestion de l'eau",
-      "changement climatique",
-      "recherche",
-      "euroregio",
-      "PhD"
-    ],
-    "lien_candidature": "https://terra-med.euroregio.eu/how-to-apply",
-    "source_url": "manuel",
-    "statut": "ouvert",
-    "resume": "Le programme doctoral TERRA-MED offre 33 postes de doctorat entièrement financés dans le cadre des actions MSCA, répartis entre des universités et centres de recherche de France (Occitanie) et d'Espagne (Catalogne et îles Baléares). Les recherches portent sur des thématiques variées telles que la gestion de l'eau, l'énergie, le climat, l'environnement et les sciences sociales. Les candidats bénéficient d'un financement complet, d'une formation de haut niveau et de possibilités de double diplôme. Les candidatures sont à déposer via le portail en ligne, après avoir consulté les offres spécifiques et vérifié les conditions d'éligibilité MSCA.",
-    "imageUrl": null,
-    "pdfUrl": null,
-    "pdfLabel": null,
-    "extrait_le": "2026-11-23T19:12:27",
-    "slug": "bourse-doctorat-terra-med-2026"
   },
   {
     "titre": "Programme de Bourses Karsh International",
@@ -9983,6 +9638,73 @@
     "slug": "bourse-ecriture-miles-morland-2026"
   },
   {
+    "titre": "Programme Spark Change-makers (UE-Ghana) pour les OSC et entreprises sociales dirigées par des jeunes",
+    "seo_slug": "spark-change-makers-ghana-osc-jeunes",
+    "organisation": "SOS Children's Villages Ghana",
+    "montant": null,
+    "devise": null,
+    "type_financement": "subvention et renforcement de capacités",
+    "deadline": null,
+    "deadline_texte": "Non spécifiée dans le texte",
+    "niveau_etudes": [],
+    "domaines": [
+      "Technologie numérique",
+      "Autonomisation des jeunes et des femmes",
+      "Industries culturelles et créatives",
+      "Agriculture et protection de l'environnement",
+      "Paix et sécurité"
+    ],
+    "pays_eligibles": [
+      "Ghana"
+    ],
+    "age_maximum": 35,
+    "langue_requise": "Anglais",
+    "documents_requis": [
+      "Preuve d'impact (rapports d'activité, rapports de projet, contenu numérique daté des 12 derniers mois)",
+      "Documents de programme des 12 derniers mois (combinés en un seul PDF)"
+    ],
+    "avantages": [
+      "Renforcement de capacités (formation, mentorat)",
+      "Possibilité de subvention pour les organisations éligibles"
+    ],
+    "eligibilite": [
+      "Être une OSC ou entreprise sociale dirigée par des jeunes ou axée sur les jeunes",
+      "Opérer dans l'une des six régions de mise en œuvre : Greater Accra, Ashanti, Volta, Northern, Western, Upper East",
+      "Démontrer un engagement communautaire",
+      "Engagement en faveur de l'inclusion",
+      "Engagement en faveur de la durabilité et de solutions respectueuses de l'environnement",
+      "Pour les OSC : le PDG/directeur exécutif doit être âgé de 18 à 35 ans, OU la majorité de la direction doit être âgée de 18 à 35 ans, OU la mission principale de l'organisation et au moins 80 % de ses activités doivent bénéficier directement aux jeunes de 18 à 35 ans"
+    ],
+    "procedure_etapes": [
+      "1. Remplir le formulaire de candidature en ligne",
+      "2. Télécharger les documents requis (preuve d'impact et documents de programme)",
+      "3. Soumettre la candidature avant la date limite"
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Site officiel",
+        "url": "https://ee.kobotoolbox.org/x/6DSdSPYK?fbclid=IwY2xjawTHsiBleHRuA2FlbQIxMABicmlkETFaZTJCSlk3UWU0Y3dEdTh5c3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHrtAPN6dhRUYxKjcnc8OWokg4oxXle8fWTtw1Fc4-06QWRU2M5VI0gu7JYRw_aem_YYywzA4XSuDuFaC1658Ixg"
+      }
+    ],
+    "mots_cles": [
+      "bourse ghana",
+      "subvention jeunes",
+      "OSC ghana",
+      "entreprises sociales",
+      "renforcement capacités",
+      "ue ghana",
+      "spark change makers"
+    ],
+    "lien_candidature": "",
+    "source_url": "manuel",
+    "statut": "ouvert",
+    "resume": "Le programme Spark Change-makers, cofinancé par l'Union européenne et mis en œuvre par SOS Children's Villages Ghana et ses partenaires, vise à autonomiser les jeunes de 18 à 35 ans au Ghana en renforçant les capacités des OSC et entreprises sociales dirigées par des jeunes. Les organisations éligibles opérant dans six régions (Greater Accra, Ashanti, Volta, Northern, Western, Upper East) peuvent postuler pour une phase de renforcement de capacités, avec possibilité d'obtenir une subvention. Le programme cible cinq domaines thématiques : technologie numérique, autonomisation des jeunes et des femmes, industries culturelles et créatives, agriculture et protection de l'environnement, paix et sécurité.",
+    "imageUrl": null,
+    "extrait_le": "2026-07-18T01:54:51",
+    "slug": "spark-change-makers-ghana-osc-jeunes"
+  },
+  {
     "titre": "Bourse d'excellence mondiale",
     "seo_slug": "bourse-excellence-mondiale-uwa-2026",
     "organisation": "University of Western Australia",
@@ -10609,6 +10331,87 @@
     "imageUrl": null,
     "extrait_le": "2026-08-16T12:07:16",
     "slug": "bourse-pollination-project-demarrage-2026"
+  },
+  {
+    "titre": "Subventions à court terme : Soutien aux initiatives de la société civile pour combler les lacunes urgentes concernant l'influence des femmes dans les processus de paix",
+    "seo_slug": "subventions-court-terme-femmes-paix",
+    "organisation": "Fonds des Nations Unies pour la consolidation de la paix (WPHF)",
+    "montant": 100000,
+    "devise": "USD",
+    "type_financement": "subvention",
+    "deadline": null,
+    "deadline_texte": "Aucune date limite ; les candidatures sont acceptées en continu (rolling basis).",
+    "niveau_etudes": [],
+    "domaines": [
+      "Paix et sécurité",
+      "Droits des femmes",
+      "Participation politique"
+    ],
+    "pays_eligibles": [
+      "Libye",
+      "Guatemala",
+      "République démocratique du Congo",
+      "Palestine",
+      "Syrie"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Non spécifiée",
+    "documents_requis": [
+      "Formulaire de demande (Concept Note)",
+      "Preuve d'enregistrement légal"
+    ],
+    "avantages": [
+      "Subvention jusqu'à 100 000 USD",
+      "Durée maximale de six mois",
+      "Possibilité d'extension de 50 000 USD pour trois mois supplémentaires",
+      "Soutien technique et stratégique d'un partenaire INGO"
+    ],
+    "eligibilite": [
+      "Organisations locales de défense des droits des femmes (WRO)",
+      "Enregistrement légal requis",
+      "Exception : enregistrement dans un autre pays accepté si l'enregistrement dans le pays d'intervention est compliqué en raison de conflit ou de risques sécuritaires"
+    ],
+    "procedure_etapes": [
+      "Préparer le formulaire de demande (Concept Note)",
+      "Envoyer la demande par email à WPHF-RRW@unwomen.org"
+    ],
+    "contacts": [
+      "WPHF-RRW@unwomen.org"
+    ],
+    "liens_utiles": [
+      {
+        "label": "Appel à candidatures (PDF)",
+        "url": "https://wphfund.org/wp-content/uploads/2022/10/RRW-Call-for-Applications_FINAL-20-Oct-2022-ENG.pdf"
+      },
+      {
+        "label": "Formulaire de demande (Concept Note)",
+        "url": "https://wphfund.org/wp-content/uploads/2025/05/ENG-RRW-STG-ConceptNote_Application-Form-Updated-April-2025.docx"
+      },
+      {
+        "label": "Page de la fenêtre de réponse rapide (RRW)",
+        "url": "https://wphfund.org/rrw/"
+      },
+      {
+        "label": "Partenaires INGO du RRW",
+        "url": "https://wphfund.org/rrw-ingo-partners/"
+      }
+    ],
+    "mots_cles": [
+      "subvention",
+      "femmes",
+      "paix",
+      "société civile",
+      "processus de paix",
+      "ONG",
+      "droits des femmes"
+    ],
+    "lien_candidature": "https://wphfund.org/rrw-short-term-grants/",
+    "source_url": "manuel",
+    "statut": "ouvert",
+    "resume": "Le Fonds des Nations Unies pour la consolidation de la paix (WPHF) offre des subventions à court terme pour soutenir des initiatives urgentes d'organisations locales de défense des droits des femmes visant à accroître leur influence dans les processus de paix. Les subventions peuvent atteindre 100 000 USD pour une durée maximale de six mois, avec possibilité d'extension. Les candidatures sont acceptées en continu, sans date limite. Les organisations éligibles doivent être légalement enregistrées et peuvent bénéficier d'un soutien technique et stratégique d'un partenaire INGO.",
+    "imageUrl": null,
+    "extrait_le": "2026-08-16T12:11:56",
+    "slug": "subventions-court-terme-femmes-paix"
   },
   {
     "titre": "Bourse de la Fondation Draper Richards Kaplan pour Entreprises Sociales",
@@ -11665,6 +11468,101 @@
     "imageUrl": null,
     "extrait_le": "2026-09-07T19:07:37",
     "slug": "rise-worldwide-stage-allemagne-2027"
+  },
+  {
+    "titre": "Doctorat en cotutelle ou co-encadrement bi-national (DAAD)",
+    "seo_slug": "bourse-daad-doctorat-cotutelle-allemagne-2027",
+    "organisation": "DAAD",
+    "montant": 1400,
+    "devise": "EUR",
+    "type_financement": "bourse complète",
+    "deadline": null,
+    "deadline_texte": "Les dates limites sont mises à jour chaque année au deuxième trimestre. Dans la plupart des cas, elles se situent à la même période que l'année précédente. Les dates actuelles sont disponibles sur le site du DAAD.",
+    "niveau_etudes": [
+      "Doctorat"
+    ],
+    "domaines": [
+      "Tous les domaines"
+    ],
+    "pays_eligibles": [
+      "Tous les pays (hors Allemagne)"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Allemand ou anglais (selon la langue de travail)",
+    "documents_requis": [
+      "Curriculum vitae complet sous forme de tableau (max. 3 pages)",
+      "Lettre de motivation",
+      "Plan de recherche et calendrier",
+      "Diplômes et relevés de notes",
+      "Preuves de compétences linguistiques",
+      "Lettres de recommandation",
+      "Convention de cotutelle (si applicable)",
+      "Traductions en allemand ou en anglais des documents en langue nationale"
+    ],
+    "avantages": [
+      "Paiements mensuels de 1 400 euros pendant le séjour en Allemagne",
+      "Paiements versés pour l'assurance maladie, accident et responsabilité civile",
+      "Allocations de voyage (sur demande) pour jusqu'à trois voyages aller-retour",
+      "Allocation de recherche de 460 euros",
+      "Frais de voyage et d'hébergement pour les superviseurs universitaires (un voyage jusqu'à 10 jours)",
+      "Cours de langue en ligne après réception de la lettre d'attribution",
+      "Cours de langue (2, 4 ou 6 mois) avant le séjour de recherche si nécessaire",
+      "Allocation pour un cours de langue allemande choisi personnellement pendant la période de financement",
+      "Remboursement des frais de test TestDaF ou DSH",
+      "Supplément de loyer mensuel (pour séjours ininterrompus de plus de 6 mois)",
+      "Allocation mensuelle pour les membres de la famille accompagnants",
+      "Subvention pour frais supplémentaires en cas de handicap ou maladie chronique"
+    ],
+    "eligibilite": [
+      "Pour l'option a) (modèle sandwich) : avoir obtenu un Master ou un Diplom (ou dans des cas exceptionnels une licence) au plus tard au début de la période de financement.",
+      "Pour l'option b) (modèle cotutelle) : avoir été admis dans un programme de doctorat au plus tard au début de la période de financement.",
+      "Le diplôme universitaire le plus récent ne doit pas avoir été obtenu il y a plus de six ans avant la date limite de candidature.",
+      "Si le doctorat a déjà commencé, le début du doctorat ne doit pas remonter à plus de trois ans au moment de la candidature.",
+      "Ne pas avoir résidé en Allemagne depuis plus de 15 mois à la date limite de candidature.",
+      "Pour les candidats en médecine humaine, vétérinaire ou dentisterie, des réglementations différentes s'appliquent."
+    ],
+    "procedure_etapes": [
+      "Vérifier les critères d'éligibilité.",
+      "S'inscrire sur le portail DAAD.",
+      "Remplir la demande en ligne complète.",
+      "Télécharger les documents requis dans la section 'Pièces jointes'.",
+      "Soumettre la demande avant la date limite."
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Portail de candidature DAAD",
+        "url": "https://www.daad.de/sapportal/technische_voraussetzungen/PBF_en.html"
+      },
+      {
+        "label": "Informations importantes pour les candidats",
+        "url": "https://www.daad.de/en/study-and-research-in-germany/scholarships/important-information-for-scholarship-applicants/"
+      },
+      {
+        "label": "Allocations de voyage (PDF)",
+        "url": "https://static.daad.de/media/daad_de/pdfs_nicht_barrierefrei/im-ausland-studieren-forschen-lehren/daad_reisekostenzuschuesse_stipendiaten.pdf"
+      },
+      {
+        "label": "Informations supplémentaires pour la médecine",
+        "url": "https://www.daad.de/en/study-and-research-in-germany/scholarships/scholarship-database/additional-information-medicine/"
+      }
+    ],
+    "mots_cles": [
+      "bourse doctorat allemagne",
+      "cotutelle",
+      "sandwich model",
+      "DAAD",
+      "financement recherche",
+      "séjour recherche allemagne",
+      "doctorat bi-national"
+    ],
+    "lien_candidature": "https://www.daad.de/sapportal/technische_voraussetzungen/PBF_en.html",
+    "source_url": "manuel",
+    "statut": "ouvert",
+    "resume": "Le programme DAAD de doctorats en cotutelle ou co-encadrement bi-national offre aux doctorants internationaux la possibilité de réaliser leur thèse entre leur université d'origine et une université allemande. Deux options sont possibles : le modèle 'sandwich' avec un co-encadrement, ou la cotutelle avec un diplôme conjoint. La bourse comprend une allocation mensuelle de 1 400 euros, une allocation de recherche, des allocations de voyage et divers avantages. Les candidatures sont ouvertes pour un financement débutant en 2027, avec des dates limites mises à jour chaque année.",
+    "imageUrl": null,
+    "extrait_le": "2026-09-07T19:08:56",
+    "slug": "bourse-daad-doctorat-cotutelle-allemagne-2027"
   },
   {
     "titre": "Bourses internationales de l'Université du Manitoba",
@@ -14827,6 +14725,94 @@
     "slug": "bourse-neurasmus-master-neurosciences-2026"
   },
   {
+    "titre": "Bourse Mastercard Foundation Scholars Program - University of Edinburgh",
+    "seo_slug": "bourse-mastercard-foundation-edinburgh-2026",
+    "organisation": "Mastercard Foundation & University of Edinburgh",
+    "montant": null,
+    "devise": null,
+    "type_financement": "bourse complète",
+    "deadline": null,
+    "deadline_texte": "Non spécifiée dans le texte fourni. Consulter la page des délais de candidature.",
+    "niveau_etudes": [
+      "Master",
+      "Postgraduate"
+    ],
+    "domaines": [
+      "Leadership climatique",
+      "Études supérieures"
+    ],
+    "pays_eligibles": [
+      "Afrique subsaharienne"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais",
+    "documents_requis": [],
+    "avantages": [
+      "Prise en charge complète des frais de scolarité",
+      "Frais de subsistance",
+      "Participation au programme de leadership climatique",
+      "Accès à une communauté de boursiers"
+    ],
+    "eligibilite": [
+      "Jeunes leaders exceptionnels ayant surmonté des obstacles éducatifs",
+      "Engagement à étudier sur le campus ou en ligne",
+      "Être ressortissant d'un pays d'Afrique subsaharienne"
+    ],
+    "procedure_etapes": [
+      "1. Consulter les conseils de candidature",
+      "2. Choisir le type de bourse (sur le campus ou en ligne)",
+      "3. Vérifier les délais de candidature",
+      "4. Soumettre la candidature via le portail"
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Page de candidature",
+        "url": "https://www.ed.ac.uk/mastercard-foundation-scholars-program/apply-for-a-scholarship"
+      },
+      {
+        "label": "Bourses de troisième cycle sur le campus",
+        "url": "https://www.ed.ac.uk/mastercard-foundation-scholars-program/apply-for-a-scholarship/on-campus-postgraduate-scholarships"
+      },
+      {
+        "label": "Programme de leadership climatique",
+        "url": "https://www.ed.ac.uk/mastercard-foundation-scholars-program/apply-for-a-scholarship/climate-leadership-programme"
+      },
+      {
+        "label": "Bourses de troisième cycle en ligne",
+        "url": "https://www.ed.ac.uk/mastercard-foundation-scholars-program/apply-for-a-scholarship/online-postgraduate-scholarships"
+      },
+      {
+        "label": "Communauté de boursiers",
+        "url": "https://www.ed.ac.uk/mastercard-foundation-scholars-program/apply-for-a-scholarship/our-mastercard-foundation-scholar"
+      },
+      {
+        "label": "Calendrier de candidature",
+        "url": "https://www.ed.ac.uk/mastercard-foundation-scholars-program/apply-for-a-scholarship/application-timelines"
+      },
+      {
+        "label": "FAQ",
+        "url": "https://www.ed.ac.uk/mastercard-foundation-scholars-program/apply-for-a-scholarship/frequently-asked-questions"
+      }
+    ],
+    "mots_cles": [
+      "bourse Mastercard Foundation",
+      "University of Edinburgh",
+      "bourse études supérieures",
+      "bourse Afrique",
+      "bourse leadership climatique",
+      "bourse complète",
+      "bourse 2026"
+    ],
+    "lien_candidature": "https://www.ed.ac.uk/mastercard-foundation-scholars-program/apply-for-a-scholarship",
+    "source_url": "manuel",
+    "statut": "ouvert",
+    "resume": "Le Mastercard Foundation Scholars Program de l'Université d'Édimbourg offre des bourses complètes à des jeunes leaders exceptionnels d'Afrique subsaharienne qui ont surmonté des obstacles éducatifs. Les boursiers peuvent étudier sur le campus ou en ligne et participent à un programme de leadership climatique. La bourse couvre les frais de scolarité, les frais de subsistance et offre l'accès à une communauté mondiale de boursiers. Les candidatures sont ouvertes pour les études de troisième cycle.",
+    "imageUrl": null,
+    "extrait_le": "2026-09-18T00:08:01",
+    "slug": "bourse-mastercard-foundation-edinburgh-2026-952229"
+  },
+  {
     "titre": "Bourse de doctorat en modélisation des écosystèmes halieutiques - University of Florida",
     "seo_slug": "bourse-doctorat-modelisation-ecosystemes-halieutiques-floride-2027",
     "organisation": "University of Florida (UF/IFAS Nature Coast Biological Station)",
@@ -16970,6 +16956,129 @@
     "imageUrl": null,
     "extrait_le": "2026-09-27T23:33:51",
     "slug": "bourse-voyage-bif-biomedicale-2026"
+  },
+  {
+    "titre": "Appels à propositions du FIDA (Fonds international de développement agricole)",
+    "seo_slug": "appels-propositions-fida-2026",
+    "organisation": "FIDA (Fonds international de développement agricole)",
+    "montant": null,
+    "devise": null,
+    "type_financement": "subvention",
+    "deadline": null,
+    "deadline_texte": "Dates limites variables selon l'appel (ex: 21 septembre 2026, 4 août 2026, 29 avril 2026, 24 avril 2026, 21 avril 2026, 27 novembre 2025, 21 novembre 2025, 14 novembre 2025, 10 novembre 2025, 29 septembre 2025)",
+    "niveau_etudes": [],
+    "domaines": [
+      "Agriculture",
+      "Développement rural",
+      "Sécurité alimentaire",
+      "Changement climatique",
+      "Technologies agricoles",
+      "Inclusion financière",
+      "Chaînes de valeur agricoles"
+    ],
+    "pays_eligibles": [
+      "Pays en développement",
+      "Afrique",
+      "Amérique latine et Caraïbes",
+      "Asie",
+      "Proche-Orient et Afrique du Nord",
+      "Europe et Asie centrale"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais (les appels sont publiés en anglais)",
+    "documents_requis": [],
+    "avantages": [
+      "Financement de subventions pour des projets de développement rural et agricole",
+      "Possibilité de partenariat avec le FIDA"
+    ],
+    "eligibilite": [
+      "Institutions éligibles (ONG, organisations de recherche, secteur privé, etc.)",
+      "Consortiums d'institutions",
+      "Partenaires de mise en œuvre"
+    ],
+    "procedure_etapes": [
+      "Consulter la liste des appels à propositions ouverts sur le site du FIDA",
+      "Lire les détails de l'appel spécifique qui vous intéresse",
+      "Préparer une proposition de projet conforme aux exigences de l'appel",
+      "Soumettre la proposition avant la date limite indiquée pour chaque appel"
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Page des appels à propositions du FIDA",
+        "url": "https://www.ifad.org/en/w/calls-for-proposal"
+      },
+      {
+        "label": "Appel à propositions : Subvention du FIDA pour l'initiative « Tirer parti de l'évaluation de la performance du secteur rural du FIDA pour les politiques et les investissements »",
+        "url": "https://www.ifad.org/en/w/calls-for-proposal/call-for-proposals-ifad-grant-to-implement-the-initiative-leveraging-ifad-s-rural-sector-performance-assessment-for-policy-and-investment-"
+      },
+      {
+        "label": "Appel à propositions : Soutien du FIDA à la transformation des systèmes alimentaires au Sahel central",
+        "url": "https://www.ifad.org/en/w/calls-for-proposal/call-for-proposals-ifad-support-for-food-systems-transformation-in-the-central-sahel"
+      },
+      {
+        "label": "Appel à propositions : Subvention régionale « Sauvegarder les moyens de subsistance ruraux en Amérique latine et dans les Caraïbes »",
+        "url": "https://www.ifad.org/en/w/calls-for-proposal/regional-grant-safeguarding-rural-livelihoods-in-latin-america-and-the-caribbean"
+      },
+      {
+        "label": "Appel à propositions : Solutions d'intelligence artificielle pour des résultats d'impact",
+        "url": "https://www.ifad.org/en/w/calls-for-proposal/artificial-intelligence-solutions-for-impact-results"
+      },
+      {
+        "label": "Appel à propositions : Partenariats public-privé-producteurs pour des investissements durables dans l'irrigation en Afrique de l'Est et australe (4P4SID)",
+        "url": "https://www.ifad.org/en/w/calls-for-proposal/selecting-an-implementing-partner-for-the-grant-public-private-producer-partnerships-for-sustainable-irrigation-development-investments-in-east-and-southern-africa"
+      },
+      {
+        "label": "Appel à propositions : Partenaire de mise en œuvre pour la subvention « Preuves pour la mise à l'échelle des solutions AgTech et FinTech via le PoLG du FIDA »",
+        "url": "https://www.ifad.org/en/w/calls-for-proposal/call-for-proposals-selecting-an-implementing-partner-for-the-grant-evidence-for-scale-up-of-agtech-and-fintech-solutions-through-ifad-polg"
+      },
+      {
+        "label": "Appel à propositions : Renforcement de la chaîne de valeur d'exportation des noix de macadamia au Rwanda – ELPS",
+        "url": "https://www.ifad.org/en/w/calls-for-proposal/call-for-proposals-strengthening-the-macadamia-nuts-export-value-chain-in-rwanda-through-organic-certification-elps"
+      },
+      {
+        "label": "Appel à propositions : Renforcement de la chaîne de valeur du sésame au Bangladesh – ELPS",
+        "url": "https://www.ifad.org/en/w/calls-for-proposal/strengthening-sesame-value-chain-in-bangladesh-elps"
+      },
+      {
+        "label": "Appel à propositions : FO4IMPACT (Proche-Orient, Afrique du Nord, Europe et Asie centrale)",
+        "url": "https://www.ifad.org/en/w/calls-for-proposal/fo4impact-near-east-north-africa-europe-and-central-asia"
+      },
+      {
+        "label": "Appel à propositions : FO4IMPACT (Amérique latine et Caraïbes)",
+        "url": "https://www.ifad.org/en/w/calls-for-proposal/call-for-proposals-fo4impact-latin-american-and-the-caribbean-"
+      },
+      {
+        "label": "Appel à propositions : Accroître l'impact des transferts de fonds numériques dans le Maroc rural",
+        "url": "https://www.ifad.org/en/w/calls-for-proposal/call-for-proposals-increase-the-impact-of-digital-remittances-in-rural-morocco"
+      },
+      {
+        "label": "Demande de manifestation d'intérêt : Renforcement de la chaîne de valeur d'exportation des noix de macadamia au Rwanda",
+        "url": "https://www.ifad.org/en/w/calls-for-proposal/request-for-expression-of-interest-strengthening-the-macadamia-nut-export-value-chain-in-rwanda"
+      },
+      {
+        "label": "49e session du Conseil des gouverneurs",
+        "url": "https://www.ifad.org/en/w/events/governing-council-49"
+      }
+    ],
+    "mots_cles": [
+      "appel à propositions FIDA",
+      "subvention FIDA",
+      "financement développement rural",
+      "bourse agriculture",
+      "FIDA 2026",
+      "appels à projets agricoles",
+      "subvention sécurité alimentaire",
+      "financement ONG",
+      "FIDA subventions"
+    ],
+    "lien_candidature": "https://www.ifad.org/en/w/calls-for-proposal",
+    "source_url": "manuel",
+    "statut": "ouvert",
+    "resume": "Le FIDA (Fonds international de développement agricole) lance régulièrement des appels à propositions pour financer des projets de développement rural et agricole dans les pays en développement. Ces appels s'adressent à des institutions éligibles, telles que des ONG, des organisations de recherche ou des partenaires du secteur privé, qui peuvent soumettre des propositions pour obtenir des subventions allant de 1,2 à 2 millions de dollars. Les domaines couverts incluent l'agriculture, la sécurité alimentaire, le changement climatique, les technologies agricoles et l'inclusion financière. Les dates limites varient selon les appels, allant de novembre 2025 à septembre 2026.",
+    "imageUrl": null,
+    "extrait_le": "2026-09-30T15:28:37",
+    "slug": "appels-propositions-fida-2026"
   },
   {
     "titre": "Bourse Discovery de Wellcome",
@@ -20827,6 +20936,148 @@
     "pdfLabel": null,
     "extrait_le": "2026-11-23T19:06:04",
     "slug": "doctorat-gestion-ted-rogers-canada-2026"
+  },
+  {
+    "titre": "Programme doctoral TERRA-MED : 33 postes de doctorat entièrement financés entre la France et l'Espagne",
+    "seo_slug": "bourse-doctorat-terra-med-2026",
+    "organisation": "TERRA-MED (Euroregió) - Programme MSCA",
+    "montant": null,
+    "devise": "EUR",
+    "type_financement": "bourse complète",
+    "deadline": null,
+    "deadline_texte": "Non spécifiée dans le texte fourni",
+    "niveau_etudes": [
+      "Doctorat"
+    ],
+    "domaines": [
+      "Gestion de l'eau",
+      "Traitement de l'eau",
+      "Énergie",
+      "Environnement",
+      "Climat",
+      "Géographie",
+      "Sociologie",
+      "Économie politique",
+      "Ingénierie",
+      "Biotechnologie",
+      "Océanographie",
+      "Hydrologie",
+      "Télédétection",
+      "Intelligence artificielle",
+      "Agriculture durable"
+    ],
+    "pays_eligibles": [
+      "France",
+      "Espagne",
+      "Union européenne",
+      "International"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais (probablement) et français/espagnol selon l'institution",
+    "documents_requis": [
+      "CV",
+      "Lettre de motivation",
+      "Diplômes et relevés de notes",
+      "Proposition de recherche (selon l'offre)",
+      "Références",
+      "Preuve de niveau d'anglais"
+    ],
+    "avantages": [
+      "Financement complet pour 3 ans",
+      "Salaire compétitif selon les normes MSCA",
+      "Couverture sociale",
+      "Indemnité de mobilité",
+      "Frais de voyage",
+      "Formation et développement de carrière",
+      "Double diplôme de doctorat possible",
+      "Mobilité internationale"
+    ],
+    "eligibilite": [
+      "Être titulaire d'un master ou équivalent",
+      "Ne pas avoir résidé plus de 12 mois dans le pays d'accueil au cours des 3 dernières années (règle de mobilité MSCA)",
+      "Respecter les conditions MSCA",
+      "Anglais courant",
+      "Motivation pour la recherche interdisciplinaire"
+    ],
+    "procedure_etapes": [
+      "1. Consulter la liste des 33 offres de doctorat",
+      "2. Vérifier les conditions d'éligibilité MSCA",
+      "3. Préparer les documents requis",
+      "4. Postuler en ligne via le portail de candidature",
+      "5. Suivre les instructions spécifiques à chaque offre"
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Site officiel TERRA-MED",
+        "url": "https://terra-med.euroregio.eu/"
+      },
+      {
+        "label": "Liste complète des offres de doctorat (PDF)",
+        "url": "https://terra-med.euroregio.eu/phd-offer-list"
+      },
+      {
+        "label": "Conditions MSCA et éligibilité",
+        "url": "https://terra-med.euroregio.eu/msca-conditions-and-eligibility"
+      },
+      {
+        "label": "Comment postuler",
+        "url": "https://terra-med.euroregio.eu/how-to-apply"
+      },
+      {
+        "label": "FAQ",
+        "url": "https://terra-med.euroregio.eu/faq"
+      },
+      {
+        "label": "Offre UOC4 (PDF)",
+        "url": "https://terra-med.euroregio.eu/wp-content/uploads/2026/10/UOC4_PhD_offer_UOC_H.pdf"
+      },
+      {
+        "label": "Offre UDG1 (PDF)",
+        "url": "https://terra-med.euroregio.eu/wp-content/uploads/2026/10/UDG1_PhD-offer-template-UdG-UIB.pdf"
+      },
+      {
+        "label": "Offre UDG3 (PDF)",
+        "url": "https://terra-med.euroregio.eu/wp-content/uploads/2026/10/UDG3_PhD-offer_.pdf"
+      },
+      {
+        "label": "Offre UDG4 (PDF)",
+        "url": "https://terra-med.euroregio.eu/wp-content/uploads/2026/10/UDG4_-PhD-offer-UdG4-TB-gl.pdf"
+      },
+      {
+        "label": "Offre UM5 (PDF)",
+        "url": "https://terra-med.euroregio.eu/wp-content/uploads/2026/10/UM5_MICHEL_PhD-offer-template.pdf"
+      },
+      {
+        "label": "Offre UIB4 (PDF)",
+        "url": "https://terra-med.euroregio.eu/wp-content/uploads/2026/10/UIB4-PhD-offer-TERRA-MED.pdf"
+      },
+      {
+        "label": "Offre UPVD2 (PDF)",
+        "url": "https://terra-med.euroregio.eu/wp-content/uploads/2026/10/UPVD2_PhD_research_challenge_ECCOFI.pdf"
+      }
+    ],
+    "mots_cles": [
+      "bourse doctorat",
+      "TERRA-MED",
+      "MSCA",
+      "France Espagne",
+      "doctorat financé",
+      "gestion de l'eau",
+      "changement climatique",
+      "recherche",
+      "euroregio",
+      "PhD"
+    ],
+    "lien_candidature": "https://terra-med.euroregio.eu/how-to-apply",
+    "source_url": "manuel",
+    "statut": "ouvert",
+    "resume": "Le programme doctoral TERRA-MED offre 33 postes de doctorat entièrement financés dans le cadre des actions MSCA, répartis entre des universités et centres de recherche de France (Occitanie) et d'Espagne (Catalogne et îles Baléares). Les recherches portent sur des thématiques variées telles que la gestion de l'eau, l'énergie, le climat, l'environnement et les sciences sociales. Les candidats bénéficient d'un financement complet, d'une formation de haut niveau et de possibilités de double diplôme. Les candidatures sont à déposer via le portail en ligne, après avoir consulté les offres spécifiques et vérifié les conditions d'éligibilité MSCA.",
+    "imageUrl": null,
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-11-23T19:12:27",
+    "slug": "bourse-doctorat-terra-med-2026"
   },
   {
     "titre": "Bourse Commune du Commonwealth (Shared Scholarship)",
@@ -25723,6 +25974,175 @@
     "slug": "bourses-entree-universite-york-canada-2026"
   },
   {
+    "titre": "Bourse d'études supérieures GIST 2026",
+    "seo_slug": "bourse-gist-master-coree-2026",
+    "organisation": "Gwangju Institute of Science and Technology (GIST)",
+    "montant": null,
+    "devise": null,
+    "type_financement": "non spécifié",
+    "deadline": "2026-04-15",
+    "deadline_texte": "15 avril (semestre d'automne) ou 15 octobre (semestre de printemps)",
+    "niveau_etudes": [
+      "Master",
+      "Doctorat"
+    ],
+    "domaines": [
+      "Sciences",
+      "Technologie",
+      "Ingénierie"
+    ],
+    "pays_eligibles": [
+      "Tous les pays"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais",
+    "documents_requis": [
+      "Formulaire de candidature en ligne",
+      "Relevés de notes",
+      "Lettres de recommandation",
+      "CV",
+      "Déclaration personnelle",
+      "Preuve de compétence en anglais"
+    ],
+    "avantages": [],
+    "eligibilite": [
+      "Diplôme de licence pour le master",
+      "Diplôme de master pour le doctorat"
+    ],
+    "procedure_etapes": [
+      "1. Remplir le formulaire de candidature en ligne",
+      "2. Soumettre tous les documents requis avant la date limite",
+      "3. Attendre l'examen des documents (15 jours)",
+      "4. Attendre la révision des documents (30 jours)",
+      "5. Recevoir la notification des résultats"
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Candidature en ligne",
+        "url": "https://ipsi3.uwayapply.com/2026/foreign/GIST/?CHA=1"
+      },
+      {
+        "label": "Admissions premier cycle",
+        "url": "https://www.gist.ac.kr/uadm/main.html"
+      },
+      {
+        "label": "Admissions cycles supérieurs",
+        "url": "https://www.gist.ac.kr/gadm/"
+      },
+      {
+        "label": "Admissions internationales premier cycle",
+        "url": "https://www.gist.ac.kr/iuadm/"
+      },
+      {
+        "label": "Admissions internationales cycles supérieurs",
+        "url": "https://www.gist.ac.kr/iadm/main.html"
+      }
+    ],
+    "mots_cles": [
+      "bourse GIST",
+      "études Corée",
+      "master sciences",
+      "doctorat technologie",
+      "bourse internationale"
+    ],
+    "lien_candidature": "https://ipsi3.uwayapply.com/2026/foreign/GIST/?CHA=1",
+    "source_url": "manuel",
+    "statut": "fermé",
+    "resume": "Le Gwangju Institute of Science and Technology (GIST) en Corée du Sud propose des admissions pour les semestres de printemps et d'automne 2026. Les candidatures sont ouvertes aux étudiants internationaux pour les programmes de master et doctorat en sciences, technologie et ingénierie. La date limite est le 15 avril pour le semestre d'automne et le 15 octobre pour le semestre de printemps. Les candidats doivent soumettre un dossier complet en ligne.",
+    "imageUrl": null,
+    "extrait_le": "2026-06-29T15:35:06",
+    "slug": "bourse-gist-master-coree-2026"
+  },
+  {
+    "titre": "Bourses France Excellence pour doctorants togolais 2026-2027",
+    "seo_slug": "bourses-france-excellence-doctorat-togo-2026",
+    "organisation": "Ambassade de France au Togo",
+    "montant": null,
+    "devise": "EUR",
+    "type_financement": "bourse partielle",
+    "deadline": "2026-05-24",
+    "deadline_texte": "24 mai 2026 à 23h59",
+    "niveau_etudes": [
+      "Doctorat"
+    ],
+    "domaines": [
+      "Santé",
+      "Sciences animales et végétales",
+      "Agronomie",
+      "Alimentation",
+      "Numérique",
+      "Intelligence artificielle",
+      "Quantique",
+      "Biotechnologies",
+      "Énergies durables",
+      "Sciences de l'environnement",
+      "Mobilités bas carbone",
+      "Technologies de l'information et de la communication"
+    ],
+    "pays_eligibles": [
+      "Togo"
+    ],
+    "age_maximum": 35,
+    "langue_requise": "Français",
+    "documents_requis": [
+      "Formulaire de demande de bourse",
+      "Lettre d'acceptation ou de pré-acceptation d'un établissement français",
+      "Diplôme de Master 2, DEA ou équivalent",
+      "Relevés de notes"
+    ],
+    "avantages": [
+      "Prise en charge des frais de transport aller/retour entre Lomé et le lieu de formation en France",
+      "Couverture sociale",
+      "Allocation d'entretien mensuelle",
+      "Aide de Campus France pour trouver un logement",
+      "Visa délivré à titre gracieux"
+    ],
+    "eligibilite": [
+      "Être de nationalité togolaise (les binationaux franco-togolais ne sont pas éligibles)",
+      "Âgé(e) de 35 ans au plus au 1er janvier 2026",
+      "Être titulaire d'un Master 2, DEA ou équivalent à la fin de l'année universitaire 2025/2026",
+      "Avoir obtenu une moyenne minimum de 15/20 au Master 2 ou équivalence",
+      "Avoir une lettre d'acceptation ou de pré-acceptation dans un établissement français",
+      "Avoir effectué tout ou partie de ses études supérieures au Togo",
+      "Être inscrit en doctorat"
+    ],
+    "procedure_etapes": [
+      "1. Vérifier les conditions d'éligibilité",
+      "2. Obtenir une lettre d'acceptation ou de pré-acceptation d'un établissement français",
+      "3. Remplir le formulaire de demande de bourse",
+      "4. Envoyer le dossier complet avant le 24 mai 2026 à 23h59"
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Site officiel",
+        "url": "https://tg.diplomatie.gouv.fr/poursuivez-vos-etudes-superieures-2026-2027-en-france-grace-aux-bourses-france-excellence?fbclid=IwY2xjawSnX7FleHRuA2FlbQIxMABicmlkETF0T1JSbVJRS1BqNjRSclZic3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHvY0TFQgCG2H4BssFmcHvbDDVan9_RvwTBYXAk76mFVAam4h0napSrIruLVw_aem_SyG3NiIiH6pjdca_36pnnQ"
+      },
+      {
+        "label": "Appel à candidature PDF",
+        "url": "https://tg.ambafrance.org/files/tg/files/appel-a-candidature-bourses-france-excellence_2026-27.pdf"
+      },
+      {
+        "label": "Formulaire de demande de bourse PDF",
+        "url": "https://tg.ambafrance.org/files/tg/files/formulaire_bourse-doctorat.pdf"
+      }
+    ],
+    "mots_cles": [
+      "bourse doctorat France",
+      "bourse France Excellence Togo",
+      "bourse Ambassade France Togo",
+      "doctorat France 2026",
+      "bourse mobilité doctorant"
+    ],
+    "lien_candidature": "https://tg.ambafrance.org/Poursuivez-vos-etudes-superieures-2026-2027-en-France-grace-aux-Bourses-France",
+    "source_url": "manuel",
+    "statut": "fermé",
+    "resume": "L'Ambassade de France au Togo offre deux bourses France Excellence pour l'année universitaire 2026-2027 aux doctorants togolais. Les bourses financent des séjours en France dans des domaines prioritaires comme la santé, le numérique ou les énergies durables. Les candidats doivent être togolais, âgés de moins de 35 ans, titulaires d'un Master 2 avec une moyenne d'au moins 15/20, et avoir une lettre d'acceptation d'un établissement français. Les candidatures féminines sont fortement encouragées.",
+    "extrait_le": "2026-06-23T12:52:51",
+    "slug": "bourses-france-excellence-doctorat-togo-2026"
+  },
+  {
     "titre": "Bourses de recherche de l'Université d'Adélaïde",
     "seo_slug": "bourses-recherche-adelaide-2026",
     "organisation": "Adelaide University",
@@ -28364,6 +28784,100 @@
     "slug": "bourse-eprm-politiques-publiques-2026"
   },
   {
+    "titre": "Programme de bourses Hubert H. Humphrey 2027-2028",
+    "seo_slug": "bourse-hubert-humphrey-togo-2027",
+    "organisation": "Ambassade des États-Unis au Togo",
+    "montant": null,
+    "devise": "USD",
+    "type_financement": "bourse complète",
+    "deadline": "2026-07-03",
+    "deadline_texte": "3 juillet 2026",
+    "niveau_etudes": [
+      "Master",
+      "Doctorat"
+    ],
+    "domaines": [
+      "Communications et journalisme",
+      "Droit et gouvernance",
+      "Politique des ressources naturelles",
+      "Politique publique et économique",
+      "Politique et gestion de la santé publique"
+    ],
+    "pays_eligibles": [
+      "Togo"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais",
+    "documents_requis": [
+      "Diplôme universitaire (équivalent licence 4 ans)",
+      "Preuve d'expérience professionnelle (5 ans minimum)",
+      "Certification de compétence en anglais (TOEFL 72 / Duolingo 100 / IELTS 6.0 ou équivalent)",
+      "Passeport togolais valide"
+    ],
+    "avantages": [
+      "Bourse mensuelle",
+      "Frais de voyage",
+      "Frais de scolarité",
+      "Assurance maladie",
+      "Allocation pour livres et matériel",
+      "Stage professionnel",
+      "Séminaire de développement du leadership"
+    ],
+    "eligibilite": [
+      "Être citoyen et résident du Togo",
+      "Avoir un passeport togolais valide",
+      "Posséder au moins un diplôme universitaire de premier cycle (équivalent licence 4 ans)",
+      "Justifier d'au moins cinq ans d'expérience professionnelle à temps plein avant août 2026",
+      "Démontrer des responsabilités de leadership et de politique dans leur profession",
+      "Avoir un bon niveau d'anglais (score TOEFL 72 / Duolingo 100 / IELTS 6.0 ou supérieur)",
+      "S'engager à retourner au Togo après le programme"
+    ],
+    "procedure_etapes": [
+      "1. Vérifier les critères d'éligibilité",
+      "2. Préparer les documents requis (diplôme, preuve d'expérience, certification d'anglais, passeport)",
+      "3. Remplir le formulaire de candidature en ligne sur apply.iie.org/huberthhumphrey",
+      "4. Soumettre la candidature avant le 3 juillet 2026 (soumission anticipée fortement recommandée)",
+      "5. Si sélectionné pour un entretien, l'ambassade fournira un bon TOEFL"
+    ],
+    "contacts": [
+      "Scholarshiplome@state.gov"
+    ],
+    "liens_utiles": [
+      {
+        "label": "Site officiel",
+        "url": "https://tg.usembassy.gov/scholarship-opportunities/"
+      },
+      {
+        "label": "Aperçu du programme (PDF)",
+        "url": "https://tg.usembassy.gov/wp-content/uploads/sites/171/2026/01/FY2027-Fulbright-Foreign-Student-Program-.pdf"
+      },
+      {
+        "label": "Domaines d'études (PDF)",
+        "url": "https://tg.usembassy.gov/wp-content/uploads/sites/171/2026/06/HHH-Field-of-Study-2027-28-2.pdf"
+      },
+      {
+        "label": "Formulaire de candidature en ligne",
+        "url": "https://apply.iie.org/huberthhumphrey"
+      }
+    ],
+    "mots_cles": [
+      "bourse hubert humphrey",
+      "bourse fulbright",
+      "bourse usa",
+      "bourse master",
+      "bourse doctorat",
+      "bourse togo",
+      "bourse leadership",
+      "bourse 2027"
+    ],
+    "lien_candidature": "https://apply.iie.org/huberthhumphrey",
+    "source_url": "manuel",
+    "statut": "fermé",
+    "resume": "Le programme de bourses Hubert H. Humphrey 2027-2028 offre aux professionnels togolais en milieu de carrière une opportunité unique de renforcer leurs compétences en leadership et de développer leur réseau professionnel aux États-Unis. Financé par le Département d'État américain, ce programme couvre les frais de scolarité, de voyage et d'assurance, et propose un stage professionnel. Les candidats doivent être citoyens togolais, justifier d'au moins cinq ans d'expérience professionnelle et maîtriser l'anglais. Les candidatures sont à soumettre avant le 3 juillet 2026.",
+    "extrait_le": "2026-06-15T05:01:02",
+    "slug": "bourse-hubert-humphrey-togo-2027"
+  },
+  {
     "titre": "Bourse Young Leaders Fellowship 2026",
     "seo_slug": "young-leaders-fellowship-2026",
     "organisation": "Coalition for Good Schools / Raising Voices",
@@ -28933,6 +29447,89 @@
     "adresse": "8658 Kudu Road Kabulonga, Lusaka, Zambia",
     "extrait_le": "2026-06-19T16:41:27",
     "slug": "ecosocc-elections-5e-assemblee-2026"
+  },
+  {
+    "titre": "Concours public d'admission aux programmes de recherche doctorale de l'Université de Milan – Année académique 2026/2027",
+    "seo_slug": "concours-doctorat-universite-milan-2026",
+    "organisation": "Université de Milan",
+    "montant": null,
+    "devise": null,
+    "type_financement": "bourse complète",
+    "deadline": "2026-07-15",
+    "deadline_texte": "15 juillet 2026 à 14h00 (heure italienne)",
+    "niveau_etudes": [
+      "Doctorat"
+    ],
+    "domaines": [
+      "Agriculture, Environnement et Bioénergie",
+      "Biologie moléculaire et cellulaire",
+      "Droit international et public, Éthique et Économie pour le développement durable (LEES)",
+      "Médecine translationnelle",
+      "Biologie intégrative multi-échelle (MIB)",
+      "Recherche clinique",
+      "Littérature, Arts et Patrimoine environnemental",
+      "Sciences de la nutrition",
+      "Sciences pharmaceutiques",
+      "Sciences pharmacologiques biomoléculaires, expérimentales et cliniques",
+      "Systèmes alimentaires",
+      "Sciences vétérinaires et animales",
+      "Études sur la criminalité organisée"
+    ],
+    "pays_eligibles": [
+      "Tous les pays"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais (selon programme)",
+    "documents_requis": [
+      "Diplôme de master ou équivalent",
+      "CV",
+      "Lettre de motivation",
+      "Projet de recherche (selon programme)",
+      "Autres documents spécifiés dans chaque programme"
+    ],
+    "avantages": [
+      "Bourse d'études (montant non spécifié)",
+      "Exonération des frais de scolarité (selon programme)"
+    ],
+    "eligibilite": [
+      "Être titulaire d'un Laurea magistrale (master) ou d'un diplôme équivalent délivré par une université étrangère",
+      "Les étudiants n'ayant pas encore obtenu leur diplôme de deuxième cycle peuvent postuler, mais doivent l'obtenir avant le 1er novembre 2026",
+      "Respecter les conditions supplémentaires spécifiques à chaque programme"
+    ],
+    "procedure_etapes": [
+      "1. S'inscrire sur le portail de l'Université de Milan (si ce n'est pas déjà fait)",
+      "2. Se connecter et soumettre une demande d'admission via les services d'admission aux programmes doctoraux",
+      "3. Finaliser la procédure en ligne avant la date limite du 15 juillet 2026 à 14h00"
+    ],
+    "contacts": [
+      "unimi@postecert.it"
+    ],
+    "liens_utiles": [
+      {
+        "label": "Portail de l'Université de Milan",
+        "url": "https://www.unimi.it"
+      },
+      {
+        "label": "Services d'admission aux programmes doctoraux",
+        "url": "https://www.unimi.it/en/study/phd-and-postgraduate-schools/phd-programmes"
+      }
+    ],
+    "mots_cles": [
+      "doctorat",
+      "bourse",
+      "Université de Milan",
+      "Italie",
+      "2026",
+      "admission",
+      "recherche"
+    ],
+    "lien_candidature": "https://www.unimi.it/en/study/phd-and-postgraduate-schools/phd-programmes",
+    "source_url": "manuel",
+    "statut": "fermé",
+    "resume": "L'Université de Milan ouvre un concours public pour l'admission à ses programmes de recherche doctorale pour l'année académique 2026/2027 (42e cycle). Treize programmes sont proposés dans des domaines variés allant de l'agriculture à la criminologie. Les candidats doivent être titulaires d'un master ou équivalent et soumettre leur candidature en ligne avant le 15 juillet 2026. Des bourses d'études sont disponibles pour les candidats admis.",
+    "imageUrl": null,
+    "extrait_le": "2026-07-13T16:04:39",
+    "slug": "concours-doctorat-universite-milan-2026"
   },
   {
     "titre": "Youth for Peace : Programme de Leadership Interculturel de l'UNESCO - Deuxième Édition",
@@ -30822,6 +31419,83 @@
     "slug": "master-data-science-analytics-engineering-asu-2026"
   },
   {
+    "titre": "Assistant d'Engagement Public - Ambassade des États-Unis à Berne",
+    "seo_slug": "assistant-engagement-public-berne-2026",
+    "organisation": "Ambassade des États-Unis à Berne",
+    "montant": 117356,
+    "devise": "CHF",
+    "type_financement": "salaire annuel",
+    "deadline": "2026-08-01",
+    "deadline_texte": "1er août 2026 (date de clôture de la période de candidature)",
+    "niveau_etudes": [
+      "Licence"
+    ],
+    "domaines": [
+      "Relations internationales",
+      "Communication",
+      "Sciences politiques",
+      "Économie"
+    ],
+    "pays_eligibles": [
+      "Suisse"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais courant, une langue suisse courante",
+    "documents_requis": [
+      "Formulaire de candidature ERA",
+      "CV",
+      "Lettre de motivation",
+      "Diplômes",
+      "Preuve de permis de travail"
+    ],
+    "avantages": [
+      "Salaire annuel de CHF 117'356",
+      "Régime de retraite",
+      "Assurance maladie",
+      "Congés payés"
+    ],
+    "eligibilite": [
+      "Diplôme universitaire en sciences politiques, économie, relations internationales, communication ou équivalent",
+      "Minimum 3 ans d'expérience professionnelle en communication, gestion de projet ou éducation",
+      "Anglais courant et une langue suisse courante",
+      "Permis de travail valide en Suisse"
+    ],
+    "procedure_etapes": [
+      "1. Postuler via le portail ERA (Electronic Recruitment Application)",
+      "2. Compléter le formulaire de candidature en ligne",
+      "3. Joindre les documents requis (diplômes, CV, etc.)",
+      "4. Passer les tests de langue et de compétences si sélectionné",
+      "5. Entretien"
+    ],
+    "contacts": [
+      "BernHRJobs@state.gov"
+    ],
+    "liens_utiles": [
+      {
+        "label": "Portail de candidature ERA",
+        "url": "https://era.usembassy.gov/"
+      },
+      {
+        "label": "Définitions 3 FAM 7210",
+        "url": "https://fam.state.gov/FAM/03FAM/03FAM7120.html?_ref=u2n5zetbpt0"
+      }
+    ],
+    "mots_cles": [
+      "emploi ambassade berne",
+      "public engagement assistant",
+      "poste diplomatie publique",
+      "carrière États-Unis suisse",
+      "offre d'emploi berne 2026"
+    ],
+    "lien_candidature": "https://era.usembassy.gov/",
+    "source_url": "manuel",
+    "statut": "fermé",
+    "resume": "L'Ambassade des États-Unis à Berne recrute un Assistant d'Engagement Public pour la section Diplomatie Publique. Ce poste stratégique consiste à concevoir et mettre en œuvre des stratégies d'engagement auprès des leaders d'opinion suisses, à gérer des programmes d'échange et à promouvoir les objectifs de politique étrangère américaine. Le salaire annuel est de CHF 117'356. Les candidats doivent posséder un diplôme universitaire, au moins 3 ans d'expérience pertinente, parler couramment anglais et une langue suisse, et détenir un permis de travail valide. Postulez avant le 1er août 2026 via le portail ERA.",
+    "imageUrl": "/docs/Assistant-e-en-mobilisation-du-public-Ouvert-Tous-les-candidats-int-ress-s-Toutes-les-sources.png",
+    "extrait_le": "2026-07-15T14:22:29",
+    "slug": "assistant-engagement-public-berne-2026"
+  },
+  {
     "titre": "Bourse doctorale de l'Université d'Auckland",
     "seo_slug": "bourse-doctorale-auckland-2026",
     "organisation": "University of Auckland",
@@ -31600,6 +32274,89 @@
     "imageUrl": "/docs/McCall-MacBain-bourse-d-etude-de-l-universit-s.jpg",
     "extrait_le": "2026-07-06T04:37:57",
     "slug": "bourse-mccall-macbain-mcgill-2027"
+  },
+  {
+    "titre": "Programme de bourses Mastercard Foundation à l'Université du Rwanda",
+    "seo_slug": "bourse-mastercard-rwanda-master-2026",
+    "organisation": "Mastercard Foundation",
+    "montant": null,
+    "devise": null,
+    "type_financement": "bourse complète",
+    "deadline": "2026-08-22",
+    "deadline_texte": "22 août 2026 à 23h59 (heure d'Afrique centrale)",
+    "niveau_etudes": [
+      "Master"
+    ],
+    "domaines": [
+      "STEM",
+      "Sciences",
+      "Technologie",
+      "Ingénierie",
+      "Mathématiques"
+    ],
+    "pays_eligibles": [
+      "Rwanda",
+      "Afrique"
+    ],
+    "age_maximum": 45,
+    "langue_requise": "Non spécifié",
+    "documents_requis": [
+      "Formulaire de candidature en ligne",
+      "Pièces justificatives (format PDF, moins de 250 Ko)"
+    ],
+    "avantages": [
+      "Frais de scolarité complets",
+      "Ordinateur portable",
+      "Matériel pédagogique",
+      "Billet d'avion aller-retour annuel",
+      "Allocation mensuelle",
+      "Soutien psychosocial",
+      "Stages",
+      "Mentorat académique et professionnel"
+    ],
+    "eligibilite": [
+      "Avoir postulé à l'admission à l'Université du Rwanda pour la rentrée de septembre 2026 (programmes de 2 ans)",
+      "80% des places réservées aux filières STEM",
+      "Priorité : 70% femmes, 25% réfugiés certifiés, 10% personnes en situation de handicap",
+      "Ne pas être déjà inscrit dans un autre établissement",
+      "Licence dans un domaine lié au Master visé",
+      "Nationalité rwandaise ou africaine (réfugiés certifiés par HCR, MINEMA ou autre)",
+      "Âge max : 40 ans hommes, 45 ans femmes",
+      "Besoins sociaux/économiques critiques et/ou handicap",
+      "Engagement en leadership et action communautaire"
+    ],
+    "procedure_etapes": [
+      "1. Postuler à l'admission à l'Université du Rwanda pour septembre 2026",
+      "2. Remplir le formulaire en ligne sur https://mcfsprecruitment.ur.ac.rw/",
+      "3. Joindre tous les documents justificatifs requis (PDF, moins de 250 Ko, nommés avec le nom du candidat)",
+      "4. Cliquer sur 'Submit' une fois tous les champs et pièces jointes complétés"
+    ],
+    "contacts": [
+      "e.kamanzi@ur.ac.rw",
+      "registrar@ur.ac.rw",
+      "j.b.mugiraneza@ur.ac.rw",
+      "o.muvandimwe@ur.ac.rw"
+    ],
+    "liens_utiles": [
+      {
+        "label": "Formulaire de candidature en ligne",
+        "url": "https://mcfsprecruitment.ur.ac.rw/"
+      }
+    ],
+    "mots_cles": [
+      "bourse mastercard foundation",
+      "bourse rwanda master",
+      "bourse africaine master",
+      "bourse stem afrique",
+      "bourse réfugié master"
+    ],
+    "lien_candidature": "https://mcfsprecruitment.ur.ac.rw/",
+    "source_url": "manuel",
+    "statut": "fermé",
+    "resume": "Le programme de bourses Mastercard Foundation à l'Université du Rwanda offre 30 bourses complètes de Master pour l'année académique 2026-2027, destinées aux jeunes Africains talentueux mais économiquement défavorisés, avec une priorité aux femmes, réfugiés et personnes handicapées. Les candidats doivent déjà avoir postulé à l'admission à l'Université du Rwanda et remplir les critères d'éligibilité. La date limite de candidature est le 22 août 2026.",
+    "imageUrl": "/docs/Recrutement-en-ligne-des-tudiants-de-troisi-me-cycle.webp",
+    "extrait_le": "2026-07-27T03:26:29",
+    "slug": "bourse-mastercard-rwanda-master-2026"
   },
   {
     "titre": "Appel à lettres d'intention : Aborder les domaines négligés de la santé et des droits sexuels et reproductifs en Afrique subsaharienne (ANeSA)",
@@ -34262,6 +35019,91 @@
     "imageUrl": "/docs/Programme-de-r-invitation-pour-les-anciens-boursiers-DAAD.webp",
     "extrait_le": "2026-07-09T02:49:07",
     "slug": "reinvitation-anciens-boursiers-daad-2027"
+  },
+  {
+    "titre": "Concours de recrutement en Master Professionnel à l'École des Assistants Médicaux (EAM) de l'Université de Lomé - Année académique 2026-2027",
+    "seo_slug": "master-eam-universite-lome-2026",
+    "organisation": "Université de Lomé",
+    "montant": null,
+    "devise": null,
+    "type_financement": "non spécifié",
+    "deadline": "2026-09-25",
+    "deadline_texte": "Dépôt des dossiers du lundi 7 septembre 2026 au vendredi 25 septembre 2026, de 8h00 à 12h00 et de 15h00 à 17h00",
+    "niveau_etudes": [
+      "Master"
+    ],
+    "domaines": [
+      "Anesthésie et Réanimation",
+      "Radiologie et Imagerie Médicale",
+      "Santé Environnementale",
+      "Instrumentation Chirurgicale des Blocs Opératoires",
+      "Santé Mentale",
+      "Ophtalmologie",
+      "Soins Obstétricaux et Néonataux"
+    ],
+    "pays_eligibles": [
+      "Togo",
+      "Étrangers"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Français",
+    "documents_requis": [
+      "Lettre de motivation manuscrite adressée au directeur de l'EAM, précisant la spécialité choisie",
+      "Copie légalisée du diplôme de BAC II",
+      "Copie légalisée du DUT de l'EAM ou de la Licence Professionnelle de l'ENAM",
+      "Copie légalisée de la Licence LMD de la spécialité de son option ou d'un diplôme jugé équivalent",
+      "Copies légalisées de tous les relevés de notes du parcours Licence LMD",
+      "Justification des acquis ou expérience professionnelle (copies légalisées d'attestations d'emploi, de stages professionnels)",
+      "Copie légalisée de l'acte de naissance",
+      "Copie légalisée ou duplicata du certificat de nationalité",
+      "Curriculum vitae détaillé",
+      "Copie légalisée de la carte d'identité nationale ou du passeport en cours de validité",
+      "Certificat médical attestant que le candidat est apte à continuer ses études à l'Université",
+      "Autorisation du Ministère de tutelle ou de l'autorité administrative dont relève le candidat ou la candidate (pour les fonctionnaires)",
+      "Quittance (original) des frais d'étude de dossier, portant le nom du candidat, d'un montant de 15 000 FCFA pour les nationaux et 20 000 FCFA pour les étrangers, payable sur le compte de l'UL banque IB BANK n° 024 01030006429700111 01 ou ECOBANK N TG 055 01708 140004450003 40"
+    ],
+    "avantages": [],
+    "eligibilite": [
+      "Être titulaire d'une Licence LMD de la spécialité de son option ou d'un diplôme jugé équivalent",
+      "Pour le Master Professionnel en Soins Obstétricaux et Néonataux : avoir obtenu une licence professionnelle en Sciences infirmières, option : Soins obstétricaux et néonataux, ou être professionnel Sage-femme ou maïeuticien nanti d'un diplôme équivalent",
+      "Être étudiant, professionnel fonctionnaire ou contractuel",
+      "Pour les fonctionnaires : autorisation du Ministère de tutelle ou de l'autorité administrative",
+      "Pour les étrangers : admission sur étude de dossiers"
+    ],
+    "procedure_etapes": [
+      "Constituer le dossier de candidature avec les pièces requises",
+      "Payer les frais d'étude de dossier (15 000 FCFA pour les nationaux, 20 000 FCFA pour les étrangers) sur le compte de l'UL banque IB BANK n° 024 01030006429700111 01 ou ECOBANK N TG 055 01708 140004450003 40",
+      "Déposer le dossier complet au secrétariat de l'EAM, sis au CHU-Sylvanus Olympio, du lundi 7 septembre 2026 au vendredi 25 septembre 2026, de 8h00 à 12h00 et de 15h00 à 17h00",
+      "Participer à la présélection sur la base de la moyenne arithmétique des notes obtenues dans sept (7) UE de la Licence préparant à la spécialité (moyenne ≥ 12)",
+      "Passer l'épreuve d'entretien individuel (culture générale et expérience professionnelle) si présélectionné",
+      "Passer l'épreuve écrite de spécialité si retenu après l'entretien",
+      "Attendre les résultats publiés le 9 octobre 2026"
+    ],
+    "contacts": [
+      "+228 22 21 51 12"
+    ],
+    "liens_utiles": [
+      {
+        "label": "Site officiel de l'Université de Lomé",
+        "url": "http://www.univ-lome.tg"
+      }
+    ],
+    "mots_cles": [
+      "master professionnel",
+      "EAM",
+      "Université de Lomé",
+      "concours",
+      "Togo",
+      "santé",
+      "2026-2027"
+    ],
+    "lien_candidature": "http://www.univ-lome.tg",
+    "source_url": "manuel",
+    "statut": "fermé",
+    "resume": "L'Université de Lomé ouvre un concours de recrutement pour le cycle Master Professionnel à l'École des Assistants Médicaux (EAM) pour l'année académique 2026-2027. Sept spécialités sont proposées, allant de l'anesthésie à la santé mentale. Les candidats doivent être titulaires d'une Licence LMD ou équivalent, et déposer un dossier complet entre le 7 et le 25 septembre 2026. Le concours comprend une présélection, un entretien et une épreuve écrite, avec des résultats attendus le 9 octobre 2026.",
+    "imageUrl": null,
+    "extrait_le": "2026-08-03T07:45:40",
+    "slug": "master-eam-universite-lome-2026"
   },
   {
     "titre": "Appel multilatéral de recherche SGCI soutenant STISA 2034 : faire progresser les priorités de l'Afrique en matière de science, technologie et innovation",
@@ -38363,6 +39205,98 @@
     "imageUrl": null,
     "extrait_le": "2026-09-27T23:35:44",
     "slug": "bourse-voyage-biologistes-2026"
+  },
+  {
+    "titre": "Bourses Jean Monnet du Centre Robert Schuman",
+    "seo_slug": "bourse-jean-monnet-postdoctorat-2027",
+    "organisation": "Centre Robert Schuman d'études avancées, Institut universitaire européen (IUE)",
+    "montant": null,
+    "devise": null,
+    "type_financement": "bourse complète",
+    "deadline": "2026-10-23",
+    "deadline_texte": "23 octobre 2026 à 14h00 (CEST)",
+    "niveau_etudes": [
+      "Post-doctorat"
+    ],
+    "domaines": [
+      "Études européennes",
+      "Sciences sociales",
+      "Recherche"
+    ],
+    "pays_eligibles": [
+      "Toutes nationalités"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais (recommandé) ou autre langue",
+    "documents_requis": [
+      "CV avec liste de publications (PDF)",
+      "Lettre de motivation (1 à 2 pages, PDF)",
+      "Proposition de recherche (2 à 4 pages, PDF)",
+      "Copie du passeport (JPG)",
+      "Deux lettres de recommandation (soumises en ligne par les référents)"
+    ],
+    "avantages": [
+      "Bourse d'un an",
+      "Participation à la vie académique du Centre",
+      "Collaboration avec des chercheurs et postdoctorants",
+      "Possibilité de participer au programme postdoctoral de l'IUE"
+    ],
+    "eligibilite": [
+      "Avoir obtenu un doctorat plus de 5 ans avant le début de la bourse (pour 2027-2028, doctorat obtenu avant le 1er septembre 2022)",
+      "Projet de recherche s'inscrivant dans les thèmes du Centre",
+      "Toutes nationalités éligibles",
+      "Les candidats polonais titulaires d'un doctorat depuis plus de 5 ans sont éligibles à une bourse spécifique du ministère polonais"
+    ],
+    "procedure_etapes": [
+      "1. Enregistrer votre candidature en ligne le plus tôt possible (fournir vos informations personnelles et celles de vos référents)",
+      "2. Les référents soumettent leurs lettres de recommandation en ligne avant la date limite",
+      "3. Compléter et soumettre la candidature en ligne avec les pièces justificatives avant le 23 octobre 2026 à 14h00 CEST",
+      "4. Les candidatures sont examinées sur la base du projet de recherche et du CV"
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Page du programme de bourses",
+        "url": "https://www.eui.eu/apply?id=jean-monnet-fellowships"
+      },
+      {
+        "label": "Section Recherche du Centre Robert Schuman",
+        "url": "https://www.eui.eu/en/academic-units/robert-schuman-centre-for-advanced-studies/research-at-the-robert-schuman-centre-for-advanced-studies"
+      },
+      {
+        "label": "Programme Max Weber pour les études postdoctorales",
+        "url": "https://www.eui.eu/en/academic-units/max-weber-programme-for-postdoctoral-studies"
+      },
+      {
+        "label": "Déclaration de confidentialité - Candidatures et admissions - Postgraduate",
+        "url": "https://www.eui.eu/Documents/ServicesAdmin/AcademicService/DoctoralProgramme/PrivacyStatement-ApplicationsandAdmissions-Postgraduate.pdf"
+      },
+      {
+        "label": "Politique de protection des données de l'IUE",
+        "url": "https://www.eui.eu/Documents/AboutEUI/Organization/PresidentDecisionOnPrivacy.pdf"
+      },
+      {
+        "label": "Lignes directrices de l'IUE sur l'utilisation responsable de l'IA dans la recherche",
+        "url": "https://www.eui.eu/Documents/ServicesAdmin/DeanOfStudies/ResearchEthics/2024.06-Ethics-Commitee-EUI-GENAI-DIGITAL.pdf"
+      }
+    ],
+    "mots_cles": [
+      "bourse Jean Monnet",
+      "post-doctorat",
+      "Centre Robert Schuman",
+      "IUE",
+      "bourse recherche",
+      "études européennes",
+      "bourse 2027-2028",
+      "bourse postdoctorale"
+    ],
+    "lien_candidature": "https://www.eui.eu/apply?id=jean-monnet-fellowships",
+    "source_url": "manuel",
+    "statut": "fermé",
+    "resume": "Le Centre Robert Schuman d'études avancées offre jusqu'à 20 bourses Jean Monnet d'un an pour des chercheurs postdoctoraux ayant obtenu leur doctorat depuis plus de cinq ans. Les boursiers sont sélectionnés sur la base d'un projet de recherche et de leur CV, et doivent s'engager activement dans la vie académique du Centre. La date limite de candidature est le 23 octobre 2026 à 14h00 CEST. Toutes les nationalités sont éligibles, avec une opportunité spécifique pour les candidats polonais.",
+    "imageUrl": null,
+    "extrait_le": "2026-10-05T01:07:49",
+    "slug": "bourse-jean-monnet-postdoctorat-2027"
   },
   {
     "titre": "Bourse de doctorat en méthodes mathématiques axées sur les données pour les véhicules sous-marins autonomes",
@@ -44999,6 +45933,468 @@
     "pdfLabel": null,
     "extrait_le": "2026-11-15T02:24:58",
     "slug": "bourse-simons-biologie-vegetale-postdoc-2027"
+  },
+  {
+    "titre": "Programme de bourses postdoctorales et de recherche 2027-2028 du Center for Information Technology Policy (CITP) de l'Université de Princeton",
+    "seo_slug": "bourse-citp-princeton-2027-2028",
+    "organisation": "Center for Information Technology Policy (CITP), Princeton University",
+    "montant": null,
+    "devise": "USD",
+    "type_financement": "bourse complète",
+    "deadline": "2026-12-07",
+    "deadline_texte": "7 décembre 2026 à 23h59 EST",
+    "niveau_etudes": [
+      "Doctorat",
+      "Postdoctorat"
+    ],
+    "domaines": [
+      "Technologie",
+      "Politique publique",
+      "Sciences sociales",
+      "Informatique",
+      "Intelligence artificielle",
+      "Science des données",
+      "Confidentialité et sécurité"
+    ],
+    "pays_eligibles": [
+      "Tous les pays"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais",
+    "documents_requis": [],
+    "avantages": [
+      "Programme entièrement financé",
+      "Recherche en personne à Princeton, New Jersey",
+      "Collaboration avec des professeurs, chercheurs, étudiants et autres fellows",
+      "Participation aux programmes publics (ateliers, séminaires, conférences)",
+      "Poste de postdoctorant ou de chercheur plus senior",
+      "Nomination typique de 12 mois, renouvelable une seconde année selon performance et financement",
+      "Option d'enseignement pour les postdoctorants, sous réserve d'inscriptions suffisantes et d'approbation du doyen de la faculté"
+    ],
+    "eligibilite": [
+      "Pour la piste Postdoctoral Research Associate : avoir récemment obtenu ou être sur le point d'obtenir un doctorat (Ph.D.)",
+      "Travailler sur la compréhension et l'amélioration de la relation entre technologie et société",
+      "Les candidats doivent être en mesure de participer en personne au CITP sur le campus de l'Université de Princeton à Princeton, New Jersey",
+      "Les candidats peuvent postuler à plusieurs pistes"
+    ],
+    "procedure_etapes": [
+      "1. Choisir la ou les pistes de bourse (Postdoctoral Research Associate, Visiting Research Scholar, Microsoft Visiting Research Scholar)",
+      "2. Préparer les documents requis (non spécifiés dans le texte)",
+      "3. Soumettre la candidature via le lien Interfolio correspondant à chaque piste",
+      "4. Respecter la date limite du 7 décembre 2026, 23h59 EST pour une considération complète"
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Candidature Postdoctoral Research Associate",
+        "url": "https://apply.interfolio.com/194712"
+      },
+      {
+        "label": "Candidature Visiting Research Scholar (Visiting Professional)",
+        "url": "https://apply.interfolio.com/194737"
+      },
+      {
+        "label": "Candidature Microsoft Visiting Research Scholar (Visiting Professor)",
+        "url": "https://apply.interfolio.com/194745"
+      },
+      {
+        "label": "Site officiel du CITP",
+        "url": "https://citp.princeton.edu"
+      },
+      {
+        "label": "Blog du CITP",
+        "url": "https://blog.citp.princeton.edu"
+      },
+      {
+        "label": "DeCenter (embauche conjointe)",
+        "url": "https://decenter.princeton.edu/"
+      }
+    ],
+    "mots_cles": [
+      "bourse Princeton",
+      "CITP fellowship",
+      "bourse postdoctorale",
+      "bourse technologie et société",
+      "bourse politique publique",
+      "bourse intelligence artificielle",
+      "bourse science des données",
+      "bourse confidentialité et sécurité",
+      "bourse États-Unis",
+      "bourse 2027-2028"
+    ],
+    "lien_candidature": "https://apply.interfolio.com/194712",
+    "source_url": "https://blog.citp.princeton.edu/2026/11/03/2027-28-fellows-applications-are-now-open/?fbclid=IwY2xjawVl6UJleHRuA2FlbQIxMABwZG9mAWJyaWQRMTJlUlNzczJtYm93dU5SZTVzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfoWP49gH1LeeFDayaoXc3XIDMiisGUvYDhO2Zi9AgCltbNGtEkw_JTxYtzjY_aem_KbxlYZITejiU6YyLqbm0og",
+    "statut": "fermé",
+    "resume": "Le Center for Information Technology Policy (CITP) de l'Université de Princeton ouvre les candidatures pour son programme de bourses 2027-2028, destiné aux chercheurs et praticiens travaillant à l'intersection de la technologie, de la politique publique et de la société. Ce programme compétitif et entièrement financé offre un environnement de recherche interdisciplinaire à Princeton, New Jersey, avec trois pistes : chercheur postdoctoral, chercheur invité et chercheur invité Microsoft. Les candidats doivent soumettre leur dossier via Interfolio avant le 7 décembre 2026 à 23h59 EST pour une considération complète.",
+    "imageUrl": "/docs/le-programme-fellows-au-citp.png",
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-11-15T02:27:08",
+    "slug": "bourse-citp-princeton-2027-2028"
+  },
+  {
+    "titre": "Bourses de l'Université de Maastricht pour étudiants internationaux",
+    "seo_slug": "bourses-universite-maastricht-internationaux-2027",
+    "organisation": "Maastricht University (UM)",
+    "montant": null,
+    "devise": "EUR",
+    "type_financement": "bourse partielle ou complète",
+    "deadline": "2026-12-08",
+    "deadline_texte": "8 décembre 2026 (pour la bourse Maastricht University NL-High Potential et UM Social Justice Scholarship)",
+    "niveau_etudes": [
+      "Bachelor",
+      "Master"
+    ],
+    "domaines": [
+      "Tous les domaines",
+      "Global Studies",
+      "Globalisation et droit",
+      "Politiques publiques",
+      "Développement humain",
+      "Sciences et ingénierie",
+      "Sciences de la santé",
+      "Droit",
+      "Psychologie et neurosciences",
+      "Économie et gestion",
+      "Arts et sciences sociales"
+    ],
+    "pays_eligibles": [
+      "Tous les pays",
+      "Non-UE/EEE",
+      "UE/EEE",
+      "Suisse",
+      "Suriname",
+      "Chine",
+      "Allemagne",
+      "Belgique",
+      "Luxembourg",
+      "France",
+      "Pays-Bas",
+      "États-Unis"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais",
+    "documents_requis": [
+      "CV",
+      "Lettre de motivation",
+      "Relevés de notes",
+      "Preuve de compétences linguistiques",
+      "Preuve de besoin financier",
+      "Formulaire de candidature en ligne"
+    ],
+    "avantages": [
+      "Frais de scolarité",
+      "Frais de subsistance",
+      "Assurance",
+      "Visa",
+      "Billet d'avion",
+      "Bourse mensuelle"
+    ],
+    "eligibilite": [
+      "Excellence académique",
+      "Engagement extrascolaire",
+      "Citoyenneté active",
+      "Besoin financier",
+      "Être admis dans un programme d'études de l'UM",
+      "Nationalité éligible",
+      "Programme d'études éligible",
+      "Ne pas avoir déjà obtenu un diplôme de l'UM",
+      "Ne pas être éligible à d'autres bourses UM"
+    ],
+    "procedure_etapes": [
+      "1. Vérifier les critères d'éligibilité",
+      "2. Postuler à un programme d'études de l'UM",
+      "3. Trouver une bourse via le guide des bourses",
+      "4. Soumettre une demande de bourse en ligne",
+      "5. Fournir les documents requis",
+      "6. Attendre la décision"
+    ],
+    "contacts": [
+      "scholarships@maastrichtuniversity.nl"
+    ],
+    "liens_utiles": [
+      {
+        "label": "Guide des bourses",
+        "url": "https://www.maastrichtuniversity.nl/support/your-studies-begin/international-students-coming-maastricht/scholarships/scholarship-guide"
+      },
+      {
+        "label": "Programmes de master participants (NL-High Potential)",
+        "url": "https://www.maastrichtuniversity.nl/media/58116"
+      },
+      {
+        "label": "Programmes de master participants (Brightlands)",
+        "url": "https://www.maastrichtuniversity.nl/file/um-brightlands-studyprogrammes-2026-2027-0pdf"
+      },
+      {
+        "label": "Programmes participants (Changemaker)",
+        "url": "https://www.maastrichtuniversity.nl/file/participating-programmes-changemaker-scholarshipdocx"
+      },
+      {
+        "label": "Programmes de bachelor participants (FGS)",
+        "url": "https://www.maastrichtuniversity.nl/file/lijstje-ba-programmas-26-270docx"
+      }
+    ],
+    "mots_cles": [
+      "bourse université maastricht",
+      "bourse master international",
+      "bourse bachelor international",
+      "bourse non-UE",
+      "bourse 2027",
+      "bourse Maastricht University",
+      "bourse NL-High Potential",
+      "bourse UM"
+    ],
+    "lien_candidature": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships",
+    "source_url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships?fbclid=IwY2xjawTdJutleHRuA2FlbQIxMABicmlkETE5WmdFWlFWUkdPMkJXVkhPc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHgsj2DHb8r9NXqip-TdedKDzPea-mJ0SPtE8t53N7aXYk4VcDgGX_XnE0n4R_aem_So07DmVe2w0r5AjfIyOSMg",
+    "statut": "fermé",
+    "resume": "L'Université de Maastricht (UM) offre une variété de bourses aux étudiants internationaux de tous niveaux (Bachelor et Master) pour favoriser l'excellence académique et l'engagement citoyen. Les bourses UM comprennent notamment la prestigieuse bourse NL-High Potential, qui couvre les frais de scolarité et les frais de subsistance, ainsi que d'autres bourses spécifiques comme la UM Brightlands Talent Scholarship et la UM Social Justice Scholarship. Les candidats doivent d'abord être admis dans un programme d'études de l'UM, puis postuler à une seule bourse. Les critères de sélection incluent l'excellence académique, l'engagement extrascolaire, la citoyenneté active et le besoin financier. Les candidatures pour l'année académique 2027/28 ouvrent en octobre 2026, avec des dates limites variables selon la bourse.",
+    "imageUrl": null,
+    "extrait_le": "2026-08-03T15:33:52",
+    "slug": "bourses-universite-maastricht-internationaux-2027"
+  },
+  {
+    "titre": "Bourses de doctorat NERC financées par le programme CREATES DLA de l'Université de Cambridge",
+    "seo_slug": "bourse-nerc-doctorat-cambridge-2027",
+    "organisation": "University of Cambridge (NERC CREATES DLA)",
+    "montant": null,
+    "devise": null,
+    "type_financement": "bourse complète",
+    "deadline": "2026-12-08",
+    "deadline_texte": "8 décembre 2026 ou 6 janvier 2027 (selon le cours de premier choix)",
+    "niveau_etudes": [
+      "Doctorat"
+    ],
+    "domaines": [
+      "Changement climatique et processus environnementaux",
+      "Biologie et conservation",
+      "Terre solide et risques géologiques",
+      "Sciences de l'environnement"
+    ],
+    "pays_eligibles": [
+      "Royaume-Uni",
+      "International"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais",
+    "documents_requis": [
+      "Formulaire de candidature en ligne",
+      "Relevés de notes",
+      "Deux références académiques",
+      "Preuve de maîtrise de l'anglais",
+      "Résumé de 250 mots des intérêts de recherche",
+      "Liste des directeurs de recherche potentiels",
+      "Liste des sujets de recherche"
+    ],
+    "avantages": [
+      "Financement complet pour 3,5 ans",
+      "Frais de scolarité",
+      "Allocation de subsistance",
+      "Frais de recherche",
+      "Formation avancée"
+    ],
+    "eligibilite": [
+      "Diplôme de premier cycle avec mention 2.1 ou équivalent (CGPA 3.5/4.0)",
+      "Deux références exceptionnelles",
+      "Maîtrise de l'anglais",
+      "Sujet de recherche dans le domaine du NERC"
+    ],
+    "procedure_etapes": [
+      "1. Parcourir la liste des sujets et directeurs de recherche pour trouver ceux qui vous intéressent.",
+      "2. Contacter les directeurs de recherche potentiels avant de postuler.",
+      "3. Vérifier votre éligibilité à l'admission (diplôme, références, anglais).",
+      "4. Postuler via le portail de candidature de l'Université de Cambridge.",
+      "5. Sélectionner le trimestre Michaelmas 2027 (01-oct-2027).",
+      "6. Dans la section financement, cocher 'Oui - Je souhaite postuler pour un financement'.",
+      "7. Remplir la section UKRI en répondant 'oui' et lister les sujets et directeurs du CREATES DLA.",
+      "8. Fournir un résumé de 250 mots de vos intérêts de recherche dans le domaine du NERC.",
+      "9. Indiquer les sujets et directeurs par ordre de priorité.",
+      "10. Soumettre tous les documents justificatifs, y compris les références, avant la date limite."
+    ],
+    "contacts": [
+      "dtp-admin@esc.cam.ac.uk"
+    ],
+    "liens_utiles": [
+      {
+        "label": "Portail de candidature",
+        "url": "https://www.postgraduate.study.cam.ac.uk/application-process/applicant-portal-and-self-service-account"
+      },
+      {
+        "label": "Informations sur le financement",
+        "url": "https://nercdtp.esc.cam.ac.uk/prospective-students/funding-information-0"
+      },
+      {
+        "label": "Liste des directeurs de recherche",
+        "url": "https://nercdtp.esc.cam.ac.uk/creates-dla-welcoming-students-subject-funding-decision-expected-late-september/dla-supervisors"
+      },
+      {
+        "label": "Thème Changement climatique et processus environnementaux",
+        "url": "https://nercdtp.esc.cam.ac.uk/StaffDirectory/climate-and-environmental-science"
+      },
+      {
+        "label": "Thème Biologie et conservation",
+        "url": "https://nercdtp.esc.cam.ac.uk/StaffDirectory/biology-and-conservation"
+      },
+      {
+        "label": "Thème Terre solide et risques géologiques",
+        "url": "https://nercdtp.esc.cam.ac.uk/StaffDirectory/solid-earth-and-natural-hazards"
+      },
+      {
+        "label": "Domaine de recherche du NERC",
+        "url": "https://www.ukri.org/councils/nerc/guidance-for-applicants/how-to-submit-your-application/research-area-selection-in-je-s/"
+      },
+      {
+        "label": "Exigences linguistiques",
+        "url": "https://www.graduate.study.cam.ac.uk/international-students/competence-english/will-i-have-language-requirement"
+      },
+      {
+        "label": "Admissions postgraduées",
+        "url": "http://www.graduate.study.cam.ac.uk/"
+      },
+      {
+        "label": "Département de chimie - dates limites",
+        "url": "https://www.ch.cam.ac.uk/pgapp/postgraduate-admissions-home"
+      },
+      {
+        "label": "Département de géographie - dates limites",
+        "url": "https://www.geog.cam.ac.uk/graduate/phd/"
+      },
+      {
+        "label": "Gates Cambridge - calendrier",
+        "url": "https://www.gatescambridge.org/apply/timeline"
+      }
+    ],
+    "mots_cles": [
+      "bourse doctorat Cambridge",
+      "NERC CREATES DLA",
+      "financement PhD environnement",
+      "bourse sciences environnementales",
+      "doctorat Royaume-Uni",
+      "bourse NERC",
+      "Cambridge PhD funding",
+      "bourse études doctorales"
+    ],
+    "lien_candidature": "https://www.postgraduate.study.cam.ac.uk/application-process/applicant-portal-and-self-service-account",
+    "source_url": "https://nercdtp.esc.cam.ac.uk/prospective-students/how-apply-updated-2026-entry?fbclid=IwY2xjawU7wz5leHRuA2FlbQIxMABwZG9mAWJyaWQRMWZuWllWdDlJZ1l5bU9ydVBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEe7CdG1J7mKHsAL3f-THa6a94hzrZ35q1gtwMW-zRVLJ1NkyaQj-gzSI6eD3M_aem_VsVPcCeRlrZfjFlf-NmWAw",
+    "statut": "fermé",
+    "resume": "L'Université de Cambridge offre quinze bourses de doctorat de 3,5 ans financées par le NERC dans le cadre du programme CREATES Doctoral Landscape Award (DLA). Ces bourses couvrent les frais de scolarité, une allocation de subsistance et les frais de recherche pour les étudiants débutant en octobre 2027. Les candidats doivent postuler via le portail de candidature de l'Université et respecter la date limite du cours choisi, soit le 8 décembre 2026 ou le 6 janvier 2027. Le programme encourage la diversité et l'inclusion, et les sujets de recherche doivent s'inscrire dans le domaine du NERC.",
+    "imageUrl": null,
+    "extrait_le": "2026-10-14T04:10:19",
+    "slug": "bourse-nerc-doctorat-cambridge-2027"
+  },
+  {
+    "titre": "Financement des études postuniversitaires à l'Université de Cambridge",
+    "seo_slug": "bourse-postgraduate-cambridge-2027",
+    "organisation": "University of Cambridge",
+    "montant": null,
+    "devise": null,
+    "type_financement": "bourse complète ou partielle",
+    "deadline": "2026-12-08",
+    "deadline_texte": "8 décembre 2026 (date limite principale pour l'admission 2027/28) et 6 janvier 2027 (deuxième date limite). Pour les citoyens américains candidats à la bourse Gates Cambridge, la date limite est le 14 octobre 2026. Les candidatures doivent être soumises avant 23h59 GMT.",
+    "niveau_etudes": [
+      "Master",
+      "Doctorat"
+    ],
+    "domaines": [
+      "Tous les domaines"
+    ],
+    "pays_eligibles": [
+      "Tous les pays"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais (niveau requis selon le programme)",
+    "documents_requis": [
+      "Formulaire de candidature en ligne",
+      "Relevés de notes",
+      "Lettres de recommandation",
+      "CV",
+      "Lettre de motivation",
+      "Preuve de proficiency en anglais",
+      "Autres documents spécifiques au programme"
+    ],
+    "avantages": [
+      "Prise en charge totale ou partielle des frais de scolarité",
+      "Prise en charge des frais de vie",
+      "Possibilité de bourse complète couvrant frais de scolarité et frais de vie",
+      "Autres avantages selon la bourse spécifique"
+    ],
+    "eligibilite": [
+      "Être admis à un programme de troisième cycle à l'Université de Cambridge",
+      "Répondre aux critères spécifiques de chaque bourse",
+      "Souvent réservé aux nouveaux étudiants",
+      "Certaines bourses peuvent exiger la sélection d'un collège spécifique",
+      "Les citoyens américains peuvent postuler à la bourse Gates Cambridge avec une date limite spécifique"
+    ],
+    "procedure_etapes": [
+      "1. Rechercher les opportunités de financement au moins un an avant le début du cours.",
+      "2. Vérifier la date limite de financement spécifique à votre cours sur la page du cours.",
+      "3. Remplir la demande d'admission au cours via le portail de candidature (Applicant Portal).",
+      "4. Cocher la case 'Oui - Je souhaite postuler pour un financement' dans la section financement du portail.",
+      "5. Pour certaines bourses, fournir des informations supplémentaires ou répondre à des questions additionnelles.",
+      "6. Soumettre la candidature complète (y compris les références) avant la date limite de financement à 23h59 GMT.",
+      "7. Pour les bourses nécessitant une candidature séparée, remplir le formulaire spécifique et respecter les dates limites indiquées.",
+      "8. Contacter directement les organismes de financement externes pour leurs propres procédures.",
+      "9. Suivre l'état de la candidature et attendre les décisions de financement (généralement entre février et juin)."
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Recherche de financement (Funding Search)",
+        "url": "https://www.student-funding.cam.ac.uk/"
+      },
+      {
+        "label": "Page du cours pour vérifier la date limite",
+        "url": "https://www.postgraduate.study.cam.ac.uk/node/2627"
+      },
+      {
+        "label": "Statistiques de financement 2025/26",
+        "url": "/download/postgraduate-funding-statistics"
+      },
+      {
+        "label": "Sites des départements",
+        "url": "https://www.postgraduate.study.cam.ac.uk/node/81"
+      },
+      {
+        "label": "Sites des collèges",
+        "url": "https://www.postgraduate.study.cam.ac.uk/node/208"
+      },
+      {
+        "label": "Programmes de formation doctorale",
+        "url": "https://www.postgraduate.study.cam.ac.uk/node/38342"
+      },
+      {
+        "label": "Bourses et projets de recherche financés",
+        "url": "https://www.jobs.cam.ac.uk/job/?category=6"
+      },
+      {
+        "label": "Centre de ressources pour l'accessibilité et le handicap",
+        "url": "https://www.disability.admin.cam.ac.uk/funding"
+      },
+      {
+        "label": "Financement externe et prêts",
+        "url": "https://www.postgraduate.study.cam.ac.uk/node/41652"
+      },
+      {
+        "label": "FAQ sur le financement",
+        "url": "https://camadmissions.zendesk.com/hc/en-gb/categories/7225552078994-Funding"
+      }
+    ],
+    "mots_cles": [
+      "bourse Cambridge",
+      "financement postgraduate",
+      "bourse master Cambridge",
+      "bourse doctorat Cambridge",
+      "bourse Gates Cambridge",
+      "financement études supérieures",
+      "bourse internationale Cambridge",
+      "comment financer ses études à Cambridge"
+    ],
+    "lien_candidature": "https://www.postgraduate.study.cam.ac.uk/funding",
+    "source_url": "https://www.postgraduate.study.cam.ac.uk/funding?fbclid=IwY2xjawVe0-1leHRuA2FlbQIxMABwZG9mAWJyaWQRMWR2TU9IdUozd1Y2M1pwcFNzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfP4quGK26Ec4DWZW5i_ZVkSMDSlmwo566nNwrq366GXmTaxmZpcGZ0DkkaWY_aem_L4FHkDVLkIh1AYgUzcfrng",
+    "statut": "fermé",
+    "resume": "L'Université de Cambridge offre de nombreuses opportunités de financement pour les études postuniversitaires, couvrant jusqu'à la totalité des frais de scolarité et de vie. Environ 64% des doctorants et 14% des étudiants en master bénéficient d'un financement complet. Les candidats doivent postuler via le portail de candidature en cochant la case de financement et respecter les dates limites spécifiques à leur cours, généralement en décembre ou janvier. Les bourses les plus prestigieuses, comme la bourse Gates Cambridge, ont des dates limites anticipées. Il est conseillé de commencer ses recherches au moins un an à l'avance.",
+    "imageUrl": null,
+    "extrait_le": "2026-11-09T17:28:47",
+    "slug": "bourse-postgraduate-cambridge-2027"
   },
   {
     "titre": "Bourse Rhodes 2027 pour les candidats internationaux (hors pays spécifiques)",

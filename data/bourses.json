@@ -2726,6 +2726,172 @@
     "slug": "bourse-emile-boutmy-sciences-po-2027"
   },
   {
+    "titre": "Bourses de la Reine Elizabeth pour le Commonwealth",
+    "seo_slug": "bourse-queen-elizabeth-commonwealth-2027",
+    "organisation": "Association des Universités du Commonwealth (ACU)",
+    "montant": null,
+    "devise": null,
+    "type_financement": "bourse complète",
+    "deadline": "2027-01-13",
+    "deadline_texte": "13 janvier 2027 à 15h00 UTC",
+    "niveau_etudes": [
+      "Master"
+    ],
+    "domaines": [
+      "Agriculture",
+      "Écologie",
+      "Environnement",
+      "Épidémiologie",
+      "Science alimentaire",
+      "Énergie renouvelable",
+      "Santé publique",
+      "Gérontologie",
+      "Éducation à la santé",
+      "Gestion de la santé",
+      "Technologie alimentaire",
+      "Recherche biomédicale",
+      "Génie mécanique",
+      "Design et médias interactifs",
+      "Physique",
+      "Gestion des ressources en eau",
+      "Économie de la santé",
+      "Statistiques médicales"
+    ],
+    "pays_eligibles": [
+      "Eswatini",
+      "Ghana",
+      "Jamaïque",
+      "Kenya",
+      "Lesotho",
+      "Sri Lanka",
+      "Ouganda"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais",
+    "documents_requis": [
+      "Formulaire de candidature QECS",
+      "Candidature à l'université d'accueil",
+      "Relevés de notes",
+      "Diplômes",
+      "Certificat de langue anglaise (si applicable)",
+      "Lettre de motivation",
+      "CV"
+    ],
+    "avantages": [
+      "Frais de scolarité entièrement financés",
+      "Allocation de subsistance (stipend) pour la durée de la bourse",
+      "Billets d'avion aller-retour en classe économique vers le pays d'accueil",
+      "Allocation d'arrivée unique",
+      "Subvention de soutien à la recherche (sur demande uniquement, sous réserve d'approbation)"
+    ],
+    "eligibilite": [
+      "Être ressortissant d'un pays du Commonwealth",
+      "Avoir obtenu au minimum une mention 2:1 ou équivalent au niveau undergraduate",
+      "Être engagé à créer le changement dans sa communauté",
+      "S'engager à suivre un master de deux ans dans une université membre de l'ACU dans un pays à revenu faible ou intermédiaire",
+      "Soumettre une candidature à l'université d'accueil pour le cours choisi"
+    ],
+    "procedure_etapes": [
+      "1. Consulter la liste des pays et universités proposant des bourses pour ce cycle.",
+      "2. Vérifier que vous avez obtenu au minimum une mention 2:1 ou équivalent au niveau undergraduate.",
+      "3. Visiter le site web de l'université choisie pour plus d'informations sur le cours.",
+      "4. Remplir et soumettre une candidature QECS pour l'université/cours choisi en cliquant sur le bouton 'Apply now'.",
+      "5. Créer un compte myACU si vous n'en avez pas déjà un.",
+      "6. Soumettre une candidature à l'université choisie pour l'admission au cours."
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Formulaire de candidature QECS",
+        "url": "https://crm.acu.ac.uk/form/qecs-2027-28-c1"
+      },
+      {
+        "label": "Guide de candidature QECS",
+        "url": "https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/queen-elizabeth-commonwealth-scholarships/qecs-application-guidance/"
+      },
+      {
+        "label": "FAQ de candidature QECS",
+        "url": "https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/queen-elizabeth-commonwealth-scholarships/queen-elizabeth-commonwealth-scholarships-application-faqs/"
+      },
+      {
+        "label": "Créer un compte myACU",
+        "url": "https://crm.acu.ac.uk/form/create-a-new-myacu-account"
+      },
+      {
+        "label": "Université d'Eswatini - Programmes",
+        "url": "https://www.uneswa.ac.sz/academics/graduate_programmes/"
+      },
+      {
+        "label": "KNUST - MPhil Field Epidemiology and Applied Statistics",
+        "url": "https://sph.knust.edu.gh/departments/epidemiology-and-biostatistics"
+      },
+      {
+        "label": "KNUST - MPhil Food Science and Technology",
+        "url": "https://foodscience.knust.edu.gh/"
+      },
+      {
+        "label": "KNUST - MPhil Renewable Energy Technologies",
+        "url": "https://mech.knust.edu.gh/graduate"
+      },
+      {
+        "label": "UWI Mona - Master of Public Health programmes",
+        "url": "https://www.mona.uwi.edu/fms/mphilphd-public-health"
+      },
+      {
+        "label": "UWI Mona - MSc Food and Agro-Processing Technology (FAPT)",
+        "url": "https://www.mona.uwi.edu/fst/programmes/msc-food-and-agro-processing-technology-fapt"
+      },
+      {
+        "label": "UWI Mona - MSc Biomedical Research",
+        "url": "https://www.mona.uwi.edu/fms/msc-programmes"
+      },
+      {
+        "label": "Technical University of Kenya - Programmes",
+        "url": "https://intake.tukenya.ac.ke/"
+      },
+      {
+        "label": "National University of Lesotho - Programmes",
+        "url": "https://nul.ls/"
+      },
+      {
+        "label": "University of Kelaniya - Master of Health Economics",
+        "url": "https://fgs.kln.ac.lk/md/index.php/master-of-health-economics"
+      },
+      {
+        "label": "University of Kelaniya - Master of Medical Statistics",
+        "url": "https://fgs.kln.ac.lk/md/index.php/master-of-medical-statistics"
+      },
+      {
+        "label": "Makerere University - MSc Renewable Energy",
+        "url": "https://cedat.mak.ac.ug/master-of-science-in-renewable-energy/"
+      },
+      {
+        "label": "Fonds de dotation CSFP",
+        "url": "https://www.acu.ac.uk/our-work/international-mobility/csfp/"
+      }
+    ],
+    "mots_cles": [
+      "bourse",
+      "Commonwealth",
+      "master",
+      "ACU",
+      "Queen Elizabeth",
+      "études internationales",
+      "bourse complète",
+      "pays en développement",
+      "recherche"
+    ],
+    "lien_candidature": "https://crm.acu.ac.uk/form/qecs-2027-28-c1",
+    "source_url": "https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/queen-elizabeth-commonwealth-scholarships",
+    "statut": "ouvert",
+    "resume": "Les Bourses de la Reine Elizabeth pour le Commonwealth (QECS) offrent une opportunité unique de poursuivre un master de deux ans dans une université membre de l'ACU située dans un pays à revenu faible ou intermédiaire du Commonwealth. Destinées aux étudiants engagés à créer le changement dans leurs communautés, ces bourses couvrent intégralement les frais de scolarité, offrent une allocation de subsistance, des billets d'avion aller-retour et une allocation d'arrivée. En plus de l'expérience académique, les boursiers bénéficient d'un échange culturel et d'un réseau mondial durable. Les candidatures pour le cycle 2027-28 sont ouvertes du 26 novembre 2026 au 13 janvier 2027 à 15h00 UTC.",
+    "imageUrl": "/docs/programme-de-bourses-d-tudes-et-de-stages-du-commonwealth.png",
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-11T10:21:34",
+    "slug": "bourse-queen-elizabeth-commonwealth-2027"
+  },
+  {
     "titre": "Bourses de l'Institut de Doha pour les Études Supérieures",
     "seo_slug": "bourses-institut-doha-etudes-superieures",
     "organisation": "Doha Institute for Graduate Studies",

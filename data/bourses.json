@@ -1002,6 +1002,106 @@
     "slug": "bourse-kfupm-master-doctorat-arabie-saoudite-2026"
   },
   {
+    "titre": "Bourse d'excellence Erasmus Mundus NOHA+ pour le Master conjoint en Action Humanitaire Internationale",
+    "seo_slug": "bourse-noha-erasmus-master-humanitaire-2026",
+    "organisation": "NOHA+ Erasmus Mundus Joint Master's Degree Programme in International Humanitarian Action",
+    "montant": null,
+    "devise": "EUR",
+    "type_financement": "bourse complète",
+    "deadline": "2026-12-15",
+    "deadline_texte": "15 décembre 2026 à 23h59 GMT",
+    "niveau_etudes": [
+      "Master"
+    ],
+    "domaines": [
+      "Action humanitaire",
+      "Relations internationales",
+      "Développement"
+    ],
+    "pays_eligibles": [
+      "Pays du programme Erasmus+",
+      "Pays partenaires Erasmus+"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais (C1) ou Français (C1) ou Espagnol (B2) selon l'université choisie",
+    "documents_requis": [
+      "Copie du passeport",
+      "Copie certifiée conforme du diplôme",
+      "Copies certifiées conformes des relevés de notes",
+      "CV en anglais",
+      "Lettres de recommandation",
+      "Preuve de nationalité",
+      "Preuve de lieu de résidence (certificat de résidence, certificat de travail/études/formation, ou document notarié)",
+      "Certificat de langue (anglais C1, français C1 ou espagnol B2)"
+    ],
+    "avantages": [
+      "Bourse mensuelle (montant non spécifié)",
+      "Frais de voyage",
+      "Frais de scolarité",
+      "Assurance"
+    ],
+    "eligibilite": [
+      "Diplôme universitaire de premier cycle (Licence, niveau 6 du EQF) dans une discipline pertinente pour l'action humanitaire",
+      "Avoir terminé ses études au plus tard le 15 décembre 2026",
+      "Preuve de nationalité (les candidats avec plusieurs nationalités doivent choisir une nationalité au moment de la candidature)",
+      "Preuve de lieu de résidence délivrée dans les 12 mois précédant la date limite de candidature",
+      "Ne pas avoir déjà obtenu une bourse EMJMD ou une bourse Erasmus Mundus Master/Doctorat",
+      "Ne pas bénéficier d'une autre bourse financée par l'UE pour le même programme",
+      "Maîtrise de la langue d'enseignement de l'université choisie (anglais C1, français C1, espagnol B2)"
+    ],
+    "procedure_etapes": [
+      "Vérifier les critères d'éligibilité minimaux et supplémentaires pour la bourse EMJMD",
+      "Préparer tous les documents requis (passeport, diplômes, relevés de notes, CV, lettres de recommandation, preuves de résidence, certificats de langue)",
+      "Remplir le formulaire de candidature en ligne sur le système de candidature conjoint",
+      "Indiquer ses préférences d'universités (premier et deuxième semestre) parmi les huit universités partenaires",
+      "Soumettre la candidature avant le 15 décembre 2026 à 23h59 GMT",
+      "Passer les entretiens si applicable",
+      "Attendre les résultats de sélection"
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Site officiel de NOHA+",
+        "url": "https://nohanet.org"
+      },
+      {
+        "label": "Exigences nationales spécifiques par université",
+        "url": "https://nohanet.org/admission-requirements"
+      },
+      {
+        "label": "Spécialisations par université",
+        "url": "https://nohanet.org/masters#ac-2-4"
+      },
+      {
+        "label": "Site PRADO pour les documents de résidence",
+        "url": "http://prado.consilium.europa.eu/en/searchByIssuingCountry.html"
+      },
+      {
+        "label": "Guide du programme Erasmus+ (Partie A)",
+        "url": "https://ec.europa.eu/programmes/erasmus-plus/node/3_en"
+      }
+    ],
+    "mots_cles": [
+      "bourse NOHA+",
+      "Erasmus Mundus",
+      "master action humanitaire",
+      "bourse master international",
+      "bourse Erasmus Mundus 2026",
+      "action humanitaire bourse",
+      "NOHA+ master",
+      "bourse études humanitaires"
+    ],
+    "lien_candidature": "https://apply.nohanet.org/",
+    "source_url": "https://apply.nohanet.org/?fbclid=IwY2xjawWIpeZleHRuA2FlbQIxMABwZG9mAWJyaWQRMVNRUWVQcnpuZE12cHFCMEhzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfwJWwb8vRuet6SPOeB2xdvG6eNGoO5oGRyGmKGbCWL92GJqJ2T8X2RLlAe64_aem_o9Zg9QxJerCY7hCDYI-D6w",
+    "statut": "ouvert",
+    "resume": "Le programme NOHA+ Erasmus Mundus offre une bourse complète pour le Master conjoint en Action Humanitaire Internationale, un cursus de 120 ECTS dispensé par huit universités européennes. Les candidats doivent être titulaires d'une licence pertinente et avoir terminé leurs études avant le 15 décembre 2026. La bourse couvre les frais de scolarité, les voyages, l'assurance et une allocation mensuelle. Les candidatures sont ouvertes du 1er octobre au 15 décembre 2026 pour les étudiants des pays du programme et partenaires Erasmus+.",
+    "imageUrl": null,
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-11T10:49:12",
+    "slug": "bourse-noha-erasmus-master-humanitaire-2026"
+  },
+  {
     "titre": "Bourse EMMIR - Master Européen en Migrations et Relations Interculturelles",
     "seo_slug": "bourse-emmir-master-migrations-2027",
     "organisation": "EMMIR (European Master in Migration and Intercultural Relations)",
@@ -2260,6 +2360,115 @@
     "imageUrl": null,
     "extrait_le": "2026-11-09T17:32:17",
     "slug": "bourse-doctorat-ista-autriche-2027"
+  },
+  {
+    "titre": "Bourse Erasmus Mundus Europubhealth+ Master en Santé Publique",
+    "seo_slug": "bourse-europubhealth-master-sante-publique-2027",
+    "organisation": "Europubhealth+ Consortium (8 universités partenaires)",
+    "montant": null,
+    "devise": "EUR",
+    "type_financement": "bourse complète",
+    "deadline": "2027-01-08",
+    "deadline_texte": "8 janvier 2027 à 13h00 CET pour les candidatures aux bourses Erasmus Mundus (résultats mi-mars). Date limite pour les étudiants autofinancés : 24 mars 2027 à 13h00 CET (résultats mi-mai). Les candidats ayant besoin d'un visa sont fortement encouragés à postuler avant la date limite de janvier.",
+    "niveau_etudes": [
+      "Master"
+    ],
+    "domaines": [
+      "Santé publique",
+      "Santé",
+      "Travail social"
+    ],
+    "pays_eligibles": [
+      "International"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais (candidature entièrement en anglais, preuve de compétence linguistique requise)",
+    "documents_requis": [
+      "Formulaire de candidature en ligne",
+      "Preuve de compétence linguistique (test de langue)",
+      "Diplômes et relevés de notes",
+      "CV",
+      "Lettre de motivation",
+      "Autres documents justificatifs (selon les instructions aux candidats)"
+    ],
+    "avantages": [
+      "Bourse Erasmus Mundus (financement complet)",
+      "Prise en charge des frais de scolarité",
+      "Allocation mensuelle de subsistance",
+      "Couverture des frais de voyage",
+      "Assurance"
+    ],
+    "eligibilite": [
+      "Répondre aux critères d'admission du programme (niveau de langue, diplôme antérieur, etc.)",
+      "Soumettre une candidature entièrement en anglais avec tous les documents justificatifs",
+      "Respecter les exigences de preuve de compétence linguistique (type de test, date et résultats)",
+      "Les candidats non sélectionnés pour des raisons de non-éligibilité peuvent faire appel dans les 15 jours suivant la publication des résultats"
+    ],
+    "procedure_etapes": [
+      "1. Lire attentivement les conditions d'admission et les instructions aux candidats (PDF)",
+      "2. Planifier et passer le test de compétence linguistique requis",
+      "3. Préparer tous les documents justificatifs en anglais",
+      "4. Soumettre la candidature en ligne sur https://emundus.izp.cm-uj.krakow.pl/ avant la date limite (8 janvier 2027 pour les bourses Erasmus Mundus)",
+      "5. Les meilleurs candidats de la première phase (date limite de janvier) sont invités à un entretien en ligne de 15 minutes le 18 février 2027",
+      "6. Les résultats de sélection sont annoncés dans les 9 semaines suivant chaque date limite",
+      "7. Les candidats sélectionnés sont informés individuellement par email ; la liste des non-sélectionnés (anonymisée) est publiée sur la page d'accueil de la plateforme de candidature"
+    ],
+    "contacts": [
+      "europubhealth@ehesp.fr"
+    ],
+    "liens_utiles": [
+      {
+        "label": "Plateforme de candidature en ligne",
+        "url": "https://emundus.izp.cm-uj.krakow.pl/"
+      },
+      {
+        "label": "Instructions aux candidats (PDF)",
+        "url": "https://www.europubhealth.org/wp-content/uploads/2026/09/Instructions-for-applicants-2027-29.pdf"
+      },
+      {
+        "label": "Critères d'éligibilité Europubhealth+",
+        "url": "https://www.europubhealth.org/applications/admission-requirements"
+      },
+      {
+        "label": "Opportunités de financement",
+        "url": "https://www.europubhealth.org/funding-opportunities/"
+      },
+      {
+        "label": "Conseils aux candidats (vidéo YouTube)",
+        "url": "https://www.youtube.com/watch?v=8xcyt02nUVw"
+      },
+      {
+        "label": "Conseils de candidature de Carlos (vidéo YouTube)",
+        "url": "https://www.youtube.com/watch?v=bcVus1Q4tdw"
+      },
+      {
+        "label": "Conseils de candidature de Sander (vidéo YouTube)",
+        "url": "https://www.youtube.com/watch?v=ghDeeomY55E"
+      },
+      {
+        "label": "Chaîne YouTube EPH+",
+        "url": "https://www.youtube.com/channel/UCQXtukrq2Ck9uZ5toJx0eSw"
+      }
+    ],
+    "mots_cles": [
+      "bourse Erasmus Mundus",
+      "Europubhealth+",
+      "master santé publique",
+      "bourse master Europe",
+      "bourse santé publique 2027",
+      "financement études santé",
+      "bourse internationale master",
+      "Erasmus Mundus santé publique"
+    ],
+    "lien_candidature": "https://emundus.izp.cm-uj.krakow.pl/",
+    "source_url": "https://www.europubhealth.org/application-procedure/?fbclid=IwY2xjawWIpn5leHRuA2FlbQIxMABwZG9mAWJyaWQRMVNRUWVQcnpuZE12cHFCMEhzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfVwCg02s7PyGX5TW9Lfscg13xZnS43pkmAsDKaBlZ2bHfV5i5jXJtqsWItTE_aem_vmoVEnReI3MBnxLP8DaUmw",
+    "statut": "ouvert",
+    "resume": "Le programme Europubhealth+ offre des bourses Erasmus Mundus complètes pour un Master en santé publique, coordonné par un consortium de huit universités européennes. Les candidatures pour la promotion 2027-2029 sont ouvertes, avec une date limite prioritaire le 8 janvier 2027 pour les bourses Erasmus Mundus et le 24 mars 2027 pour les étudiants autofinancés. Les candidats doivent soumettre leur dossier entièrement en anglais, avec une preuve de compétence linguistique obligatoire. Les meilleurs candidats sont invités à un entretien en ligne en février 2027, et les résultats sont annoncés dans les neuf semaines suivant chaque date limite.",
+    "imageUrl": "/docs/le-master-erasmus-mundus.png",
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-11T10:54:35",
+    "slug": "bourse-europubhealth-master-sante-publique-2027"
   },
   {
     "titre": "Master conjoint Erasmus Mundus en Imagerie",

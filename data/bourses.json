@@ -1102,6 +1102,84 @@
     "slug": "bourse-noha-erasmus-master-humanitaire-2026"
   },
   {
+    "titre": "Programmes de bourses de l'Université Mohammed bin Zayed d'intelligence artificielle (MBZUAI)",
+    "seo_slug": "bourse-mbzuai-ia-abu-dhabi-2027",
+    "organisation": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)",
+    "montant": null,
+    "devise": null,
+    "type_financement": "bourse complète (partielle ou totale selon le programme)",
+    "deadline": "2026-12-15",
+    "deadline_texte": "15 décembre 2026 pour la plupart des programmes de master et de doctorat (date limite principale pour les candidats). Autres dates : 1er novembre 2026 (BSc Early Action), 22 janvier 2027 (MSc et PhD en biologie computationnelle), 1er février 2027 (BSc Regular Decision), 28 février 2027 (programme de stage de recherche mondial MGRIP). Aspire PhD Fellowship : toute l'année.",
+    "niveau_etudes": [
+      "Licence (BSc)",
+      "Master (MSc)",
+      "Doctorat (PhD)",
+      "Stages de recherche"
+    ],
+    "domaines": [
+      "Intelligence artificielle",
+      "Informatique",
+      "Biologie computationnelle",
+      "Ingénierie",
+      "Business"
+    ],
+    "pays_eligibles": [
+      "Tous les pays (aucune restriction géographique mentionnée)"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais (probablement, non explicitement mentionné)",
+    "documents_requis": [
+      "Non spécifiés dans le texte"
+    ],
+    "avantages": [
+      "BSc : bourses couvrant jusqu'à 100 % des frais de scolarité et du coût de la vie",
+      "MSc : financement complet pour l'automne 2027, sauf pour le Master en intelligence artificielle appliquée",
+      "PhD : bourse complète incluant les frais de scolarité, l'hébergement, les soins de santé, le visa étudiant et une allocation mensuelle",
+      "Aspire PhD Fellowship : financement (détails non précisés)"
+    ],
+    "eligibilite": [
+      "Pour la licence : être en fin d'études secondaires",
+      "Pour le master : être titulaire d'un diplôme en STEM (sciences, technologie, ingénierie, mathématiques)",
+      "Pour le doctorat : vouloir mener des recherches",
+      "Pour les stages de recherche : être intéressé par une première expérience en recherche"
+    ],
+    "procedure_etapes": [
+      "Choisir son niveau d'études (licence, master, doctorat ou stage de recherche) pour voir les programmes disponibles",
+      "Sélectionner le programme souhaité",
+      "Préparer les documents requis (non spécifiés)",
+      "Soumettre la candidature via le portail en ligne unique : https://apply.mbzuai.ac.ae/ApplicantPortal/s/login/",
+      "Respecter la date limite correspondant au programme choisi"
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Portail de candidature en ligne",
+        "url": "https://apply.mbzuai.ac.ae/ApplicantPortal/s/login/"
+      }
+    ],
+    "mots_cles": [
+      "bourse MBZUAI",
+      "bourse intelligence artificielle",
+      "bourse Abu Dhabi",
+      "bourse master IA",
+      "bourse doctorat IA",
+      "bourse licence IA",
+      "financement études IA",
+      "bourse EAU",
+      "bourse 2027",
+      "stage recherche IA"
+    ],
+    "lien_candidature": "https://apply.mbzuai.ac.ae/ApplicantPortal/s/login/",
+    "source_url": "https://mbzuai.ac.ae/study-artificial-intelligence?fbclid=IwY2xjawWKZ6ZleHRuA2FlbQIxMABwZG9mAWJyaWQRMUVIenNVbDEyQVR4RjlVU3dzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfVSf4tFXI6fkLpEps3z0HqDnVh3EiYUYZhtpLdEpJxLJyBH3SKM4SYOwS14k_aem_KEI-g4jLgKZJ9LAjWr0UEA#mbzuai-program-selector",
+    "statut": "ouvert",
+    "resume": "L'Université Mohammed bin Zayed d'intelligence artificielle (MBZUAI) à Abu Dhabi, première université au monde entièrement dédiée à l'IA, propose des programmes de licence, master, doctorat et stages de recherche avec des financements complets ou partiels. Les étudiants en master et doctorat bénéficient d'une prise en charge totale des frais de scolarité, de l'hébergement, des soins de santé et d'une allocation mensuelle pour le doctorat. Les candidatures se font via un portail en ligne unique, avec des dates limites s'échelonnant de novembre 2026 à février 2027 selon les programmes. Rejoignez une institution classée 10e mondiale en IA et apprenez aux côtés de chercheurs de renommée internationale.",
+    "imageUrl": "/docs/apprendre-l-intelligeance-artificielle.png",
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-12T18:55:51",
+    "slug": "bourse-mbzuai-ia-abu-dhabi-2027"
+  },
+  {
     "titre": "Bourse EMMIR - Master Européen en Migrations et Relations Interculturelles",
     "seo_slug": "bourse-emmir-master-migrations-2027",
     "organisation": "EMMIR (European Master in Migration and Intercultural Relations)",
@@ -22432,6 +22510,122 @@
     "pdfLabel": null,
     "extrait_le": "2026-12-07T11:41:23",
     "slug": "bourse-erasmus-mundus-euroculture-2027-3624fd"
+  },
+  {
+    "titre": "Bourses de l'Université d'Oxford (A-Z des bourses)",
+    "seo_slug": "bourses-oxford-2027",
+    "organisation": "University of Oxford",
+    "montant": null,
+    "devise": null,
+    "type_financement": "bourse complète",
+    "deadline": null,
+    "deadline_texte": "Variable selon la bourse et le cours (généralement décembre/janvier pour les candidatures au programme d'études supérieures)",
+    "niveau_etudes": [
+      "Master",
+      "Doctorat"
+    ],
+    "domaines": [
+      "Tous domaines"
+    ],
+    "pays_eligibles": [
+      "International"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais",
+    "documents_requis": [
+      "Formulaire de candidature en ligne",
+      "Relevés de notes",
+      "Lettre de motivation",
+      "Lettres de recommandation",
+      "Preuve de compétence en anglais",
+      "Déclaration supplémentaire (pour certaines bourses)"
+    ],
+    "avantages": [
+      "Frais de scolarité couverts",
+      "Bourse pour frais de subsistance",
+      "Billets d'avion aller-retour (pour certaines bourses)",
+      "Subventions pour voyages d'études et thèse (pour certaines bourses)"
+    ],
+    "eligibilite": [
+      "Critères variables selon la bourse",
+      "Certaines bourses exigent une nationalité spécifique",
+      "Certaines bourses exigent une résidence habituelle dans un pays éligible",
+      "Certaines bourses exigent une situation socio-économique défavorisée",
+      "Certaines bourses exigent un diplôme antérieur d'une université spécifique"
+    ],
+    "procedure_etapes": [
+      "1. Identifier la ou les bourses pour lesquelles vous êtes éligible.",
+      "2. Vérifier les critères d'éligibilité spécifiques à chaque bourse.",
+      "3. Soumettre une demande d'admission au programme d'études supérieures de l'Université d'Oxford avant la date limite du cours (généralement décembre ou janvier).",
+      "4. Pour les bourses nécessitant une candidature supplémentaire, remplir le formulaire de candidature spécifique à la bourse avant la date limite indiquée.",
+      "5. Fournir tous les documents requis (relevés de notes, lettres de recommandation, déclaration personnelle, etc.).",
+      "6. Pour certaines bourses, indiquer des informations spécifiques dans le formulaire de candidature (origine ethnique, expérience de soins, statut de réfugié, etc.).",
+      "7. Attendre les résultats de sélection (généralement entre avril et juillet 2027)."
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Page principale des bourses",
+        "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding"
+      },
+      {
+        "label": "Termes standard de sélection des bourses",
+        "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/standard-scholarship-selection-terms"
+      },
+      {
+        "label": "Recherche de frais, financement et bourses",
+        "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search"
+      },
+      {
+        "label": "Bourses Academic Futures",
+        "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/academic-futures"
+      },
+      {
+        "label": "Bourses Commonwealth Shared (CSC)",
+        "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/"
+      },
+      {
+        "label": "Formulaire de candidature en ligne CSC",
+        "url": "https://portal.csccentralonline.org.uk/application"
+      },
+      {
+        "label": "Programme de bourses Ertegun",
+        "url": "https://www.ertegun.ox.ac.uk"
+      },
+      {
+        "label": "Déclaration de soutien Ertegun",
+        "url": "https://www.ertegun.ox.ac.uk/scholarships#tab-420036"
+      },
+      {
+        "label": "Fondation Hill",
+        "url": "http://www.hillfoundation.org.uk/"
+      },
+      {
+        "label": "Page des cours",
+        "url": "https://www.ox.ac.uk/admissions/graduate/courses/find-your-course"
+      }
+    ],
+    "mots_cles": [
+      "bourse Oxford",
+      "bourse études supérieures",
+      "bourse internationale",
+      "bourse master",
+      "bourse doctorat",
+      "financement Oxford",
+      "bourse Commonwealth",
+      "bourse Ertegun",
+      "bourse Hill Foundation",
+      "bourse Academic Futures"
+    ],
+    "lien_candidature": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding",
+    "source_url": "manuel",
+    "statut": "ouvert",
+    "resume": "L'Université d'Oxford propose une variété de bourses d'études supérieures pour l'année académique 2027-28, gérées par son équipe des frais de scolarité et du financement étudiant. Ces bourses couvrent les frais de scolarité et offrent des subventions pour les frais de subsistance, et certaines incluent des billets d'avion et des subventions de voyage. Les candidats doivent postuler séparément pour chaque bourse nécessitant une candidature supplémentaire, en plus de leur demande d'admission au programme d'études supérieures. Les critères d'éligibilité varient selon les bourses, allant des bourses basées sur le mérite aux bourses ciblant des groupes sous-représentés ou des ressortissants de pays spécifiques.",
+    "imageUrl": null,
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-12T18:52:00",
+    "slug": "bourses-oxford-2027"
   },
   {
     "titre": "Master conjoint Erasmus Mundus en biodiversité animale et génomique (EMABG)",

@@ -76,6 +76,33 @@
     "extrait_le": "2026-12-04T04:45:04"
   },
   {
+    "titre": "Catalogue de formations Claude Academy : IA, Claude et Model Context Protocol (MCP)",
+    "seo_slug": "formations-claude-academy-ia-mcp",
+    "organisation": "Claude Academy",
+    "description_courte": "Découvrez un catalogue complet de cours en ligne gratuits sur l'IA, Claude, le développement avec l'API et le protocole MCP, avec badges de réussite.",
+    "description": "## Présentation\n\nClaude Academy propose un catalogue de cours en ligne consacrés au travail avec l'intelligence artificielle, à la construction d'applications avec Claude et au Model Context Protocol (MCP). Les formations sont organisées en parcours thématiques et délivrent, pour la plupart, un **badge de réussite** (Completion badge) à l'issue des leçons et quiz.\n\n## Parcours « Start your journey » (Commencer son parcours)\n\n- **Claude 101** : 13 leçons, 1 quiz, 2,5 h, badge de réussite.\n- **Claude Code 101** : 12 leçons, 1 quiz, 1,5 h, badge de réussite.\n- **Introduction to Claude Cowork** : 14 leçons, 1 quiz, 2,5 h, badge de réussite.\n- **Introduction to Claude Tag** : 11 leçons, 1 quiz, 2,5 h, badge de réussite.\n- **Claude Platform 101** : 13 leçons, 1 quiz, 1,5 h, badge de réussite.\n\n## Parcours « Learn the products » (Maîtriser les produits)\n\n- **Claude Code in action** : 9 leçons, 1 quiz, 1 h, badge de réussite.\n- **Introduction to Model Context Protocol** : 10 leçons, 1 quiz, 1 h, badge de réussite.\n- **Model Context Protocol: Advanced topics** : 11 leçons, 1 quiz, 1,5 h, badge de réussite.\n- **Introduction to subagents** : 4 leçons, 45 min.\n- **Introduction to agent skills** : 6 leçons, 1 h.\n- **The AI-native SDLC playbook** : 14 leçons, 1,5 h.\n- **Deploying Claude Enterprise with confidence: The five decisions that shape your rollout** : 14 leçons, 1 quiz, 2,5 h, badge de réussite.\n\n## Parcours « Become AI fluent » (Devenir à l'aise avec l'IA)\n\n- **AI Fluency: Framework and foundations** : 14 leçons, 1 quiz, 4 h, badge de réussite.\n- **AI capabilities and limitations** : 13 leçons, 1 quiz, 3,5 h, badge de réussite.\n- **Building effective human-agent teams (beta)** : 5 leçons, 1 quiz, 45 min, badge de réussite.\n- **AI Fluency for Scientists (beta)** : 40 leçons, 3 h.\n\n### AI Fluency, for your world (déclinaisons par public)\n\n- **For builders** : 9 leçons, 1 quiz.\n- **For creative work** : 8 leçons, 1 quiz.\n- **For educators** : 4 leçons, 1 quiz.\n- **For pK–12 educators** : 10 leçons, 1 quiz.\n- **For pK–12 Train the Trainer** : 4 leçons.\n- **For facilitators** : 7 leçons, 1 quiz.\n- **For nonprofits** : 9 leçons, 1 quiz.\n- **For small businesses** : 8 leçons, 1 quiz.\n- **For students** : 5 leçons, 1 quiz.\n\n## Parcours « Build with the API » (Développer avec l'API)\n\n- **Building with the Claude API** : 67 leçons, 8 quiz, 9 h, badge de réussite.\n- **Tool use with the Messages API** : 9 leçons, 1 quiz, 1,5 h, badge de réussite.\n- **Introduction to evals** : 4 leçons, 1 quiz, 1 h, badge de réussite.\n- **Claude with Amazon Bedrock** : 65 leçons, 8 quiz, 8 h, badge de réussite.\n- **Claude on Google Cloud** : 66 leçons, 9 quiz, 8,5 h, badge de réussite.\n\n## Modalités\n\nLes cours sont suivis en ligne, à rythme libre, et accessibles depuis la plateforme Claude Academy. Aucun tarif, prérequis, date limite d'inscription ni contact n'est précisé sur la page.",
+    "format": "en ligne",
+    "niveau_requis": null,
+    "domaines": [
+      "Intelligence artificielle",
+      "Développement logiciel",
+      "API",
+      "Model Context Protocol",
+      "Formation des enseignants"
+    ],
+    "langue": "Anglais",
+    "cout": null,
+    "devise": null,
+    "est_gratuit": null,
+    "deadline": null,
+    "deadline_texte": null,
+    "pays": "En ligne",
+    "lien_candidature": null,
+    "source_url": "https://academy.claude.com/courses?fbclid=IwY2xjawWKakpleHRuA2FlbQIxMABwZG9mAWJyaWQRMUVIenNVbDEyQVR4RjlVU3dzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfj4EznjwuQ3rfabpemTEOZtGwuIJHeWdnClhf2ECt-T8sS4uXwo70p1Muzus_aem_QDuv6Lwc3TzmLWqxWhpEdg",
+    "slug": "formations-claude-academy-ia-mcp",
+    "extrait_le": "2026-12-12T19:24:20"
+  },
+  {
     "titre": "Concevoir des rapports efficaces dans Power BI",
     "seo_slug": "formation-power-bi-rapports-efficaces",
     "organisation": "Microsoft Learn",
@@ -149,6 +176,35 @@
     "source_url": "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/?fbclid=IwY2xjawV_G3RleHRuA2FlbQIxMABwZG9mAWJyaWQRMVk3aFNFUndZaWs1enlzYmVzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfKmJyWI0j0A41mzwzlNjeJfJUaAUxMsj7B4F4aiUUjOI2X5w5-_CKI7xWyyI_aem_ZQDjc19gB44tLrRMP_7htg",
     "slug": "formation-analyse-donnees-microsoft-power-bi",
     "extrait_le": "2026-12-04T05:07:48"
+  },
+  {
+    "titre": "HP LIFE : Formations gratuites en compétences professionnelles et numériques",
+    "seo_slug": "formation-hp-life-gratuite-competences-numeriques",
+    "organisation": "HP LIFE (HP Foundation)",
+    "description_courte": "Développez des compétences clés en affaires, numérique et IA avec plus de 30 cours gratuits en huit langues, accessibles en ligne et hors ligne. Certificat de réussite gratuit à la clé.",
+    "description": "## Présentation\n\nHP LIFE est un programme de formation gratuit en compétences professionnelles et numériques destiné aux étudiants, aux éducateurs et aux apprenants de tous horizons à travers le monde. Proposé par la HP Foundation, il permet d'acquérir des compétences essentielles pour l'avenir du travail, que ce soit pour se perfectionner, poursuivre ses études ou créer une entreprise.\n\nLes cours sont disponibles en huit langues et peuvent être suivis en ligne ou hors ligne grâce à l'application mobile HP LIFE (Android et iOS). Plus de 7 millions de cours en ligne ont été suivis dans plus de 200 pays et territoires, avec plus de 3,6 millions de nouveaux apprenants depuis 2016.\n\n## Programme\n\nHP LIFE propose plus de 30 cours gratuits, répartis en plusieurs catégories :\n\n- **Communication** : Business Email, Effective Presentations, Business Communications, Data Storytelling Basics, etc.\n- **Compétences numériques** : cours sur l'IA, les outils numériques, etc.\n- **Entrepreneuriat** : développement d'idées business, business model canvas, etc.\n- **Finance** : analyse financière, calcul du seuil de rentabilité, etc.\n- **Marketing** : stratégies marketing, etc.\n- **Développement professionnel** : planification stratégique, etc.\n\n### Exemples de cours populaires :\n\n- **Data Storytelling Basics** : Apprenez à transformer des données brutes en récits significatifs pour renforcer votre crédibilité professionnelle, influencer la prise de décision et communiquer plus efficacement. (9481 étudiants inscrits)\n- **Business Email** : Maîtrisez l'art d'écrire des e-mails professionnels efficaces et percutants. (162817 étudiants inscrits)\n- **Effective Presentations** : Développez et donnez des présentations efficaces, claires et ciblées. (219423 étudiants inscrits)\n- **Business Communications** : Découvrez l'importance de la communication professionnelle et créez un cadre simple pour l'améliorer. (151500 étudiants inscrits)\n- **Strategic Planning in the AI Age** : Apprenez les composants d'un plan stratégique, évaluez des cadres de planification pratiques et développez des compétences pour utiliser l'IA de manière réfléchie afin de soutenir la pensée stratégique.\n\n## Modalités d'inscription\n\nL'inscription se fait en ligne via la plateforme HP LIFE. Il suffit de créer un compte gratuitement et de choisir parmi les cours disponibles. L'accès aux cours est gratuit et ouvert à tous.\n\n## Certification\n\nUn certificat de réussite gratuit est délivré à la fin de chaque cours, attestant des nouvelles compétences acquises.\n\n## Témoignages\n\nDe nombreux apprenants et partenaires à travers le monde témoignent de l'impact de HP LIFE sur leur parcours professionnel et éducatif. Par exemple, des entrepreneurs tunisiens ont bénéficié de mentorat pour élaborer leur plan d'affaires, tandis que des enseignants utilisent les modules comme support de cours.\n\n## Partenaires\n\nHP LIFE collabore avec des partenaires de premier plan pour étendre son impact à l'échelle mondiale.\n\n## Pour commencer\n\nInscrivez-vous dès aujourd'hui à l'un des cours gratuits de HP LIFE et commencez à bâtir votre avenir professionnel.",
+    "format": "en ligne",
+    "niveau_requis": null,
+    "domaines": [
+      "Communication",
+      "Compétences numériques",
+      "Entrepreneuriat",
+      "Finance",
+      "Marketing",
+      "Développement professionnel",
+      "Intelligence artificielle"
+    ],
+    "langue": null,
+    "cout": 0,
+    "devise": null,
+    "est_gratuit": true,
+    "deadline": null,
+    "deadline_texte": null,
+    "pays": "En ligne",
+    "lien_candidature": "https://auth.life-global.org/en/signup",
+    "source_url": "https://www.life-global.org/?fbclid=IwY2xjawWKZ_hleHRuA2FlbQIxMABwZG9mAWJyaWQRMUVIenNVbDEyQVR4RjlVU3dzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfl4dM850V8Zy8U6lA3SZkhe81VLmRDI6Si6-SWD0MZ3QCD6rkjscV96jSP4E_aem_ajCE9Zma-0mlKVMwC6kZOw",
+    "slug": "formation-hp-life-gratuite-competences-numeriques",
+    "extrait_le": "2026-12-12T18:50:43"
   },
   {
     "titre": "Intelligence Artificielle",
@@ -252,5 +308,60 @@
     "source_url": "https://cs50.harvard.edu/ai/?fbclid=IwY2xjawV_Ff5leHRuA2FlbQIxMABwZG9mAWJyaWQRMVk3aFNFUndZaWs1enlzYmVzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEff2qrTf0xI4uO8mz2dhKdM-t3XiDqJTYPesZDHd7UZAnPlYigllkomMnFx5E_aem_6ItMCBbNUnLWNWoCfZgdnQ",
     "slug": "formation-intelligence-artificielle-python-harvard",
     "extrait_le": "2026-12-04T04:43:43"
+  },
+  {
+    "titre": "LearnFree : Compétences gratuites pour le travail, les études et la vie quotidienne",
+    "seo_slug": "learnfree-competences-gratuites",
+    "organisation": "LearnFree",
+    "description_courte": "Développez des compétences pratiques avec des leçons claires et à votre rythme, accessibles gratuitement et à tout moment. Apprenez ce dont vous avez besoin, quand vous en avez besoin.",
+    "description": "## Présentation\n\nLearnFree est une plateforme d'apprentissage en ligne qui propose des formations gratuites pour acquérir des compétences essentielles pour le travail, les études et la vie quotidienne. Les cours sont conçus pour être pratiques, clairs et accessibles à tous, avec un rythme d'apprentissage libre.\n\n- **Plus de 1,2 million d'abonnés** suivent les leçons vidéo gratuites.\n- **246 millions de vues** sur les leçons, accessibles à tout moment et partout.\n- **940 000 nouveaux utilisateurs** ont rejoint la plateforme cette année.\n- Des apprenants dans **plus de 100 pays** utilisent LearnFree pour accéder à une éducation gratuite.\n\n## Programme\n\nExplorez les compétences par thème. Choisissez un sujet, apprenez à votre rythme et gagnez en confiance étape par étape.\n\n### Microsoft Office\n- **Cours** : Introduction à Microsoft Excel, Excel 2016, Excel : Fondations, Astuces Microsoft Excel, Introduction à Microsoft Word, Word 2016, Word : Fondations, Astuces Microsoft Word, Introduction à Microsoft PowerPoint, PowerPoint 2016, PowerPoint : Fondations, Astuces Microsoft PowerPoint, Access 2016, Access : Fondations, Introduction à Microsoft Outlook, Introduction à Microsoft Teams, Bases de Windows, Windows 10.\n- **Articles** : Pourquoi Excel reste un outil de carrière puissant, Excel vs Google Sheets : lequel utiliser.\n\n### Ordinateurs\n- **Cours** : Bases de l'informatique, Compétences informatiques de base, Tutoriel souris, Tutoriel de dactylographie, HTML de base, CSS de base, Informatique, Astuces et astuces technologiques.\n- **Articles** : Compétences numériques à apprendre en 2026, Compétences informatiques dont vous ne saviez pas avoir besoin.\n\n### Internet\n- **Cours** : Bases d'Internet, Utiliser le Web pour accomplir des tâches, Mieux rechercher, Astuces Internet, Astuces et astuces technologiques, Sécurité Internet, Sécurité Internet pour les enfants.\n- **Articles** : Conseils simples de sécurité numérique pour la vie quotidienne, Guide du débutant pour les bases du SEO, Compétences numériques à apprendre en 2026.\n\n### Google\n- **Cours** : Chrome, Gmail, Google Drive, Google Docs, Google Sheets, Google Slides, Google Classroom, Utiliser le Web pour accomplir des tâches.\n- **Articles** : Excel vs Google Sheets : lequel utiliser.\n\n### Recherche d'emploi\n- **Cours** : Planification de carrière et salaire, Carrières sans diplôme universitaire, Compétences en communication, Rédaction de CV, Lettres de motivation, Candidatures, Compétences d'entretien, Recherche d'emploi et réseautage, Bases de LinkedIn, Freelancing 101, Bases du milieu professionnel, Expériences de carrière.\n\n### Compétences pour aujourd'hui\n- **Cours** : Bases de l'argent, Le présent, Communication professionnelle, Pensée critique et prise de décision, Informatique.\n\n### Créativité et design\n- **Cours** : Créativité et design autour de nous, Débuts en design graphique, Canva, Astuces Microsoft PowerPoint.\n- **Articles** : 3 outils en ligne gratuits pour vous aider à écrire et éditer, Les meilleurs générateurs de vidéos IA pour vous.\n\n### Compétences de base\n- **Cours** : Mathématiques : Fractions, Mathématiques : Décimaux, Mathématiques : Pourcentages, Mathématiques : Sujets d'algèbre, Écriture : Grammaire, Compétences en écriture.\n\n### Compétences en IA et apprentissage\n- **Défis** : Gagnez 10 heures par semaine, Surpassez le 9-à-5 avec l'IA, Améliorez votre carrière avec l'IA, Compétences en IA pour obtenir une promotion, Prouvez votre valeur avec l'IA, Décrochez l'emploi de vos rêves.\n- **Articles** : Utilisez l'IA pour construire un argumentaire pour votre augmentation, Gérez vos projets freelance avec ces applications, Rédigez une auto-évaluation solide avec ChatGPT, Compétences numériques en IA à apprendre en 2026, 5 invites intelligentes pour de meilleures mises à jour professionnelles, Comment l'IA peut vous aider à être remarqué au travail, Gérez les réclamations clients avec l'IA, Comment suivre votre valeur au travail avec des outils d'automatisation, Meilleures compétences en ingénierie de prompts IA pour les débutants.\n\n### Guides pour enseignants\n- **Articles** : Comment utiliser nos tutoriels, Naviguer sur la plateforme LearnFree, Descriptions des tutoriels, Utiliser nos fiches d'exercices, Débuter avec Google Classroom, Microsoft Office, Technologie, Compétences numériques appliquées, Conseils technologiques pour l'enseignement, Conseils pédagogiques, Carrière, Ressources supplémentaires.\n\n## Témoignages\n\n- **Melissa** : « C'était très facile et une excellente compétence d'apprentissage pour toute personne essayant d'apprendre l'informatique et de comprendre les applications pour améliorer leur utilisation dans leur vie, pour le travail ou leur temps personnel. »\n- **Uwineza** : « Très clair et adapté aux débutants. Les leçons étaient bien expliquées avec des exemples pratiques, et les quiz ont aidé à renforcer ce que j'ai appris. Excellente introduction à Excel ! »\n- **Debra** : « Je viens de terminer ce cours Excel, et il était très informatif et facile à suivre. J'ai beaucoup appris sur les formules, le formatage et l'organisation des données efficacement. Je me sens beaucoup plus confiant avec Excel maintenant. Je recommande vivement ! »\n- **Muhamad** : « J'ai vraiment aimé la façon dont cette série décomposait les sujets complexes en étapes digestes. Les aides visuelles et les démonstrations étaient particulièrement utiles pour rester engagé. »\n\n## À propos de LearnFree\n\n- **Conditions générales** : /terms-conditions\n- **Politique de confidentialité** : /privacy-policy\n- **FAQ** : /faqs\n- **Contact** : /contact\n\n©2026 Learnfree, Inc. Caroline du Nord, États-Unis.",
+    "format": "en ligne",
+    "niveau_requis": "Débutant",
+    "domaines": [
+      "Informatique",
+      "Bureautique",
+      "Internet",
+      "Recherche d'emploi",
+      "Compétences de vie",
+      "Créativité et design",
+      "Mathématiques",
+      "Intelligence artificielle"
+    ],
+    "langue": "Anglais",
+    "cout": 0,
+    "devise": "USD",
+    "est_gratuit": true,
+    "deadline": null,
+    "deadline_texte": null,
+    "pays": "En ligne",
+    "lien_candidature": "https://www.learnfree.org/signup",
+    "source_url": "https://www.learnfree.org/?fbclid=IwY2xjawWKZ_ZleHRuA2FlbQIxMABwZG9mAWJyaWQRMUVIenNVbDEyQVR4RjlVU3dzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfzJ0aZOB7dv6Ldd2YEJunvQ8YsbQvee7H6B43BcW4Q-Rf_THzamjH5h9dQ8A_aem_ehAoqQRGO19uyKp0mCJ7kw",
+    "slug": "learnfree-competences-gratuites",
+    "extrait_le": "2026-12-12T18:51:19"
+  },
+  {
+    "titre": "Microsoft Learn – Formations techniques Microsoft en auto-apprentissage",
+    "seo_slug": "microsoft-learn-formations-techniques",
+    "organisation": "Microsoft Learn",
+    "description_courte": "Développez vos compétences techniques Microsoft à votre rythme grâce à des modules interactifs, parcours guidés et formations avec instructeur. Plus de 700 000 offres d'emploi recherchent ces compétences.",
+    "description": "## Présentation\n\nBienvenue sur **Microsoft Learn**. Que vous débutiez dans une carrière ou que vous soyez un professionnel expérimenté, notre approche auto-dirigée vous aide à atteindre vos objectifs plus rapidement, avec plus de confiance et à votre propre rythme. Développez vos compétences grâce à des modules et parcours interactifs ou apprenez auprès d'un instructeur. Apprenez et progressez à votre façon.\n\nMaîtrisez les concepts fondamentaux à votre vitesse et selon votre emploi du temps. Que vous disposiez de 15 minutes ou d'une heure, vous pouvez développer des compétences pratiques grâce à des modules et parcours interactifs. Vous pouvez également vous inscrire pour apprendre auprès d'un instructeur.\n\n## Parcours et modules\n\n- **Parcours d'apprentissage (Learning Paths)** : apprenez selon votre propre emploi du temps ; explorez un sujet en profondeur via des parcours guidés ou apprenez à accomplir une tâche spécifique via des modules individuels.\n- **Parcours de carrière (Career Paths)** : découvrez les parcours professionnels qui vous intéressent, suivez les formations guidées pour obtenir des certifications et connectez-vous pour atteindre vos objectifs de carrière.\n- **Student Hub** : ressources étudiantes pour explorer comment démarrer une carrière dans la technologie et rester connecté à la communauté des développeurs étudiants Microsoft. Découvrez de nouvelles compétences via des parcours et modules interactifs et informez-vous sur les événements et ressources de formation.\n\n## Contenus disponibles\n\n- Parcourir tous les parcours et modules d'apprentissage.\n- Personnaliser son parcours.\n- Explorer les parcours de carrière alignés sur les objectifs professionnels.\n- Accéder aux parcours et modules populaires, aux favoris actuels et aux contenus nouveaux et récemment mis à jour.\n\n## Public et débouchés\n\nPlus de **700 000 offres d'emploi** recherchent des candidats possédant des compétences techniques Microsoft. Explorez les formations et certifications alignées sur vos objectifs de carrière.\n\n## Modalités\n\n- Formation en auto-apprentissage, à son propre rythme.\n- Modules interactifs et parcours guidés.\n- Possibilité de s'inscrire pour apprendre auprès d'un instructeur.\n- Ressources pour étudiants via le Student Hub (formations, événements virtuels, communauté).",
+    "format": "en ligne",
+    "niveau_requis": null,
+    "domaines": [
+      "Informatique",
+      "Technologies Microsoft",
+      "Développement logiciel"
+    ],
+    "langue": "Anglais",
+    "cout": null,
+    "devise": null,
+    "est_gratuit": null,
+    "deadline": null,
+    "deadline_texte": null,
+    "pays": "En ligne",
+    "lien_candidature": "https://learn.microsoft.com/en-us/training/browse/",
+    "source_url": "https://learn.microsoft.com/en-us/training/?fbclid=IwY2xjawWKaidleHRuA2FlbQIxMABwZG9mAWJyaWQRMUVIenNVbDEyQVR4RjlVU3dzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfUDjEVjOQRo5_8DYdCN9UUh2s_d_0VqAOaX4ysPzHUDezkp6qnjARm3cYr5E_aem_GS60Bp-4DGzMnjb-0YlCKQ",
+    "slug": "microsoft-learn-formations-techniques",
+    "extrait_le": "2026-12-12T19:12:55"
   }
 ]

@@ -2423,6 +2423,112 @@
     "slug": "bourse-erasmus-mundus-gem-2027"
   },
   {
+    "titre": "Bourse Erasmus Mundus IDOH Next - Master en One Health",
+    "seo_slug": "bourse-erasmus-mundus-idoh-next-2027",
+    "organisation": "IDOH Next Consortium (Erasmus Mundus)",
+    "montant": null,
+    "devise": "EUR",
+    "type_financement": "bourse complète",
+    "deadline": "2027-01-15",
+    "deadline_texte": "15 janvier 2027 (date de clôture des candidatures pour la cohorte 2027-2029)",
+    "niveau_etudes": [
+      "Master"
+    ],
+    "domaines": [
+      "One Health",
+      "Immunologie",
+      "Maladies infectieuses",
+      "Biomédecine",
+      "Microbiologie",
+      "Sciences de l'environnement",
+      "Écologie",
+      "Biotechnologie",
+      "Bioingénierie",
+      "Biochimie",
+      "Médecine vétérinaire",
+      "Pharmacie",
+      "Médecine"
+    ],
+    "pays_eligibles": [
+      "Tous les pays (sous réserve des critères d'éligibilité académique et linguistique)"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais (niveau avancé, preuve requise)",
+    "documents_requis": [
+      "Copies de tous les diplômes et relevés de notes",
+      "Traduction officielle certifiée si les documents originaux ne sont pas en anglais",
+      "Déclaration personnelle (personal statement)",
+      "Lettre(s) de recommandation (references)",
+      "CV détaillant l'expérience professionnelle et les stages",
+      "Lettre officielle de l'université pour les étudiants en dernière année (confirmant l'éligibilité à obtenir le diplôme, la date prévue et le statut académique actuel)",
+      "Preuve de compétence en anglais (test ou diplôme enseigné en anglais)"
+    ],
+    "avantages": [
+      "Bourse Erasmus Mundus (EMJM) couvrant les frais de scolarité et une allocation",
+      "Frais de scolarité pris en charge pour les boursiers (sinon 4 500 € par an pour les autofinancés)",
+      "Possibilité de candidater simultanément pour une place autofinancée et une place de boursier",
+      "Accès à un programme interdisciplinaire One Health",
+      "Soutien aux étudiants en situation de handicap",
+      "Processus de sélection transparent et traçable"
+    ],
+    "eligibilite": [
+      "Diplôme de bachelor (3 ou 4 ans) avec 180 ECTS ou équivalent d'une université accréditée",
+      "Majeure en immunologie, maladies infectieuses, biomédecine, microbiologie ou sujet intégré similaire",
+      "Bon niveau académique dans les domaines pertinents : sciences de l'environnement ou écologie, sciences biologiques, biotechnologie, sciences vétérinaires, médicales ou pharmaceutiques",
+      "Niveau académique minimum : 'Assez Bien' (France), 'Notable' (Espagne), 'Gut' (Allemagne), ou upper 2nd class honours (UK) ou équivalent",
+      "Les étudiants en dernière année de bachelor sont éligibles (sous conditions)",
+      "Compétence en anglais : test accepté (IELTS Academic, Oxford ELLT, TOEFL-iBT, C1 Advanced, C2 Proficiency) ou diplôme enseigné et évalué en anglais",
+      "Tests d'anglais : IELTS Academic / Oxford ELLT / TOEFL-iBT valables 2 ans (émis après le 1er septembre 2025 pour une candidature en 2026-2027) ; C1 Advanced / C2 Proficiency valables 3,5 ans (émis après le 1er mars 2024)",
+      "Diplôme enseigné en anglais : obtenu dans un pays majoritairement anglophone (liste UKVI) ou une université approuvée dans un pays non majoritairement anglophone, et datant de moins de 5 ans au début du programme",
+      "Aucune limite d'âge spécifiée",
+      "Ouvert aux médecins, vétérinaires, pharmaciens, biologistes et scientifiques"
+    ],
+    "procedure_etapes": [
+      "1. Vérifier les conditions d'admission et préparer tous les documents justificatifs",
+      "2. Créer un compte sur la plateforme de candidature en ligne unique",
+      "3. Compléter le test en ligne (QCM sur les concepts biologiques, maladies infectieuses et interprétation de données) en une seule session (jusqu'à 60 minutes)",
+      "4. Remplir le formulaire de candidature en ligne (tous les champs sont obligatoires)",
+      "5. Téléverser les copies des diplômes et relevés de notes (avec traduction certifiée si nécessaire)",
+      "6. Fournir les détails de l'expérience professionnelle et des stages pertinents",
+      "7. Soumettre la candidature complète et cliquer sur le bouton 'Submit'",
+      "8. Après clôture du portail : vérification d'éligibilité, évaluation de la qualité, puis entretien en ligne pour les meilleurs candidats",
+      "9. Recevoir la notification de décision (liste principale ou liste de réserve)",
+      "10. Si admis, signer l'accord étudiant (Student Agreement) avant l'inscription"
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Guide de candidature (PDF)",
+        "url": "https://www.infectious-diseases-one-health.eu/fileadmin/content/IDOH/pdf/IDOHNext_Application-Guideline_FT_December-V2026-005__02.pdf"
+      },
+      {
+        "label": "Page d'information sur les régions et universités (Université d'Édimbourg)",
+        "url": "https://study.ed.ac.uk/programmes/regions"
+      }
+    ],
+    "mots_cles": [
+      "bourse Erasmus Mundus",
+      "IDOH Next",
+      "master One Health",
+      "bourse master 2027",
+      "bourse santé publique",
+      "bourse maladies infectieuses",
+      "bourse immunologie",
+      "Erasmus Mundus 2027",
+      "bourse études Europe",
+      "bourse master interdisciplinaire"
+    ],
+    "lien_candidature": "https://www.infectious-diseases-one-health.eu/how-to-apply-1/",
+    "source_url": "https://www.infectious-diseases-one-health.eu/how-to-apply-1/",
+    "statut": "ouvert",
+    "resume": "Le programme IDOH Next, financé par Erasmus Mundus, ouvre les candidatures du 1er décembre 2026 au 15 janvier 2027 pour sa cohorte 2027-2029. Ce master interdisciplinaire en One Health forme des professionnels capables de répondre aux défis sanitaires mondiaux en intégrant santé humaine, animale et environnementale. Les bourses Erasmus Mundus couvrent les frais de scolarité et offrent une allocation aux meilleurs candidats, avec 15 à 25 places disponibles par promotion. Les candidats doivent démontrer un excellent niveau académique et une maîtrise de l'anglais, et suivre une procédure de sélection transparente incluant un test en ligne et un entretien.",
+    "imageUrl": "/docs/erasmus-bourse-d-tude.png",
+    "pdfUrl": "/docs/idohnext_application-guideline_ft_december-v2026-005__02.pdf",
+    "pdfLabel": null,
+    "extrait_le": "2026-12-17T09:06:58",
+    "slug": "bourse-erasmus-mundus-idoh-next-2027"
+  },
+  {
     "titre": "Master MITRA - Programme de Master en Études Migratoires Internationales",
     "seo_slug": "bourse-mitra-master-migration-2027",
     "organisation": "Université de Lille (consortium MITRA)",
@@ -2847,6 +2953,146 @@
     "pdfLabel": null,
     "extrait_le": "2026-11-15T02:31:10",
     "slug": "bourse-postdoctorale-embo-2027-bd952d"
+  },
+  {
+    "titre": "Master conjoint Erasmus Mundus FIPDes (Food Innovation and Product Design)",
+    "seo_slug": "bourse-erasmus-mundus-fipdes-master-2027",
+    "organisation": "Consortium FIPDes (AgroParisTech, TU Dublin, Lund University, University of Naples Federico II, KNUST)",
+    "montant": null,
+    "devise": null,
+    "type_financement": "bourse complète",
+    "deadline": "2027-01-25",
+    "deadline_texte": "25 janvier 2027 (date limite de candidature pour la promotion 2027-2029)",
+    "niveau_etudes": [
+      "Master"
+    ],
+    "domaines": [
+      "Innovation alimentaire",
+      "Design de produits alimentaires",
+      "Sciences et technologies alimentaires"
+    ],
+    "pays_eligibles": [
+      "Tous les pays"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais (niveau B2 minimum, justificatif requis)",
+    "documents_requis": [
+      "Formulaire de candidature complété (via l'outil en ligne)",
+      "Scan du passeport (avec photo, date d'expiration et détails personnels ; carte d'identité acceptée pour les étudiants européens uniquement)",
+      "Curriculum Vitae (format européen si possible, via Europass)",
+      "Lettre de motivation (1 à 2 pages, adressée au consortium FIPDes)",
+      "Copie du diplôme de licence (BSc) ou équivalent (scan du diplôme officiel ou certificat temporaire)",
+      "Traduction officielle du diplôme (si applicable, en anglais ou dans une langue des universités partenaires : français, italien, suédois)",
+      "Relevés de notes académiques pour chaque année de la licence (officiels, signés et tamponnés, avec explication du système de notation, et traduction officielle si applicable)",
+      "Deux lettres de recommandation en anglais (signées et tamponnées, formulaire FIPDes si possible, téléchargées directement par les référents sur la plateforme)",
+      "Preuve de niveau d'anglais (B2 minimum) : TOEFL ITP ≥575, TOEFL iBT ≥90 ou 4.5 (depuis 2026), IELTS Academic ≥6.5, Cambridge FCE/CAE/CPE, ou exemption (langue maternelle, diplôme en anglais, séjour >1 an en pays anglophone)",
+      "Preuve de lieu de résidence (certificat de résidence ou attestation de l'employeur/établissement, en anglais ou traduction officielle, datant de moins de 12 mois)"
+    ],
+    "avantages": [
+      "Bourse Erasmus Mundus (couvre les frais de participation, frais de voyage, allocation mensuelle)",
+      "Programme de master conjoint de 2 ans dans plusieurs universités partenaires",
+      "Possibilité de candidature en tant qu'étudiant autofinancé ou financé par un organisme externe"
+    ],
+    "eligibilite": [
+      "Être titulaire d'une licence (BSc) ou équivalent",
+      "Niveau d'anglais B2 minimum (justificatif requis)",
+      "Candidature ouverte aux étudiants du monde entier",
+      "Processus de sélection très sélectif (jusqu'à 30 étudiants recrutés)",
+      "Ne pas avoir déjà bénéficié d'une bourse Erasmus Mundus",
+      "Les bourses Erasmus Mundus sont disponibles pour 4 cohortes à partir de la promotion 2027-2029 (aucune bourse pour les promotions 2025-2027 et 2026-2028)"
+    ],
+    "procedure_etapes": [
+      "1. Se rendre sur l'outil de candidature en ligne et créer un compte",
+      "2. Sélectionner 'FIPDes' dans le menu déroulant lors de la première connexion (après vérification de l'adresse e-mail)",
+      "3. Remplir le formulaire de candidature en ligne",
+      "4. Téléverser tous les documents requis (passeport, CV, lettre de motivation, diplôme, relevés de notes, preuve d'anglais, preuve de résidence)",
+      "5. Fournir les coordonnées de deux référents pour les lettres de recommandation (ils recevront un e-mail automatique et devront téléverser les lettres eux-mêmes)",
+      "6. Cocher les cases pertinentes pour candidater à la bourse Erasmus Mundus et/ou en tant qu'étudiant autofinancé",
+      "7. Vérifier que tous les documents sont complets et lisibles",
+      "8. Valider la candidature (dernière vignette de l'outil en ligne) pour qu'elle soit prise en compte",
+      "9. Consulter le calendrier et les dates limites pour la promotion 2027-2029"
+    ],
+    "contacts": [
+      "EM-application_technicalsupport@agroparistech.fr",
+      "fipdes@agroparistech.fr"
+    ],
+    "liens_utiles": [
+      {
+        "label": "Outil de candidature en ligne",
+        "url": "https://candidatures-erasmusmundus.agroparistech.fr/index.php"
+      },
+      {
+        "label": "Site Europass pour le CV",
+        "url": "https://europass.europa.eu/en/create-europass-cv"
+      },
+      {
+        "label": "Cadre européen commun de référence pour les langues (CEFR)",
+        "url": "https://www.coe.int/en/web/common-european-framework-reference-languages/"
+      },
+      {
+        "label": "Formulaire de lettre de recommandation FIPDes (Word)",
+        "url": "https://www.fipdes.eu/IMG/doc/2027_fipdes_recommendation_letter_form.doc"
+      },
+      {
+        "label": "Informations importantes sur la candidature en ligne FIPDes (PDF)",
+        "url": "https://www.fipdes.eu/IMG/pdf/important_information_regarding_the_fipdes_online_application.pdf"
+      },
+      {
+        "label": "Politique de confidentialité de la Commission européenne",
+        "url": "https://ec.europa.eu/info/privacy-policy_en"
+      },
+      {
+        "label": "Page des bourses FIPDes",
+        "url": "https://www.fipdes.eu/?Scholarships-160"
+      },
+      {
+        "label": "Calendrier et dates limites FIPDes",
+        "url": "https://www.fipdes.eu/?FIPDes-application-Calendar-Deadlines"
+      },
+      {
+        "label": "Procédure de sélection FIPDes",
+        "url": "https://www.fipdes.eu/?Selection-Procedure-52"
+      },
+      {
+        "label": "Page des frais FIPDes",
+        "url": "https://www.fipdes.eu/?Fees-5"
+      },
+      {
+        "label": "FAQ FIPDes",
+        "url": "https://www.fipdes.eu/?FAQ-6"
+      },
+      {
+        "label": "Communauté étudiante FIPDes",
+        "url": "https://seafile.agroparistech.fr/library/d9dee38c-404f-4d7c-8c99-05eaa3c0f433/FIPDes%20Students%20Community/"
+      },
+      {
+        "label": "Page Erasmus Mundus Joint Masters (Commission européenne)",
+        "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
+      },
+      {
+        "label": "Portail Erasmus+",
+        "url": "https://erasmus-plus.ec.europa.eu/"
+      }
+    ],
+    "mots_cles": [
+      "bourse Erasmus Mundus",
+      "master FIPDes",
+      "bourse master innovation alimentaire",
+      "bourse études Europe",
+      "Erasmus Mundus 2027",
+      "bourse complète master",
+      "candidature FIPDes",
+      "bourse internationale alimentation"
+    ],
+    "lien_candidature": "https://candidatures-erasmusmundus.agroparistech.fr/index.php",
+    "source_url": "https://www.fipdes.eu/?Application-procedure-159",
+    "statut": "ouvert",
+    "resume": "Le master conjoint Erasmus Mundus FIPDes (Food Innovation and Product Design) recrute jusqu'à 30 étudiants motivés du monde entier pour une formation d'excellence en innovation alimentaire. Les candidats doivent déposer un dossier complet via la plateforme en ligne, incluant diplôme, relevés de notes, lettres de recommandation et preuve d'anglais B2. Les bourses Erasmus Mundus couvrent les frais de participation, de voyage et une allocation mensuelle, et sont disponibles pour les cohortes à partir de 2027-2029. La date limite de candidature pour la promotion 2027-2029 est fixée au 25 janvier 2027.",
+    "imageUrl": "/docs/bourse-eramus-food-innovation-et-product-design.png",
+    "pdfUrl": "/docs/application-bourse-eramus-food-innovation-et-product-design.pdf",
+    "pdfLabel": null,
+    "extrait_le": "2026-12-17T09:20:33",
+    "slug": "bourse-erasmus-mundus-fipdes-master-2027"
   },
   {
     "titre": "Master conjoint Erasmus Mundus GLOBAL COOP – Politiques économiques pour une nouvelle coopération et des alliances mondiales",
@@ -3773,6 +4019,109 @@
     "slug": "bourse-erasmus-mundus-ipcvai-master-2027"
   },
   {
+    "titre": "Bourse Erasmus Mundus STRAINS – Master en mécanique des solides",
+    "seo_slug": "bourse-erasmus-mundus-strains-master-2027",
+    "organisation": "Erasmus Mundus Joint Master Degree STRAINS (consortium de six universités européennes)",
+    "montant": 1400,
+    "devise": "EUR",
+    "type_financement": "bourse complète",
+    "deadline": "2027-02-03",
+    "deadline_texte": "3 février 2027 à 23h59 (heure de Bruxelles)",
+    "niveau_etudes": [
+      "Master"
+    ],
+    "domaines": [
+      "Mécanique",
+      "Génie mécanique",
+      "Génie civil",
+      "Physique",
+      "Mathématiques"
+    ],
+    "pays_eligibles": [
+      "Tous les pays (sous réserve de respecter les critères d'éligibilité)"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais (niveau B2 minimum du CECR)",
+    "documents_requis": [
+      "Copie du passeport valide (ou carte d'identité valide pour les candidats européens)",
+      "Copie certifiée du/des diplôme(s) ou certificat d'inscription universitaire (pour les étudiants en dernière année de licence) – avec traduction anglaise si nécessaire",
+      "Copie certifiée des relevés de notes pour l'ensemble du diplôme et du barème de notation – avec traduction anglaise si nécessaire",
+      "Lettre de l'université attestant du classement dans la promotion (fortement recommandée si le classement n'apparaît pas sur les relevés)",
+      "Copie du certificat officiel de compétence linguistique en anglais (niveau B2 minimum) : TOEFL, IELTS, Cambridge English, EF SET, lettre de l'établissement précédent attestant que l'anglais était la langue d'enseignement, ou certificat d'un centre de langues universitaire précisant le niveau (B2 minimum)",
+      "2 lettres de recommandation",
+      "Preuve de résidence actuelle et exacte (certificat de résidence ou attestation de l'employeur/établissement avec adresse personnelle, datant de moins de 12 mois avant la date limite)",
+      "CV (pas nécessairement au format Europass)",
+      "Tout autre document jugé pertinent pour la candidature"
+    ],
+    "avantages": [
+      "Bourse mensuelle de 1400 EUR maximum",
+      "Couvre les frais de voyage, de visa, d'installation et de subsistance",
+      "Attribuée pour la durée totale du programme (maximum 24 mois)",
+      "Calculée sur la base d'un coût unitaire mensuel au prorata du nombre réel de jours",
+      "Couvre les études, la recherche, les activités de placement, la préparation et la soutenance de thèse"
+    ],
+    "eligibilite": [
+      "Être titulaire d'une licence (Bachelor of Science or Engineering) en mécanique, génie mécanique, génie civil ou équivalent avec une solide formation en mécanique, physique et mathématiques",
+      "Avoir un bon niveau d'anglais (au moins B2 selon le CECR)",
+      "Ne pas avoir déjà obtenu une bourse Erasmus Mundus (les anciens bénéficiaires ne sont pas éligibles à une bourse supplémentaire dans le cadre d'un EMJM)"
+    ],
+    "procedure_etapes": [
+      "1. Vérifier les conditions d'éligibilité et rassembler tous les documents requis au format PDF.",
+      "2. Créer un compte sur le portail de candidature en ligne et remplir le formulaire de candidature (toutes les sections peuvent être sauvegardées et modifiées avant la soumission finale).",
+      "3. Téléverser tous les documents justificatifs en PDF (passeport, diplômes, relevés de notes, certificat d'anglais, lettres de recommandation, preuve de résidence, CV, etc.).",
+      "4. Fournir les noms et coordonnées officielles des deux référents ayant rédigé les lettres de recommandation.",
+      "5. Soumettre la candidature complète avant la date limite (3 février 2027 à 23h59, heure de Bruxelles).",
+      "6. Après soumission, recevoir un accusé de réception automatique par e-mail.",
+      "7. Si présélectionné, participer à un entretien en ligne."
+    ],
+    "contacts": [
+      "master-strains@univ-lille.fr"
+    ],
+    "liens_utiles": [
+      {
+        "label": "Portail de candidature",
+        "url": "https://plateforme.master-strains.eu/"
+      },
+      {
+        "label": "Section Téléchargements (guide de candidature)",
+        "url": "https://www.master-strains.eu/download"
+      },
+      {
+        "label": "Procédure de sélection (critères d'évaluation)",
+        "url": "https://www.master-strains.eu/selection-procedure"
+      },
+      {
+        "label": "Outil de mobilité EACEA",
+        "url": "https://eacea.ec.europa.eu/mobility/index.cfm"
+      },
+      {
+        "label": "Déclaration de confidentialité EACEA",
+        "url": "https://eacea.ec.europa.eu/mobility/docs/privacy_statement_emt.pdf"
+      }
+    ],
+    "mots_cles": [
+      "bourse Erasmus Mundus",
+      "bourse master mécanique",
+      "bourse STRAINS",
+      "bourse études Europe",
+      "bourse master génie mécanique",
+      "bourse génie civil",
+      "bourse 2027",
+      "Erasmus Mundus scholarship",
+      "bourse master international",
+      "bourse mécanique des solides"
+    ],
+    "lien_candidature": "https://plateforme.master-strains.eu/",
+    "source_url": "https://www.master-strains.eu/how-to-apply/application-procedure",
+    "statut": "ouvert",
+    "resume": "Le programme Erasmus Mundus STRAINS est un master conjoint de deux ans d'excellence en mécanique des solides, dispensé en anglais par un consortium de six universités européennes. Les candidats au master sont automatiquement considérés pour une bourse Erasmus Mundus couvrant jusqu'à 1400 EUR par mois pendant toute la durée du programme (maximum 24 mois), incluant les frais de voyage, de visa, d'installation et de subsistance. La prochaine campagne de candidatures pour la promotion 2027-2029 ouvrira le 3 novembre 2026 à 10h00 (heure de Bruxelles) et clôturera le 3 février 2027 à 23h59. Les candidats doivent être titulaires d'une licence en mécanique, génie mécanique, génie civil ou équivalent, justifier d'un niveau d'anglais B2 minimum et ne pas avoir déjà bénéficié d'une bourse Erasmus Mundus.",
+    "imageUrl": "/docs/strains-eramus-bourse-d-tude.png",
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-17T09:25:15",
+    "slug": "bourse-erasmus-mundus-strains-master-2027"
+  },
+  {
     "titre": "Master of Public Administration (MPA) - Columbia SIPA",
     "seo_slug": "bourse-mpa-columbia-sipa-2027",
     "organisation": "Columbia University - School of International and Public Affairs (SIPA)",
@@ -4213,6 +4562,107 @@
     "pdfLabel": null,
     "extrait_le": "2026-11-19T10:20:32",
     "slug": "bourse-doctorat-innovation-economie-gouvernance-unu-merit-2027"
+  },
+  {
+    "titre": "Bourse Erasmus Mundus Master en Nano-ingénierie Chimique (CNE)",
+    "seo_slug": "bourse-erasmus-mundus-nano-ingenierie-2027",
+    "organisation": "Erasmus Mundus / Agence exécutive européenne pour l'éducation et la culture (EACEA)",
+    "montant": 1400,
+    "devise": "EUR",
+    "type_financement": "bourse complète",
+    "deadline": "2027-02-15",
+    "deadline_texte": "15 février 2027 à 23h59 (heure de Paris, Europe/Paris)",
+    "niveau_etudes": [
+      "Master"
+    ],
+    "domaines": [
+      "Nano-ingénierie",
+      "Chimie",
+      "Nanotechnologies",
+      "Ingénierie",
+      "Sciences des matériaux"
+    ],
+    "pays_eligibles": [
+      "Pays participants au programme Erasmus+ (voir liste officielle)"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais (documents officiels en anglais ou traduction anglaise certifiée)",
+    "documents_requis": [
+      "Preuve de résidence (certificat de résidence ou certificat d'emploi/études) datant de moins de 12 mois, copie notariée en anglais ou traduction officielle en anglais",
+      "Formulaire de candidature en ligne",
+      "Documents académiques (diplômes, relevés de notes) — non détaillés dans le texte",
+      "CV — non détaillé dans le texte",
+      "Lettre de motivation — non détaillée dans le texte"
+    ],
+    "avantages": [
+      "Allocation de subsistance de 1400 €/mois pendant les deux années du programme de Master",
+      "Bourse financée par l'Agence exécutive européenne pour l'éducation et la culture (EACEA) dans le cadre des bourses EMJM",
+      "Possibilité de financement par des subventions universitaires ou des fondations privées (selon disponibilité)",
+      "Possibilité d'être accepté comme étudiant autofinancé si non sélectionné pour la bourse"
+    ],
+    "eligibilite": [
+      "Les personnes ayant déjà bénéficié d'une bourse EMJM ne sont pas éligibles pour une seconde bourse afin de suivre le même ou un autre EMJM",
+      "Les étudiants bénéficiant d'une bourse EMJM ne peuvent pas bénéficier d'une autre subvention communautaire pendant leurs études de master Erasmus Mundus",
+      "Les bourses EMJM sont attribuées exclusivement pour une inscription à temps plein dans l'une des éditions du cours",
+      "Fournir une preuve de résidence valide pour déterminer le lieu d'origine",
+      "Les diplômés en ingénierie biomédicale, mécanique, polymère, etc. peuvent postuler ; l'adéquation du parcours et l'éligibilité seront vérifiées par le comité de sélection",
+      "Les candidats doivent choisir une nationalité s'ils ont deux nationalités",
+      "Le programme est un master de 2 ans ; les candidats en licence de 4 ans ne peuvent pas postuler uniquement pour la deuxième année",
+      "Une seule candidature suffit ; pas besoin de postuler individuellement auprès de chaque institution partenaire"
+    ],
+    "procedure_etapes": [
+      "1. Vérifier la liste des pays participants sur le site de l'Agence européenne",
+      "2. Préparer une preuve de résidence valide (certificat de résidence ou certificat d'emploi/études) datant de moins de 12 mois, en anglais ou avec traduction officielle en anglais",
+      "3. Remplir le formulaire de candidature en ligne sur https://application.master-cne.eu/",
+      "4. Indiquer dans le formulaire si vous accepteriez de vous inscrire comme étudiant autofinancé si vous n'obtenez pas la bourse",
+      "5. Soumettre la candidature avant le 15 février 2027 à 23h59 (heure de Paris)",
+      "6. Attendre les résultats finaux de sélection (connus en mai)",
+      "7. Si refusé ou sur liste d'attente, envoyer un email à sciences-master-cne@univ-amu.fr pour envisager une inscription autofinancée"
+    ],
+    "contacts": [
+      "sciences-master-cne@univ-amu.fr"
+    ],
+    "liens_utiles": [
+      {
+        "label": "Portail de candidature",
+        "url": "https://application.master-cne.eu/login?course=cne&cid=37&Itemid=2862"
+      },
+      {
+        "label": "Site de candidature",
+        "url": "https://application.master-cne.eu/"
+      },
+      {
+        "label": "Liste des pays participants Erasmus+",
+        "url": "https://ec.europa.eu/programmes/erasmus-plus/about/who-can-take-part_en"
+      },
+      {
+        "label": "Agence exécutive européenne pour l'éducation et la culture (EACEA)",
+        "url": "https://www.eacea.ec.europa.eu/index_en"
+      },
+      {
+        "label": "Informations sur la candidature",
+        "url": "/index.php/application-information/"
+      }
+    ],
+    "mots_cles": [
+      "bourse Erasmus Mundus",
+      "master nano-ingénierie",
+      "bourse master Europe",
+      "bourse 2027",
+      "EMJM scholarship",
+      "nano-engineering master",
+      "bourse études chimie",
+      "Erasmus Mundus CNE"
+    ],
+    "lien_candidature": "https://application.master-cne.eu/login?course=cne&cid=37&Itemid=2862",
+    "source_url": "https://master-cne.eu/index.php/scholarships/",
+    "statut": "ouvert",
+    "resume": "Le Master Erasmus Mundus en Nano-ingénierie Chimique (CNE) offre une formation interdisciplinaire de pointe en nano-technologies, alliant chimie, modélisation numérique et ingénierie. Les bourses EMJM financées par l'Agence exécutive européenne pour l'éducation et la culture (EACEA) couvrent une allocation de subsistance de 1400 €/mois pendant les deux années du programme. Les candidatures sont ouvertes du 2 novembre 2026 au 15 février 2027 à 23h59 (heure de Paris). Une seule candidature en ligne suffit pour être considéré pour l'admission et la bourse, avec des résultats annoncés en mai.",
+    "imageUrl": "/docs/master-erasmus-mundus-en-nano-ing-nierie-chimique.png",
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-17T09:31:58",
+    "slug": "bourse-erasmus-mundus-nano-ingenierie-2027"
   },
   {
     "titre": "Bourse InterMaths Network 2027",
@@ -5068,6 +5518,117 @@
     "imageUrl": null,
     "extrait_le": "2026-10-14T04:05:36",
     "slug": "bourse-president-phd-imperial-college-londres-2027"
+  },
+  {
+    "titre": "Bourse Erasmus Mundus Joint Master en services océaniques durables et environnement marin (sosMER)",
+    "seo_slug": "bourse-erasmus-mundus-sosmer-2027",
+    "organisation": "Consortium MER (Erasmus Mundus Joint Master sosMER)",
+    "montant": null,
+    "devise": null,
+    "type_financement": "bourse complète",
+    "deadline": "2027-03-21",
+    "deadline_texte": "21 mars 2027 (date limite pour la candidature à la bourse EM Student Scholarship, étape 2A). Les autres dates : vérification d'éligibilité le 20 février 2027, candidature pour les étudiants autofinancés le 15 mai 2027, inscription le 30 mai 2027.",
+    "niveau_etudes": [
+      "Master"
+    ],
+    "domaines": [
+      "Services océaniques durables",
+      "Environnement marin",
+      "Biologie marine",
+      "Biotechnologie marine"
+    ],
+    "pays_eligibles": [
+      "Tous les pays (sous réserve des critères d'éligibilité Erasmus Mundus)"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais (preuve de compétence requise)",
+    "documents_requis": [
+      "Preuve de nationalité",
+      "Preuve de compétence en anglais",
+      "Relevés de notes",
+      "Curriculum Vitae",
+      "Formulaire d'éligibilité",
+      "Documents de bourse (optionnels à l'étape 1)",
+      "Lettres de recommandation (via référents en ligne)",
+      "Formulaire d'étudiant autofinancé (PDF) pour les autofinancés",
+      "Diplôme de licence original (et copie légalisée) requis à l'inscription"
+    ],
+    "avantages": [
+      "Bourse Erasmus Mundus (EM Student Scholarship) couvrant les frais de participation, les frais de voyage et d'installation, et une allocation mensuelle",
+      "Possibilité de demander des exonérations de frais de scolarité (MCG waivers) et des subventions de mobilité (MCG mobility grants) pour les étudiants autofinancés",
+      "Assistance pour les visas, le voyage et le logement",
+      "Soutien à la carrière (Career Support)",
+      "Communauté des anciens (MER Community)"
+    ],
+    "eligibilite": [
+      "Être titulaire d'une licence (BSc) ou d'un diplôme équivalent",
+      "Prouver sa nationalité",
+      "Prouver sa compétence en anglais",
+      "Soumettre un dossier complet avant la date limite de l'étape 1 (vérification d'éligibilité)",
+      "Pour la bourse EM : être candidat à la bourse et soumettre avant la date limite de l'étape 2A",
+      "Pour les étudiants autofinancés : soumettre le formulaire spécifique avant la date limite de l'étape 2B/2C"
+    ],
+    "procedure_etapes": [
+      "1. Vérifier l'éligibilité : s'inscrire sur la plateforme de candidature en ligne et téléverser les documents d'éligibilité (obligatoires) et les documents de bourse (optionnels à cette étape) avant le 20 février 2027.",
+      "2. Attendre la décision d'éligibilité (1er février 2027) et le score d'éligibilité calculé par le secrétariat MER.",
+      "3. Pour la bourse EM (étape 2A) : téléverser les documents requis, accepter le plan d'études proposé, accepter le projet d'accord étudiant (PDF), répondre aux questions du secrétariat, inviter les référents en ligne, et soumettre la candidature avant le 21 mars 2027.",
+      "4. Les référents doivent soumettre leurs recommandations avant la réunion du comité de sélection (les références reçues après ne seront pas prises en compte pour la bourse EM).",
+      "5. Après la publication des résultats préliminaires (avril 2027), répondre aux appels et accepter l'offre finale avant le 9 avril 2027.",
+      "6. Pour les étudiants autofinancés (étapes 2B & 2C) : le système de candidature en ligne rouvre fin mars 2027 ; téléverser les documents requis, soumettre le formulaire d'étudiant autofinancé (PDF) et demander les exonérations MCG et subventions de mobilité avant le 15 mai 2027.",
+      "7. Inscription (étape 3) : payer les frais d'inscription (pour les autofinancés), répondre aux questions du secrétariat (logement, etc.) avant le 30 mai 2027.",
+      "8. Phase préparatoire : assistance pour les visas, le voyage et le logement ; journées d'introduction et début des cours du semestre 1 début septembre 2027.",
+      "9. À l'inscription, fournir le diplôme de licence original (et copie légalisée), gérer le compte bancaire et effectuer les procédures de police et d'immigration."
+    ],
+    "contacts": [
+      "mer@merconsortium.eu",
+      "mscret.pie@ehu.eus",
+      "+34 94 601 8451"
+    ],
+    "liens_utiles": [
+      {
+        "label": "Portail de candidature en ligne",
+        "url": "https://app.merconsortium.eu/"
+      },
+      {
+        "label": "Témoignages",
+        "url": "https://merconsortium.eu/testimonials/"
+      },
+      {
+        "label": "Soutien à la carrière",
+        "url": "https://merconsortium.eu/careers/"
+      },
+      {
+        "label": "Communauté MER (anciens)",
+        "url": "https://merconsortium.eu/mer-community/alumni/mer-alumni/"
+      },
+      {
+        "label": "FAQ / Conseils",
+        "url": "https://merconsortium.eu/before-applying/faqs/"
+      },
+      {
+        "label": "Site officiel du consortium MER",
+        "url": "https://merconsortium.eu/"
+      }
+    ],
+    "mots_cles": [
+      "bourse Erasmus Mundus",
+      "master environnement marin",
+      "sosMER",
+      "bourse master océan",
+      "Erasmus Mundus 2027",
+      "bourse études Europe",
+      "master services océaniques",
+      "bourse master biologie marine"
+    ],
+    "lien_candidature": "https://app.merconsortium.eu/",
+    "source_url": "https://merconsortium.eu/",
+    "statut": "ouvert",
+    "resume": "Le master conjoint Erasmus Mundus sosMER (Sustainable Ocean Services and Marine Environment) offre une formation d'excellence en environnement marin et services océaniques durables, dispensée par un consortium d'universités européennes. Les candidats peuvent postuler à une bourse Erasmus Mundus complète couvrant les frais de participation, de voyage et une allocation mensuelle. La prochaine session de candidature s'ouvrira le 10 janvier 2027, avec une date limite pour la bourse EM fixée au 21 mars 2027. Les étudiants autofinancés ont jusqu'au 15 mai 2027 pour soumettre leur dossier.",
+    "imageUrl": "/docs/master-conjoint-erasmus-mundus-services-oc-aniques-durables-et-environnement-marin-sosmer.png",
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-17T09:41:46",
+    "slug": "bourse-erasmus-mundus-sosmer-2027"
   },
   {
     "titre": "Bourse Master's Future Leader de l'Université de Durham",
@@ -22307,6 +22868,133 @@
     "slug": "bourse-cyber-master-cyberspace-2027"
   },
   {
+    "titre": "Bourse Erasmus Mundus pour le Master EGEI (Économie de la Mondialisation et de l'Intégration Européenne)",
+    "seo_slug": "bourse-erasmus-mundus-master-egei-2027",
+    "organisation": "Consortium EGEI (Erasmus Mundus Joint Master Degree)",
+    "montant": 1400,
+    "devise": "EUR",
+    "type_financement": "bourse complète",
+    "deadline": null,
+    "deadline_texte": "Date limite non spécifiée dans le texte. Consulter la page 'How to apply' pour les dates exactes.",
+    "niveau_etudes": [
+      "Master"
+    ],
+    "domaines": [
+      "Économie",
+      "Mondialisation",
+      "Intégration européenne",
+      "Commerce international",
+      "Politiques publiques"
+    ],
+    "pays_eligibles": [
+      "Tous les pays (programmes et partenaires Erasmus+)"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais (programme entièrement enseigné en anglais)",
+    "documents_requis": [
+      "Formulaire de candidature en ligne",
+      "Diplômes et relevés de notes",
+      "CV",
+      "Lettre de motivation",
+      "Preuve de compétence en anglais",
+      "Passeport/pièce d'identité"
+    ],
+    "avantages": [
+      "Contribution aux frais de participation (frais de scolarité, bibliothèque, laboratoire, assurance complète et autres coûts obligatoires)",
+      "Frais de scolarité couverts : 8 000 € par an pour les étudiants des pays partenaires et 2 500 € par an pour les étudiants des pays du programme",
+      "Allocation mensuelle de subsistance de 1 400 € par mois pendant toute la durée du programme",
+      "Possibilité de prise en charge des frais de voyage et d'installation jusqu'à 7 000 € (selon nationalité et pays de résidence)",
+      "Opportunités de stages auprès de partenaires associés (académiques, organisations internationales, secteur privé)",
+      "Bourses supplémentaires possibles (Erasmus Student Mobility grant pour les étudiants des pays du programme, réductions de frais de scolarité pour non-boursiers méritants)"
+    ],
+    "eligibilite": [
+      "Être titulaire d'un diplôme de licence ou équivalent",
+      "Avoir un excellent niveau d'anglais",
+      "Ne pas avoir déjà bénéficié d'une bourse de mobilité Erasmus MSc ou PhD",
+      "Les étudiants des pays partenaires doivent ne pas avoir résidé ni exercé leur activité principale (études, formation ou travail) plus de 12 mois au total au cours des 5 dernières années dans un pays du programme",
+      "Les étudiants avec double nationalité (pays partenaire et pays programme) doivent préciser la nationalité sous laquelle ils déposent leur candidature",
+      "La règle des 12 mois de résidence ne s'applique pas aux candidats des pays partenaires ayant obtenu le statut de réfugié dans un pays du programme"
+    ],
+    "procedure_etapes": [
+      "1. Vérifier les conditions d'éligibilité et les exigences sur la page 'How to apply'",
+      "2. Préparer les documents requis (diplômes, relevés de notes, CV, lettre de motivation, preuve d'anglais, passeport)",
+      "3. Remplir le formulaire de candidature en ligne (la demande de bourse est incluse dans la candidature en ligne)",
+      "4. Soumettre la candidature avant la date limite (à vérifier sur le site officiel)",
+      "5. Attendre les résultats de la sélection"
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Site officiel du Master EGEI",
+        "url": "https://www.master-egei.eu/"
+      },
+      {
+        "label": "Page de candidature (How to apply)",
+        "url": "https://www.master-egei.eu/how-to-apply/"
+      },
+      {
+        "label": "Formulaire de candidature en ligne",
+        "url": "https://www.master-egei.eu/application-form/"
+      },
+      {
+        "label": "FAQ - Candidature",
+        "url": "https://www.master-egei.eu/faq-application/"
+      },
+      {
+        "label": "Bourses Erasmus Mundus",
+        "url": "https://www.master-egei.eu/scholarships/"
+      },
+      {
+        "label": "Frais et coût de la vie",
+        "url": "https://www.master-egei.eu/fees-and-cost-of-living/"
+      },
+      {
+        "label": "Autres bourses et subventions",
+        "url": "https://www.master-egei.eu/other-scholarships-and-grants/"
+      },
+      {
+        "label": "Programme et mobilité",
+        "url": "https://www.master-egei.eu/programme-and-mobility/"
+      },
+      {
+        "label": "Procédure d'appel",
+        "url": "https://www.master-egei.eu/appeal-procedure/"
+      },
+      {
+        "label": "Contacts",
+        "url": "https://www.master-egei.eu/contatti/"
+      },
+      {
+        "label": "Documents utiles EGEI",
+        "url": "https://www.master-egei.eu/egei-useful-documents/"
+      },
+      {
+        "label": "Page Erasmus+ (règles des bourses EMJMD)",
+        "url": "https://erasmus-plus.ec.europa.eu/"
+      }
+    ],
+    "mots_cles": [
+      "bourse Erasmus Mundus",
+      "master EGEI",
+      "économie mondialisation",
+      "intégration européenne",
+      "bourse master Europe",
+      "bourse études économie",
+      "Erasmus Mundus Joint Master",
+      "bourse 2027-2028",
+      "financement master international"
+    ],
+    "lien_candidature": "https://www.master-egei.eu/how-to-apply/",
+    "source_url": "https://www.master-egei.eu/",
+    "statut": "ouvert",
+    "resume": "Le Master EGEI (Économie de la Mondialisation et de l'Intégration Européenne) est un programme Erasmus Mundus conjoint de deux ans (120 ECTS) entièrement enseigné en anglais, offert par un consortium de sept universités et un think tank international. Environ 10 à 12 bourses complètes Erasmus Mundus sont attribuées chaque année sur concours, couvrant les frais de scolarité (8 000 €/an pour les pays partenaires, 2 500 €/an pour les pays du programme), une allocation mensuelle de 1 400 € et jusqu'à 7 000 € pour le voyage et l'installation. Les étudiants bénéficient d'une mobilité dans au moins deux pays européens différents et d'opportunités de stages auprès de partenaires associés. La candidature se fait en ligne, et la demande de bourse est intégrée au formulaire.",
+    "imageUrl": "/docs/bourses-erasmus-mundus.png",
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-17T08:59:43",
+    "slug": "bourse-erasmus-mundus-master-egei-2027"
+  },
+  {
     "titre": "Master conjoint Erasmus Mundus en biodiversité animale et génomique (EMABG)",
     "seo_slug": "bourse-emabg-master-europe-2027",
     "organisation": "Erasmus Mundus Joint Master (EMABG) - financé par l'Union européenne",
@@ -34714,6 +35402,131 @@
     "imageUrl": "/docs/Programme-de-formation-la-recherche-du-gouvernement-australien-RTP.webp",
     "extrait_le": "2026-06-29T15:02:36",
     "slug": "bourse-rtp-recherche-australie-2026-4cf03e"
+  },
+  {
+    "titre": "Bourse Erasmus Mundus - Master en IA pour la Transformation des Entreprises (NavigAIte EU)",
+    "seo_slug": "bourse-erasmus-mundus-ia-business-2026",
+    "organisation": "Haaga-Helia University of Applied Sciences (Erasmus Mundus / NavigAIte EU)",
+    "montant": 1400,
+    "devise": "EUR",
+    "type_financement": "bourse complète (mensuelle + exonération des frais de scolarité)",
+    "deadline": "2026-09-11",
+    "deadline_texte": "11 septembre 2026 à 15h00 (heure finlandaise) pour la période de candidature d'automne 2026 (début des études : janvier 2027). Une seconde période de candidature est ouverte du 25 janvier au 8 février 2027 à 23h59 (heure finlandaise) pour un début des études en janvier 2028.",
+    "niveau_etudes": [
+      "Master"
+    ],
+    "domaines": [
+      "Intelligence Artificielle",
+      "Business",
+      "Transformation des Entreprises",
+      "Gestion",
+      "Technologies de l'Information"
+    ],
+    "pays_eligibles": [
+      "International (tous pays)",
+      "Union Européenne",
+      "Espace Économique Européen",
+      "Pays hors UE/EEE"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais",
+    "documents_requis": [
+      "CV (selon le modèle fourni)",
+      "Matériel préliminaire (preliminary material)",
+      "Formulaire de candidature (via Studyinfo.fi)",
+      "Participation à l'examen d'admission (phase 1 en ligne et phase 2 en ligne)"
+    ],
+    "avantages": [
+      "Bourse mensuelle de 1 400 € pendant les deux années du programme",
+      "Exonération totale des frais de scolarité pour les titulaires de la bourse EMJM",
+      "50 bourses Erasmus Mundus disponibles sur la période de financement de six ans",
+      "Expérience d'études internationale dans trois pays européens (Finlande, Slovaquie, Espagne)",
+      "Diplôme conjoint Erasmus Mundus (120 ECTS)",
+      "Réseau de 14 partenaires associés (universités, entreprises, ONG, organisations publiques)"
+    ],
+    "eligibilite": [
+      "Candidats admis dans un programme de master dispensé en anglais à Haaga-Helia UAS",
+      "Étudiants étudiant en Finlande",
+      "Performance à l'examen d'admission prise en compte pour l'attribution de la bourse",
+      "Respect des quotas régionaux déterminés par la réglementation EMJM",
+      "Les candidats ayant déjà obtenu une bourse EMJM antérieurement ne peuvent pas candidater à nouveau pour la bourse",
+      "La candidature au programme inclut automatiquement la candidature à la bourse"
+    ],
+    "procedure_etapes": [
+      "1. Consulter les informations de candidature et le formulaire sur Studyinfo.fi",
+      "2. Télécharger le matériel préliminaire et le modèle de CV sur le site de Haaga-Helia (publiés le 31 août 2026 pour la session d'automne, ou le 25 janvier 2027 pour la session de printemps)",
+      "3. Préparer le matériel préliminaire et le CV selon le modèle fourni",
+      "4. Soumettre la candidature via Studyinfo.fi pendant la période de candidature (31 août - 11 septembre 2026 à 15h00, ou 25 janvier - 8 février 2027 à 23h59)",
+      "5. Passer la phase 1 de l'examen d'admission en ligne (8 octobre 2026 pour la session d'automne ; 16 mars 2027 pour la session de printemps)",
+      "6. Passer la phase 2 de l'examen d'admission en ligne (22-23 octobre 2026 pour la session d'automne ; 6-7 avril 2027 pour la session de printemps)",
+      "7. Attendre les résultats d'admission et l'attribution de la bourse EMJM selon la performance à l'examen et les quotas régionaux"
+    ],
+    "contacts": [
+      "+358 400 230 409"
+    ],
+    "liens_utiles": [
+      {
+        "label": "Formulaire de candidature et critères d'admission (Studyinfo)",
+        "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000023989"
+      },
+      {
+        "label": "Matériel préliminaire et modèle de CV (Haaga-Helia)",
+        "url": "https://www.haaga-helia.fi/en/entrance-examinations-pre-reading-materials-and-advance-assignments"
+      },
+      {
+        "label": "Frais de scolarité et bourses (Haaga-Helia)",
+        "url": "https://www.haaga-helia.fi/en/apply/tuition-fees-and-scholarships"
+      },
+      {
+        "label": "Curriculum et cours (PDF)",
+        "url": "https://mediapankki.haaga-helia.fi/sharing/file/6bff629092c1840f/AIBUM_Curriculum_Courses.pdf"
+      },
+      {
+        "label": "Schéma de mobilité",
+        "url": "https://mediapankki.haaga-helia.fi/sharing/product/32ac71f86e25f835?lang=fi"
+      },
+      {
+        "label": "Enregistrement du webinaire d'information sur l'admission (MP4)",
+        "url": "https://mediapankki.haaga-helia.fi/sharing/file/730844fecf76f767/UlysseusAI%20Joint%20European%20Master%20Degree.mp4"
+      },
+      {
+        "label": "Webinaire d'information sur la candidature (PDF)",
+        "url": "https://mediapankki.haaga-helia.fi/sharing/file/77545497d8ec1d69/UlysseusAI_webinar_June2026.pdf"
+      },
+      {
+        "label": "En savoir plus sur Ulysseus",
+        "url": "https://ulysseus.eu/"
+      },
+      {
+        "label": "Programme Erasmus Mundus (Commission européenne)",
+        "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
+      },
+      {
+        "label": "Services d'admission (contact)",
+        "url": "https://www.haaga-helia.fi/en/contact/admission-services"
+      }
+    ],
+    "mots_cles": [
+      "bourse Erasmus Mundus",
+      "bourse master intelligence artificielle",
+      "bourse études Finlande",
+      "bourse master Europe",
+      "Erasmus Mundus Joint Master",
+      "bourse IA business",
+      "bourse 1400 euros par mois",
+      "master IA transformation entreprises",
+      "bourse études Slovaquie Espagne",
+      "NavigAIte EU"
+    ],
+    "lien_candidature": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000023989",
+    "source_url": "https://www.haaga-helia.fi/en/master-k/joint-degree-programme-ai-business-transformation-master-business-administration",
+    "statut": "fermé",
+    "resume": "Le programme NavigAIte EU est un Master conjoint Erasmus Mundus en Intelligence Artificielle pour la Transformation des Entreprises, coordonné par Haaga-Helia (Finlande) en partenariat avec l'Université Technique de Košice (Slovaquie) et l'Université de Séville (Espagne). Ce programme de deux ans (120 ECTS) entièrement en anglais offre 50 bourses Erasmus Mundus de 1 400 € par mois pendant toute la durée des études, avec exonération totale des frais de scolarité. Les étudiants vivent une expérience internationale unique en étudiant dans trois pays européens, avec des débouchés dans des postes de leadership à l'intersection du business et de l'IA. La candidature se fait via Studyinfo.fi, avec une période d'automne 2026 (31 août - 11 septembre) et une période de printemps 2027 (25 janvier - 8 février).",
+    "imageUrl": "/docs/programme-de-dipl-me-en-ia-pour-la-transformation-des-entreprises-master-of-business-administration-master-conjoint-europ-en-erasmus-mundus.png",
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-17T09:36:28",
+    "slug": "bourse-erasmus-mundus-ia-business-2026"
   },
   {
     "titre": "Appel à candidatures 2026/27 – Formations diplômantes internationales à distance",

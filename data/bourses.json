@@ -1,107 +1,5 @@
 [
   {
-    "titre": "Bourse EMMIR - Master Européen en Migrations et Relations Interculturelles",
-    "seo_slug": "bourse-emmir-master-migrations-2027",
-    "organisation": "EMMIR (European Master in Migration and Intercultural Relations)",
-    "montant": null,
-    "devise": null,
-    "type_financement": "bourse complète",
-    "deadline": "2026-12-20",
-    "deadline_texte": "20 décembre 2026 pour les bourses et les places d'études sans frais. Pour les places payantes, les candidatures sont ouvertes jusqu'à attribution des places ou au plus tard le 15 juillet 2027.",
-    "niveau_etudes": [
-      "Master"
-    ],
-    "domaines": [
-      "Migrations",
-      "Relations interculturelles"
-    ],
-    "pays_eligibles": [],
-    "age_maximum": null,
-    "langue_requise": "Anglais",
-    "documents_requis": [],
-    "avantages": [
-      "Bourse complète",
-      "Places d'études sans frais"
-    ],
-    "eligibilite": [
-      "Répondre aux conditions d'admission du programme"
-    ],
-    "procedure_etapes": [
-      "1. Consulter la page des procédures de candidature",
-      "2. Vérifier les conditions d'admission",
-      "3. Préparer les documents requis",
-      "4. Soumettre la candidature en ligne via le gestionnaire de candidatures EMundus",
-      "5. Attendre la décision du comité de sélection"
-    ],
-    "contacts": [],
-    "liens_utiles": [
-      {
-        "label": "Page de contact",
-        "url": "https://www.emmir.org/contact"
-      },
-      {
-        "label": "Procédures de candidature",
-        "url": "https://www.emmir.org/application-procedures"
-      },
-      {
-        "label": "Conditions d'admission",
-        "url": "https://www.emmir.org/requirements"
-      },
-      {
-        "label": "Coûts et financement",
-        "url": "https://www.emmir.org/cost-and-funding"
-      },
-      {
-        "label": "Prochaines étapes",
-        "url": "https://www.emmir.org/next-steps"
-      },
-      {
-        "label": "FAQ",
-        "url": "https://www.emmir.org/faq"
-      },
-      {
-        "label": "Programme",
-        "url": "https://www.emmir.org/programme"
-      },
-      {
-        "label": "Vie étudiante EMMIR",
-        "url": "https://www.emmir.org/emmir-life"
-      },
-      {
-        "label": "Actualités des anciens",
-        "url": "https://www.emmir.org/news/categories/alumni-news"
-      },
-      {
-        "label": "Migration 101",
-        "url": "https://www.emmir.org/migration-101"
-      },
-      {
-        "label": "Partenaires",
-        "url": "https://www.emmir.org/partners"
-      },
-      {
-        "label": "Règlement (CE) N° 45/2001 sur la protection des données",
-        "url": "http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2001:008:0001:0022:EN:PDF"
-      }
-    ],
-    "mots_cles": [
-      "bourse EMMIR",
-      "master migrations",
-      "relations interculturelles",
-      "bourse Erasmus Mundus",
-      "études en Europe",
-      "bourse master 2027",
-      "financement études migrations"
-    ],
-    "lien_candidature": "https://www.emmir.org/application-procedures",
-    "source_url": "https://www.emmir.org/applications?fbclid=IwY2xjawVe07lleHRuA2FlbQIxMABwZG9mAWJyaWQRMWR2TU9IdUozd1Y2M1pwcFNzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfP4quGK26Ec4DWZW5i_ZVkSMDSlmwo566nNwrq366GXmTaxmZpcGZ0DkkaWY_aem_L4FHkDVLkIh1AYgUzcfrng",
-    "statut": "ouvert",
-    "resume": "Le Master Européen en Migrations et Relations Interculturelles (EMMIR) ouvre ses candidatures pour l'édition 2027-2029. Les candidats peuvent postuler jusqu'au 20 décembre 2026 pour bénéficier d'une bourse complète ou d'une place d'études sans frais. Les places payantes restent disponibles jusqu'au 15 juillet 2027. Ce programme d'excellence, coordonné par l'Université de Oldenbourg et soutenu par le programme Erasmus Mundus, forme les futurs experts des questions migratoires et interculturelles.",
-    "imageUrl": null,
-    "extrait_le": "2026-11-09T17:28:06",
-    "slug": "bourse-emmir-master-migrations-2027"
-  },
-  {
     "titre": "Bourse d'excellence pour étudiants internationaux de l'Université Charles Sturt",
     "seo_slug": "bourse-excellence-charles-sturt-international-2026",
     "organisation": "Charles Sturt University",
@@ -897,6 +795,137 @@
     "pdfLabel": null,
     "extrait_le": "2026-11-24T23:36:05",
     "slug": "bourse-erasmus-mundus-globe-master-2027"
+  },
+  {
+    "titre": "Bourse Erasmus Mundus CYBERSURE - Master en Cybersécurité et Assurance",
+    "seo_slug": "bourse-erasmus-mundus-cybersure-master-2027",
+    "organisation": "Consortium CYBERSURE (Erasmus Mundus)",
+    "montant": null,
+    "devise": null,
+    "type_financement": "bourse complète",
+    "deadline": "2027-01-04",
+    "deadline_texte": "4 janvier 2027 à 23h59 (GMT+1)",
+    "niveau_etudes": [
+      "Master"
+    ],
+    "domaines": [
+      "Cybersécurité",
+      "Assurance",
+      "Informatique",
+      "Sécurité des systèmes d'information"
+    ],
+    "pays_eligibles": [
+      "International"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais (probablement, non spécifié explicitement)",
+    "documents_requis": [],
+    "avantages": [
+      "Bourses Erasmus Mundus compétitives couvrant les frais de scolarité, les frais de voyage et les coûts de vie",
+      "Expérience internationale dans plusieurs universités européennes",
+      "Programme de mobilité flexible à travers les universités du consortium en Norvège, Finlande, Suède, Danemark, Estonie, France et Autriche",
+      "Diplôme conjoint prestigieux reconnu par la Commission européenne",
+      "Possibilités de stage et de réseautage avec des entreprises de cybersécurité",
+      "Recherche de pointe pour le mémoire de master",
+      "Curriculum de pointe en cybersécurité, confidentialité, cryptographie et gestion des risques",
+      "Spécialisations diverses : logiciels sécurisés, sécurité des réseaux, forensique numérique, sécurité cloud, sécurité de l'IA, etc.",
+      "Réseau mondial d'étudiants talentueux et de professionnels de la cybersécurité",
+      "120 crédits ECTS",
+      "Plus de 50 bourses disponibles"
+    ],
+    "eligibilite": [
+      "Talents mondiaux (étudiants internationaux)",
+      "Aucun critère spécifique détaillé dans le texte fourni"
+    ],
+    "procedure_etapes": [
+      "1. Consulter la page 'Comment postuler' pour préparer votre candidature",
+      "2. Vérifier les dates d'admission pour l'intake 2027",
+      "3. Soumettre votre candidature en ligne entre le 16 novembre 2026 (09:00 GMT+1) et le 4 janvier 2027 (23:59 GMT+1)"
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Site officiel du programme CYBERSURE",
+        "url": "https://www.cybersure-master.eu/"
+      },
+      {
+        "label": "Page de candidature (Comment postuler)",
+        "url": "https://www.cybersure-master.eu/admission/how-to-apply"
+      },
+      {
+        "label": "Programme d'études",
+        "url": "https://www.cybersure-master.eu/programme"
+      },
+      {
+        "label": "Bourses et frais",
+        "url": "https://www.cybersure-master.eu/scholarships-and-fees"
+      },
+      {
+        "label": "Vie étudiante",
+        "url": "https://www.cybersure-master.eu/student-life"
+      },
+      {
+        "label": "Carrières",
+        "url": "https://www.cybersure-master.eu/programme/careers"
+      },
+      {
+        "label": "Mémoire de master",
+        "url": "https://www.cybersure-master.eu/programme/thesis"
+      },
+      {
+        "label": "À propos du consortium",
+        "url": "https://www.cybersure-master.eu/about"
+      },
+      {
+        "label": "Université NTNU (Norvège)",
+        "url": "https://www.ntnu.edu"
+      },
+      {
+        "label": "Université Aalto (Finlande)",
+        "url": "https://www.aalto.fi"
+      },
+      {
+        "label": "KTH Royal Institute of Technology (Suède)",
+        "url": "https://www.kth.se"
+      },
+      {
+        "label": "DTU (Danemark)",
+        "url": "https://www.dtu.dk"
+      },
+      {
+        "label": "Université de Tartu (Estonie)",
+        "url": "https://www.ut.ee"
+      },
+      {
+        "label": "EURECOM (France)",
+        "url": "https://www.eurecom.fr"
+      },
+      {
+        "label": "Université de technologie de Graz (Autriche)",
+        "url": "https://www.tugraz.at"
+      }
+    ],
+    "mots_cles": [
+      "bourse Erasmus Mundus",
+      "master cybersécurité",
+      "CYBERSURE",
+      "bourse master Europe",
+      "cybersécurité et assurance",
+      "bourse 2027",
+      "Erasmus Mundus cybersécurité",
+      "études en Europe",
+      "bourse complète master",
+      "sécurité informatique"
+    ],
+    "lien_candidature": "https://www.cybersure-master.eu/admission/how-to-apply",
+    "source_url": "https://www.cybersure-master.eu/?fbclid=IwY2xjawWXX-JleHRuA2FlbQIxMQBwZG9mAXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR9rdymchminKa6ibLuCVAy9rSwUYInsMSCArRm15VZ0ssPzc9EAmG__RszylA_aem_jWvgROyemqkJgfz6TE7NGQ",
+    "statut": "ouvert",
+    "resume": "Le programme CYBERSURE est un master Erasmus Mundus d'excellence en cybersécurité et assurance, proposé par un consortium de sept universités européennes de premier plan. Les candidatures pour l'intake 2027 sont ouvertes du 16 novembre 2026 au 4 janvier 2027. Les étudiants internationaux peuvent bénéficier de bourses Erasmus Mundus compétitives couvrant les frais de scolarité, de voyage et de vie, et suivre une mobilité flexible à travers la Norvège, la Finlande, la Suède, le Danemark, l'Estonie, la France et l'Autriche. Ce programme forme la prochaine génération de professionnels de la cybersécurité avec un curriculum aligné sur l'industrie et des opportunités de recherche de pointe.",
+    "imageUrl": "/docs/master-s-programme-in-cybersecurity-and-assurance.png",
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-22T16:00:27",
+    "slug": "bourse-erasmus-mundus-cybersure-master-2027"
   },
   {
     "titre": "Bourses d'études supérieures Oxford-Pershing Square",
@@ -48750,6 +48779,108 @@
     "pdfLabel": null,
     "extrait_le": "2026-12-12T18:55:51",
     "slug": "bourse-mbzuai-ia-abu-dhabi-2027"
+  },
+  {
+    "titre": "Bourse EMMIR - Master Européen en Migrations et Relations Interculturelles",
+    "seo_slug": "bourse-emmir-master-migrations-2027",
+    "organisation": "EMMIR (European Master in Migration and Intercultural Relations)",
+    "montant": null,
+    "devise": null,
+    "type_financement": "bourse complète",
+    "deadline": "2026-12-20",
+    "deadline_texte": "20 décembre 2026 pour les bourses et les places d'études sans frais. Pour les places payantes, les candidatures sont ouvertes jusqu'à attribution des places ou au plus tard le 15 juillet 2027.",
+    "niveau_etudes": [
+      "Master"
+    ],
+    "domaines": [
+      "Migrations",
+      "Relations interculturelles"
+    ],
+    "pays_eligibles": [],
+    "age_maximum": null,
+    "langue_requise": "Anglais",
+    "documents_requis": [],
+    "avantages": [
+      "Bourse complète",
+      "Places d'études sans frais"
+    ],
+    "eligibilite": [
+      "Répondre aux conditions d'admission du programme"
+    ],
+    "procedure_etapes": [
+      "1. Consulter la page des procédures de candidature",
+      "2. Vérifier les conditions d'admission",
+      "3. Préparer les documents requis",
+      "4. Soumettre la candidature en ligne via le gestionnaire de candidatures EMundus",
+      "5. Attendre la décision du comité de sélection"
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Page de contact",
+        "url": "https://www.emmir.org/contact"
+      },
+      {
+        "label": "Procédures de candidature",
+        "url": "https://www.emmir.org/application-procedures"
+      },
+      {
+        "label": "Conditions d'admission",
+        "url": "https://www.emmir.org/requirements"
+      },
+      {
+        "label": "Coûts et financement",
+        "url": "https://www.emmir.org/cost-and-funding"
+      },
+      {
+        "label": "Prochaines étapes",
+        "url": "https://www.emmir.org/next-steps"
+      },
+      {
+        "label": "FAQ",
+        "url": "https://www.emmir.org/faq"
+      },
+      {
+        "label": "Programme",
+        "url": "https://www.emmir.org/programme"
+      },
+      {
+        "label": "Vie étudiante EMMIR",
+        "url": "https://www.emmir.org/emmir-life"
+      },
+      {
+        "label": "Actualités des anciens",
+        "url": "https://www.emmir.org/news/categories/alumni-news"
+      },
+      {
+        "label": "Migration 101",
+        "url": "https://www.emmir.org/migration-101"
+      },
+      {
+        "label": "Partenaires",
+        "url": "https://www.emmir.org/partners"
+      },
+      {
+        "label": "Règlement (CE) N° 45/2001 sur la protection des données",
+        "url": "http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2001:008:0001:0022:EN:PDF"
+      }
+    ],
+    "mots_cles": [
+      "bourse EMMIR",
+      "master migrations",
+      "relations interculturelles",
+      "bourse Erasmus Mundus",
+      "études en Europe",
+      "bourse master 2027",
+      "financement études migrations"
+    ],
+    "lien_candidature": "https://www.emmir.org/application-procedures",
+    "source_url": "https://www.emmir.org/applications?fbclid=IwY2xjawVe07lleHRuA2FlbQIxMABwZG9mAWJyaWQRMWR2TU9IdUozd1Y2M1pwcFNzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfP4quGK26Ec4DWZW5i_ZVkSMDSlmwo566nNwrq366GXmTaxmZpcGZ0DkkaWY_aem_L4FHkDVLkIh1AYgUzcfrng",
+    "statut": "fermé",
+    "resume": "Le Master Européen en Migrations et Relations Interculturelles (EMMIR) ouvre ses candidatures pour l'édition 2027-2029. Les candidats peuvent postuler jusqu'au 20 décembre 2026 pour bénéficier d'une bourse complète ou d'une place d'études sans frais. Les places payantes restent disponibles jusqu'au 15 juillet 2027. Ce programme d'excellence, coordonné par l'Université de Oldenbourg et soutenu par le programme Erasmus Mundus, forme les futurs experts des questions migratoires et interculturelles.",
+    "imageUrl": null,
+    "extrait_le": "2026-11-09T17:28:06",
+    "slug": "bourse-emmir-master-migrations-2027"
   },
   {
     "titre": "Bourse Rhodes 2027 pour les candidats internationaux (hors pays spécifiques)",

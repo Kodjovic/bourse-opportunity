@@ -1,5 +1,35 @@
 [
   {
+    "titre": "Programme OPEN : Cours en ligne ouverts et massifs (MOOCs) gratuits pour l'apprentissage et l'enseignement de l'anglais",
+    "seo_slug": "moocs-gratuits-anglais-open-program",
+    "organisation": "OPEN Program (Open English Community)",
+    "description_courte": "Des MOOCs gratuits et sans limite de participants pour apprendre l'anglais professionnel ou perfectionner son enseignement. Certificat disponible à la fin du parcours.",
+    "description": "## Présentation\n\nLe **Programme OPEN** propose des **cours en ligne ouverts et massifs (MOOCs) gratuits** destinés aux apprenants et aux enseignants en anglais. **Tout le monde peut s'inscrire** et il n'y a **aucune limite sur le nombre de participants**. Les cours sont soit **auto-rythmés (self-paced)**, soit **facilités (facilitated)** et durent de **5 à 12 semaines**.\n\n- **Gratuit** : aucune candidature requise et aucun plafond de participants.\n- **5 à 12 semaines** : cours auto-rythmés et facilités.\n- **Certificat** : disponible lorsque vous terminez un cours.\n\nUn [calendrier 2027 des MOOCs (PDF)](https://s3.us-east-1.amazonaws.com/resources.aeeteacher.org/MOOC%202027%20Printable%20Calendar%20%282%29.pdf) est également disponible.\n\n## Cours pour apprenants et professionnels en anglais\n\n### Ouverture prochaine\n\n#### English for Tourism Professionals\n- **Ouverture** : 4 janvier · **Auto-rythmé** · **12 semaines**\n- Pour les professionnels et étudiants du tourisme. **Cinq modules de trois à cinq heures chacun.**\n- **Dates clés** :\n  - Inscription : **4 janvier au 22 mars 2027**\n  - Ouverture de l'orientation : **4 janvier 2027**\n  - Dates du cours : **4 janvier au 29 mars 2027**\n\n#### English for Business and Entrepreneurship\n- **Ouverture** : 4 janvier · **Auto-rythmé** · **12 semaines**\n- Anglais, commerce et entrepreneuriat. **Cinq modules de trois à cinq heures chacun.**\n- **Dates clés** :\n  - Inscription : **4 janvier au 22 mars 2027**\n  - Ouverture de l'orientation : **4 janvier 2027**\n  - Dates du cours : **4 janvier au 29 mars 2027**\n\n#### English for Career Readiness\n- **Ouverture** : 4 janvier · **Auto-rythmé** · **12 semaines**\n- Compétences et vocabulaire pour faire progresser votre carrière. **Cinq modules de trois à cinq heures chacun.**\n- **Dates clés** :\n  - Inscription : **4 janvier au 22 mars 2027**\n  - Ouverture de l'orientation : **4 janvier 2027**\n  - Dates du cours : **4 janvier au 29 mars 2027**\n\n#### Research Writing and Publishing in English\n- **Ouverture** : 4 janvier · **Facilité** · **12 semaines**\n- Rédaction et pratiques de publication de recherche pour les universitaires.\n- **Dates clés** :\n  - Inscription : **4 janvier au 22 mars 2027**\n  - Ouverture de l'orientation : **4 janvier 2027**\n  - Dates du cours : **4 janvier au 29 mars 2027**\n\n#### English for STEM Professionals\n- **Ouverture** : 4 janvier · **Facilité** · **12 semaines**\n- Anglais pour communiquer sur la science et la technologie.\n- **Dates clés** :\n  - Inscription : **4 janvier au 22 mars 2027**\n  - Ouverture de l'orientation : **4 janvier 2027**\n  - Dates du cours : **4 janvier au 29 mars 2027**\n\n## Cours pour enseignants d'anglais\n\n### Ouvert aux inscriptions\n\n#### Content Based Instruction\n- **Ouvert aux inscriptions** · **Facilité** · **5 semaines**\n- Pour les enseignants de contenus disciplinaires dans une langue que les étudiants apprennent encore.\n- **Dates clés** :\n  - Inscription : **21 décembre 2026 au 22 février 2027**\n  - Ouverture de l'orientation : **18 janvier 2027**\n  - Dates du cours : **25 janvier au 1er mars 2027**\n- [S'inscrire](https://nomination.openenglishprograms.org/ParticipantProfile/WelcomeSurvey/4665bfe06a4c4cbc8dda08df5c711b69)\n\n### Ouverture prochaine\n\n#### Using Educational Technology in the English Language Classroom\n- **Ouverture** : 11 janvier · **Auto-rythmé** · **12 semaines**\n- Comment choisir et utiliser des outils technologiques gratuits dans l'enseignement de l'anglais.\n- **Dates clés** :\n  - Inscription : **11 janvier au 29 mars 2027**\n  - Ouverture de l'orientation : **11 janvier 2027**\n  - Dates du cours : **11 janvier au 5 avril 2027**\n\n### Non ouvert aux inscriptions pour le moment\n\n**Printemps 2027**\n- Teaching English Academic Writing to Speakers of Other Languages (facilité)\n- Creating and Implementing Online Courses (auto-rythmé)\n\n**Été 2027**\n- Teaching English to Young Learners (facilité)\n- English Language Teaching Methods (auto-rythmé)\n\n**Automne 2027**\n- English as a Medium of Instruction (auto-rythmé)\n\n**Date non listée**\n- Fostering Student Motivation and Engagement (auto-rythmé)\n- Teaching Grammar Communicatively (auto-rythmé)\n- Practical Skills for Teacher Trainers (facilité)\n- Teaching English to Large Classes (auto-rythmé)",
+    "format": "en ligne",
+    "niveau_requis": null,
+    "domaines": [
+      "Langues",
+      "Anglais",
+      "Éducation",
+      "Tourisme",
+      "Business",
+      "Entrepreneuriat",
+      "Recherche",
+      "STEM"
+    ],
+    "langue": "Anglais",
+    "cout": 0,
+    "devise": null,
+    "est_gratuit": true,
+    "deadline": "2027-03-22",
+    "deadline_texte": "22 mars 2027 (pour les cours ouvrant le 4 janvier 2027) ; 22 février 2027 pour Content Based Instruction ; 29 mars 2027 pour Using Educational Technology",
+    "pays": "En ligne",
+    "lien_candidature": "https://nomination.openenglishprograms.org/ParticipantProfile/WelcomeSurvey/4665bfe06a4c4cbc8dda08df5c711b69",
+    "source_url": "https://openenglishcommunity.org/page/massive-open-online-courses-moocs?fbclid=IwY2xjawWXXL9leHRuA2FlbQIxMABwZG9mAWJyaWQRMWVRSFFkeFJNeURER0pKU25zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfKAVYm--C4Sx7liNmlnJ6zE41p8RXsNW1P5tUNfmpxEQGmRfdnOIzDl0bMmk_aem_2yGGB8i2XQf1ohyehSH1hw",
+    "slug": "moocs-gratuits-anglais-open-program",
+    "extrait_le": "2026-12-22T14:49:10"
+  },
+  {
     "titre": "Apprendre à coder pour l'analyse de données",
     "seo_slug": "formation-code-analyse-donnees-openlearn",
     "organisation": "The Open University (OpenLearn)",
@@ -101,6 +131,31 @@
     "source_url": "https://academy.claude.com/courses?fbclid=IwY2xjawWKakpleHRuA2FlbQIxMABwZG9mAWJyaWQRMUVIenNVbDEyQVR4RjlVU3dzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfj4EznjwuQ3rfabpemTEOZtGwuIJHeWdnClhf2ECt-T8sS4uXwo70p1Muzus_aem_QDuv6Lwc3TzmLWqxWhpEdg",
     "slug": "formations-claude-academy-ia-mcp",
     "extrait_le": "2026-12-12T19:24:20"
+  },
+  {
+    "titre": "Certificat gratuit en rédaction de demandes de subventions",
+    "seo_slug": "certificat-redaction-subventions-gratuit",
+    "organisation": "NonprofitReady (en partenariat avec CNM)",
+    "description_courte": "Apprenez à trouver les bonnes subventions, rédiger des propositions percutantes et fidéliser vos bailleurs grâce à ce certificat en ligne gratuit co-développé avec CNM.",
+    "description": "## Présentation\n\nIl n'est un secret pour personne que les subventions sont l'un des meilleurs moyens pour les organisations à but non lucratif de financer leurs programmes. Mais, pour la plupart d'entre nous, le processus de recherche de subventions n'a rien de simple.\n\nDans ce programme de certificat en ligne gratuit, vous apprendrez à trouver les bonnes subventions pour votre organisation à but non lucratif, à rédiger d'excellentes propositions de subvention et à établir des relations solides avec vos bailleurs afin de pouvoir compter sur un financement pendant des années.\n\nLe programme est composé de trois cours courts en ligne qui couvrent l'ensemble du cycle de la subvention. Il est co-développé avec CNM.\n\n## Programme\n\n### Cours 1 : Qu'est-ce que la recherche de subventions ?\n\n- Comprendre la différence entre une subvention et une proposition de subvention.\n- Découvrir les sources courantes de subventions.\n- Examiner les trois phases du processus de recherche de subventions.\n\n### Cours 2 : Identifier et cultiver les bailleurs\n\n- Comprendre les systèmes de gestion des subventions.\n- Examiner les deux premières étapes du processus de recherche de subventions : identifier et cultiver les bailleurs.\n\n### Cours 3 : Solliciter et accompagner les bailleurs\n\n- Apprendre comment les propositions sont utilisées pour solliciter les bailleurs.\n- Examiner les méthodes pour accompagner les bailleurs une fois la subvention accordée.\n\n## Crédits de formation continue\n\nLa participation complète au certificat Grant Seeking Essentials est éligible pour 3 points dans la catégorie 1.B – Éducation de la demande de certification initiale et/ou de recertification de CFRE International.\n\n## À propos de notre partenaire\n\nFondée en 1986, la mission de CNM est d'amplifier l'impact des organisations à but non lucratif et de leurs partenaires. CNM croit que des organisations à but non lucratif prospères sont essentielles à une communauté forte, et elle connecte les organisations à l'expertise, aux partenariats et aux outils nécessaires pour se concentrer sur leurs missions respectives.\n\n## Comment ça marche\n\n1. Créez votre compte gratuit.\n2. Choisissez un programme de certificat.\n3. Commencez votre premier cours.\n\nN'oubliez pas d'afficher fièrement vos réalisations sur votre CV, LinkedIn, vos profils de médias sociaux ou votre site web personnel.\n\n## Témoignages\n\n« Un contenu d'apprentissage absolument de premier ordre ! Je n'arrive pas à croire que ce cours soit gratuit. Le contenu est pertinent, informatif et regorge de conseils essentiels, et le format et la diffusion sont de premier ordre. Je recommande vivement cet excellent cours. » — Katie M.",
+    "format": "en ligne",
+    "niveau_requis": null,
+    "domaines": [
+      "Collecte de fonds",
+      "Rédaction de subventions",
+      "Gestion des organisations à but non lucratif"
+    ],
+    "langue": "Anglais",
+    "cout": 0,
+    "devise": null,
+    "est_gratuit": true,
+    "deadline": null,
+    "deadline_texte": null,
+    "pays": "En ligne",
+    "lien_candidature": "https://ready.csod.com/selfreg/register.aspx?c=gifts2&ReturnUrl=/LMS/LoDetails/DetailsLo.aspx?loid=201a4870-ec23-47f8-965d-3783302df244",
+    "source_url": "https://www.nonprofitready.org/free-grant-writing-certificate?fbclid=IwY2xjawWXdLtleHRuA2FlbQIxMABwZG9mAWJyaWQRMWVRSFFkeFJNeURER0pKU25zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfbGglTAwfWm-RJ5nE5yeOCmvPDx5NU4dG6gUENOO6CMJGdEsT-JOitMwBX80_aem__Ktfs33n_YFtDRp5WvxVlg",
+    "slug": "certificat-redaction-subventions-gratuit",
+    "extrait_le": "2026-12-22T16:25:38"
   },
   {
     "titre": "Concevoir des rapports efficaces dans Power BI",

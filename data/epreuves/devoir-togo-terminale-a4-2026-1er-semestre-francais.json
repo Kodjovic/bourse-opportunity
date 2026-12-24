@@ -1,0 +1,19 @@
+{
+  "type": "devoir",
+  "pays": "togo",
+  "matiere": "francais",
+  "annee": 2026,
+  "session": "1er semestre",
+  "contenu_texte": null,
+  "fichiers": {
+    "sujet": "/docs/francais-tle-togo-maritime2026-2027-1.pdf",
+    "corrige": null
+  },
+  "nb_exercices": null,
+  "classe": "Terminale A4",
+  "duree_minutes": null,
+  "coefficient": null,
+  "slug": "/devoirs/togo/terminale-a4/2026/1er-semestre/francais",
+  "id": "devoir-togo-terminale-a4-2026-1er-semestre-francais",
+  "created_at": "2026-12-24T00:00:38.711829Z"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "devoir",
+  "pays": "togo",
+  "matiere": "mathematiques",
+  "annee": 2026,
+  "session": "1er semestre",
+  "contenu_texte": null,
+  "fichiers": {
+    "sujet": "/docs/mathematique-premiere-d-devoir-maritile-2026-2027_1.pdf",
+    "corrige": null
+  },
+  "nb_exercices": null,
+  "classe": "Première D",
+  "duree_minutes": null,
+  "coefficient": null,
+  "slug": "/devoirs/togo/premiere-d/2026/1er-semestre/mathematiques",
+  "id": "devoir-togo-premiere-d-2026-1er-semestre-mathematiques",
+  "created_at": "2026-12-23T23:48:43.735078Z"
+}

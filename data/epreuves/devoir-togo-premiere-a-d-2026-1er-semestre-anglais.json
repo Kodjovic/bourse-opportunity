@@ -1,0 +1,19 @@
+{
+  "type": "devoir",
+  "pays": "togo",
+  "matiere": "anglais",
+  "annee": 2026,
+  "session": "1er semestre",
+  "contenu_texte": null,
+  "fichiers": {
+    "sujet": "/docs/devoir-d-anglais-2026-2027-togo_1.pdf",
+    "corrige": null
+  },
+  "nb_exercices": 4,
+  "classe": "Première A/D",
+  "duree_minutes": 3,
+  "coefficient": null,
+  "slug": "/devoirs/togo/premiere-a-d/2026/1er-semestre/anglais",
+  "id": "devoir-togo-premiere-a-d-2026-1er-semestre-anglais",
+  "created_at": "2026-12-23T23:34:25.437366Z"
+}

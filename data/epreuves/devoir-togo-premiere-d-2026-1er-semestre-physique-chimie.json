@@ -1,0 +1,19 @@
+{
+  "type": "devoir",
+  "pays": "togo",
+  "matiere": "physique-chimie",
+  "annee": 2026,
+  "session": "1er semestre",
+  "contenu_texte": null,
+  "fichiers": {
+    "sujet": "/docs/epreuve-devoir-physique-chimie-2026-2027-maritime_1.pdf",
+    "corrige": null
+  },
+  "nb_exercices": null,
+  "classe": "Première D",
+  "duree_minutes": null,
+  "coefficient": null,
+  "slug": "/devoirs/togo/premiere-d/2026/1er-semestre/physique-chimie",
+  "id": "devoir-togo-premiere-d-2026-1er-semestre-physique-chimie",
+  "created_at": "2026-12-23T23:45:03.705540Z"
+}

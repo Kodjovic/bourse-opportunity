@@ -1,0 +1,19 @@
+{
+  "type": "devoir",
+  "pays": "togo",
+  "matiere": "philosophie",
+  "annee": 2026,
+  "session": "1er semestre",
+  "contenu_texte": null,
+  "fichiers": {
+    "sujet": "/docs/philosophie-terminale-togo-maritime-2026-2027_1.pdf",
+    "corrige": null
+  },
+  "nb_exercices": null,
+  "classe": "Terminale A4",
+  "duree_minutes": null,
+  "coefficient": null,
+  "slug": "/devoirs/togo/terminale-a4/2026/1er-semestre/philosophie",
+  "id": "devoir-togo-terminale-a4-2026-1er-semestre-philosophie",
+  "created_at": "2026-12-23T23:54:15.133029Z"
+}

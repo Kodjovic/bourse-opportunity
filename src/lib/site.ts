@@ -14,3 +14,11 @@ const rawUrl =
 const formattedUrl = rawUrl.startsWith("http") ? rawUrl : `https://${rawUrl}`;
 
 export const SITE_URL = formattedUrl.replace(/\/$/, "");
+
+/**
+ * Chaîne WhatsApp officielle d'Afrik'Ose — cible des boutons
+ * « Rejoindre la chaîne WhatsApp » (épreuves et bourses).
+ */
+export const CHAINE_WHATSAPP_URL =
+  "https://whatsapp.com/channel/0029VbCmCyDEgGfWYyHy6v1s";
+

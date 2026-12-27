@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { BoursesSimilaires } from "@/components/BoursesSimilaires";
+import { BoutonChaineWhatsApp } from "@/components/BoutonChaineWhatsApp";
 import { ContactEmail } from "@/components/ContactEmail";
 import { DocumentPdf } from "@/components/DocumentPdf";
 import { PartageSocial } from "@/components/PartageSocial";
@@ -147,6 +148,9 @@ export default async function PageBourse({ params }: Props) {
                 </p>
               </Section>
             )}
+
+            {/* CTA chaîne WhatsApp : juste après la présentation de la bourse */}
+            <BoutonChaineWhatsApp emplacement="bourses" />
 
             {bourse.avantages?.length > 0 && (
               <Section titre="Avantages & Financement" icone="💰">

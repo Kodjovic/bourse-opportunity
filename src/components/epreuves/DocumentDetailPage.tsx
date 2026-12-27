@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 
 import { Breadcrumb } from "@/components/epreuves/Breadcrumb";
+import { BoutonChaineWhatsApp } from "@/components/BoutonChaineWhatsApp";
 import { ConversionBox } from "@/components/epreuves/ConversionBox";
 import { getAllDocuments } from "@/lib/epreuves";
 
@@ -155,6 +156,9 @@ export async function DocumentDetailPage({ slugPath }: DocumentDetailPageProps) 
             </div>
           </div>
         </section>
+
+        {/* CTA chaîne WhatsApp : juste sous les boutons de téléchargement */}
+        <BoutonChaineWhatsApp emplacement="epreuves" className="mb-10" />
 
         {/* Visualisation directe de l'épreuve (Sujet) */}
         {doc.fichiers.sujet && (

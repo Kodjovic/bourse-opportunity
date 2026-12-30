@@ -525,6 +525,149 @@
     "slug": "bourse-ooas-master-sante-publique-2026"
   },
   {
+    "titre": "Programme de bourses FFVT pour chercheurs internationaux en études sur les migrations forcées et les réfugiés",
+    "seo_slug": "bourse-ffvt-migration-refugies-2027",
+    "organisation": "FFVT (Forced Migration and Refugee Studies: Networking and Knowledge Transfer) - bicc, CHREN, IMIS",
+    "montant": null,
+    "devise": "EUR",
+    "type_financement": "bourse complète (hébergement, indemnités journalières et frais de voyage couverts)",
+    "deadline": "2026-12-31",
+    "deadline_texte": "31 décembre 2026 (processus de candidature ouvert jusqu'au 31.12.2026 pour une bourse en 2027)",
+    "niveau_etudes": [
+      "Doctorat",
+      "Post-doctorat",
+      "Chercheur senior"
+    ],
+    "domaines": [
+      "Migrations forcées",
+      "Études sur les réfugiés",
+      "Mobilité",
+      "Protection internationale des réfugiés",
+      "Perspectives postcoloniales",
+      "Production et représentation des données",
+      "Voix des réfugiés",
+      "Éthique de la recherche",
+      "Gouvernance mondiale et externalisation",
+      "Changement climatique et déplacement forcé",
+      "Impacts de la pandémie de COVID-19",
+      "Développement",
+      "Conflits et violence",
+      "Santé",
+      "Droits humains"
+    ],
+    "pays_eligibles": [
+      "International (chercheurs internationaux)"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais (candidature obligatoirement en anglais)",
+    "documents_requis": [
+      "Lettre de motivation (2 à 4 pages) : description brève du projet actuel, période de séjour souhaitée (plus une période alternative), choix de l'institution FFVT avec justification, coordonnées complètes",
+      "Plan de projet (4 à 6 pages incluant les références) : description du projet à développer ou réaliser durant le séjour, sa pertinence par rapport au cadre FFVT, et un calendrier proposé",
+      "CV académique incluant une liste des principales publications pertinentes",
+      "Candidature soumise en un seul fichier PDF par email"
+    ],
+    "avantages": [
+      "Environnement de recherche interdisciplinaire au sein d'institutions académiques renommées",
+      "Opportunités de développer, discuter et mettre en œuvre des projets individuels de recherche et/ou de transfert de connaissances",
+      "Participation aux activités FFVT : ateliers, tables rondes et écoles d'été",
+      "Intégration dans les réseaux FFVT et FFVT alumni",
+      "Opportunités de collaboration sur des propositions de projets conjoints et des publications",
+      "Prise en charge de l'hébergement",
+      "Indemnités journalières (per diem)",
+      "Frais de voyage couverts",
+      "Infrastructure sur site et soutien académique fournis par bicc et IMIS",
+      "Séjour à bicc jusqu'à deux mois ou à IMIS deux semaines"
+    ],
+    "eligibilite": [
+      "Chercheurs internationaux travaillant dans des institutions académiques ou orientées vers la pratique dans le domaine des migrations forcées et des études sur les réfugiés",
+      "Chercheurs seniors",
+      "Chercheurs postdoctoraux",
+      "Doctorants / jeunes chercheurs",
+      "Projet de recherche ou de transfert de connaissances aligné avec les objectifs de l'initiative FFVT ou contribuant aux priorités de recherche et de transfert des institutions partenaires",
+      "Candidature rédigée en anglais",
+      "Encouragement particulier pour les candidatures pertinentes au-delà du projet propre du candidat, abordant des questions fondamentales du domaine, et appliquant des approches méthodologiques ou théoriques réflexives et innovantes"
+    ],
+    "procedure_etapes": [
+      "1. Préparer la lettre de motivation (2 à 4 pages) incluant description du projet actuel, période de séjour souhaitée et alternative, choix de l'institution FFVT avec justification, et coordonnées complètes",
+      "2. Rédiger le plan de projet (4 à 6 pages incluant références) avec description du projet, pertinence pour le cadre FFVT et calendrier proposé",
+      "3. Préparer le CV académique avec liste des principales publications pertinentes",
+      "4. Assembler tous les documents en un seul fichier PDF",
+      "5. Envoyer la candidature en anglais par email à fellowships@ffvt.net",
+      "6. Pour les questions générales : contacter fellowships@ffvt.net",
+      "7. Pour les questions spécifiques à l'institution d'accueil : contacter Maarit Thiem (BICC) ou Franck Düvell (IMIS)"
+    ],
+    "contacts": [
+      "fellowships@ffvt.net",
+      "maarit.thiem@bicc.de",
+      "franck.duvell@uni-osnabrueck.de",
+      "ffvt@uos.de",
+      "datenschutzbeauftragter@uni-osnabrueck.de"
+    ],
+    "liens_utiles": [
+      {
+        "label": "Page officielle de l'appel à candidatures FFVT",
+        "url": "https://ffvt.net/en/fellowship/call-for-applications"
+      },
+      {
+        "label": "Programme de bourses FFVT",
+        "url": "https://ffvt.net/en/fellowship"
+      },
+      {
+        "label": "Colloque PhD et postdoc",
+        "url": "https://ffvt.net/en/fellowship/phd-and-postdoc-colloquium"
+      },
+      {
+        "label": "École d'été FFVT",
+        "url": "https://ffvt.net/en/summerschool"
+      },
+      {
+        "label": "Cours de Master",
+        "url": "https://ffvt.net/en/teaching/courses"
+      },
+      {
+        "label": "Réseau de recherche",
+        "url": "https://ffvt.net/en/network"
+      },
+      {
+        "label": "Base de données d'experts",
+        "url": "https://ffvt.net/en/experts"
+      },
+      {
+        "label": "FFVT Fellows",
+        "url": "https://ffvt.net/en/fellows"
+      },
+      {
+        "label": "À propos de FFVT",
+        "url": "https://ffvt.net/en/about"
+      },
+      {
+        "label": "Événements et activités",
+        "url": "https://ffvt.net/en/events"
+      }
+    ],
+    "mots_cles": [
+      "bourse FFVT",
+      "bourse migration forcée",
+      "bourse études réfugiés",
+      "bourse chercheur international Allemagne",
+      "bourse postdoctorat Allemagne",
+      "bourse doctorat migration",
+      "fellowship réfugiés Allemagne",
+      "bourse bicc IMIS",
+      "bourse recherche 2027",
+      "bourse Allemagne chercheur"
+    ],
+    "lien_candidature": "https://ffvt.net/en/fellowship/call-for-applications",
+    "source_url": "https://ffvt.net/en/fellowship/call-for-applications?fbclid=IwY2xjawWhOltleHRuA2FlbQIxMABwZG9mAWJyaWQRMWVHYUVZZ2FEam9xMTFlYzNzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfRK6SObiZgRtnNB5_wB4TnGr-gIRKw9vC7vVkSQm_dk6N3eE85dBKzyeeCxM_aem_J_yFzyFTbuBodl2bL_0UgA",
+    "statut": "ouvert",
+    "resume": "Le projet FFVT (Forced Migration and Refugee Studies: Networking and Knowledge Transfer) lance un appel à candidatures pour son programme de bourses destiné aux chercheurs internationaux travaillant sur les migrations forcées et les études sur les réfugiés. Les boursiers effectueront un séjour d'accueil au sein des institutions partenaires bicc (jusqu'à deux mois) ou IMIS (deux semaines), avec prise en charge complète de l'hébergement, des indemnités journalières et des frais de voyage. Le programme est ouvert aux chercheurs seniors, postdoctoraux et doctorants, et vise à renforcer le réseautage international et le transfert de connaissances dans ce domaine. Les candidatures, rédigées en anglais et soumises en un seul fichier PDF, sont acceptées jusqu'au 31 décembre 2026 pour une bourse en 2027.",
+    "imageUrl": "/docs/yssp---programme-d-t-pour-jeunes-scientifiques.png",
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-30T02:17:57",
+    "slug": "bourse-ffvt-migration-refugies-2027"
+  },
+  {
     "titre": "Bourses de mobilité académique INTERACT-Africa pour doctorat et master (Cohorte 3, 2026/2027)",
     "seo_slug": "bourse-interact-africa-doctorat-master-2026",
     "organisation": "INTERACT-Africa (financé par l'Union européenne)",
@@ -1161,6 +1304,133 @@
     "pdfLabel": null,
     "extrait_le": "2026-12-22T16:00:27",
     "slug": "bourse-erasmus-mundus-cybersure-master-2027"
+  },
+  {
+    "titre": "Bourses de post-doctorat UNESCO-TWAS/FAPESP pour chercheurs des pays en développement",
+    "seo_slug": "bourse-postdoc-unesco-twas-fapesp-2027",
+    "organisation": "FAPESP (Fundação de Amparo à Pesquisa do Estado de São Paulo) & UNESCO-TWAS",
+    "montant": null,
+    "devise": "BRL",
+    "type_financement": "bourse complète",
+    "deadline": "2027-01-04",
+    "deadline_texte": "4 janvier 2027 (date limite de soumission des candidatures). Note : l'expression d'intérêt doit être envoyée jusqu'au 11 janvier 2026, l'ouverture de la plateforme SAGe est prévue le 1er décembre 2026, et les résultats seront divulgués à partir d'août 2027.",
+    "niveau_etudes": [
+      "Post-doctorat"
+    ],
+    "domaines": [
+      "Sciences naturelles",
+      "Sciences appliquées",
+      "Sciences sociales"
+    ],
+    "pays_eligibles": [
+      "Pays en développement (liste TWAS, hors Brésil)"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais (oral et écrit, attesté par déclaration formelle du superviseur)",
+    "documents_requis": [
+      "Expression d'intérêt (avant le 11/01/2026)",
+      "Proposition de recherche soumise via SAGe",
+      "Preuve de doctorat (obtenu depuis moins de 7 ans)",
+      "Lettre d'acceptation officielle du superviseur de l'institution d'accueil à São Paulo",
+      "Déclaration formelle du superviseur attestant la maîtrise de l'anglais",
+      "Processus lié (projet FAPESP en cours du superviseur)",
+      "Copie de la carte d'embarquement (pour le déblocage de l'installation grant)",
+      "Reçu signé du transfert de l'installation grant"
+    ],
+    "avantages": [
+      "Bourse mensuelle de post-doctorat (valeur selon la table FAPESP)",
+      "Frais de scolarité (tuition fees) pris en charge par FAPESP",
+      "Installation Grant (allocation mensuelle supplémentaire)",
+      "Remboursement des billets d'avion du post-doctorant",
+      "Frais de visa couverts par UNESCO-TWAS",
+      "Congé maternité/paternité sans interruption de paiement",
+      "Durée de 12 mois non renouvelable",
+      "Jusqu'à 20 bourses attribuées"
+    ],
+    "eligibilite": [
+      "Être résident permanent et natif d'un pays en développement figurant sur la liste TWAS (hors Brésil)",
+      "Ne pas détenir de visa de résidence temporaire ou permanente au Brésil ni dans un pays développé",
+      "Ne pas résider déjà au Brésil",
+      "Détenir un doctorat en sciences naturelles, appliquées ou sociales",
+      "Avoir obtenu le doctorat depuis moins de 7 ans (règle spécifique pour congé maternité/paternité)",
+      "Avoir l'acceptation officielle d'un superviseur d'une institution d'accueil de l'État de São Paulo",
+      "Maîtriser l'anglais oral et écrit (attesté par le superviseur)",
+      "Ne pas avoir déjà bénéficié de l'appel 54/2023 UNESCO-TWAS/FAPESP",
+      "Ne soumettre qu'une seule proposition par an dans le portefeuille TWAS",
+      "Le superviseur doit être PI ou Co-PI d'un projet FAPESP en cours (Regular, Thematic, Young Investigator, RIDC, CPE/CPA, CCD, PPP) valide au moins 6 mois après le début du post-doctorat",
+      "Un superviseur ne peut soumettre qu'une seule proposition",
+      "Dévouement exclusif au projet, activité exclusive dans l'État de São Paulo, aucun congé autorisé",
+      "Retour obligatoire dans le pays d'origine à la fin de la bourse"
+    ],
+    "procedure_etapes": [
+      "1. Vérifier l'éligibilité du candidat et du superviseur selon les critères de l'appel",
+      "2. Consulter la liste des pays en développement TWAS et la liste des superviseurs potentiels",
+      "3. Envoyer l'expression d'intérêt jusqu'au 11 janvier 2026",
+      "4. Attendre l'ouverture de la plateforme SAGe le 1er décembre 2026",
+      "5. Soumettre la proposition complète via SAGe jusqu'au 4 janvier 2027",
+      "6. Indiquer le projet FAPESP en cours du superviseur comme 'processus lié'",
+      "7. Obtenir l'acceptation officielle du superviseur et la déclaration de maîtrise de l'anglais",
+      "8. Attendre la divulgation des résultats à partir d'août 2027",
+      "9. Après approbation, obtenir le visa et organiser l'arrivée à São Paulo",
+      "10. Transmettre la carte d'embarquement pour débloquer l'installation grant"
+    ],
+    "contacts": [
+      "Chamada-twas@fapesp.br",
+      "fellowships@twas.org"
+    ],
+    "liens_utiles": [
+      {
+        "label": "Liste des pays en développement (TWAS)",
+        "url": "https://twas.org/subset/all-developing-countries"
+      },
+      {
+        "label": "Liste des superviseurs potentiels (XLSX)",
+        "url": "https://fapesp.br/files/upload/18365/twassupervisores2026a.xlsx"
+      },
+      {
+        "label": "Règles des bourses de post-doctorat FAPESP",
+        "url": "https://fapesp.br/bolsas/pd"
+      },
+      {
+        "label": "Table des valeurs des bourses FAPESP",
+        "url": "https://fapesp.br/3162"
+      },
+      {
+        "label": "Règles de l'Installation Grant",
+        "url": "https://fapesp.br/7771"
+      },
+      {
+        "label": "Règles congé maternité/paternité",
+        "url": "https://fapesp.br/8484"
+      },
+      {
+        "label": "Appel 54/2023 (référence)",
+        "url": "https://fapesp.br/16499/chamada-de-propostas-unesco-twasfapesp-bolsas-de-pos-doutorado-least-developed-countries-ldcs"
+      },
+      {
+        "label": "Version en portugais de l'appel",
+        "url": "https://fapesp.br/18365"
+      }
+    ],
+    "mots_cles": [
+      "bourse post-doctorat",
+      "bourse UNESCO TWAS FAPESP",
+      "bourse Brésil postdoc",
+      "bourse pays en développement",
+      "bourse sciences 2027",
+      "postdoctoral fellowship Brazil",
+      "bourse recherche São Paulo",
+      "financement post-doctorat international"
+    ],
+    "lien_candidature": "https://fapesp.br/bolsas/pd",
+    "source_url": "https://fapesp.br/18367/unesco-twasfapesp-call-for-proposals-for-postdoctoral-fellowships-for-researchers-from-developing-countries",
+    "statut": "ouvert",
+    "resume": "La FAPESP et l'UNESCO-TWAS lancent un appel à propositions pour attribuer jusqu'à 20 bourses de post-doctorat de 12 mois non renouvelables à des chercheurs issus des pays en développement, dans tous les domaines des sciences naturelles, appliquées et sociales. Les bourses seront réalisées dans des institutions d'accueil de l'État de São Paulo, au Brésil, sous la supervision de chercheurs principaux de projets FAPESP en cours. Les candidats doivent détenir un doctorat obtenu depuis moins de 7 ans, maîtriser l'anglais et avoir l'acceptation officielle d'un superviseur. Le dossier comprend une expression d'intérêt (jusqu'au 11 janvier 2026) puis une soumission complète via la plateforme SAGe jusqu'au 4 janvier 2027, avec des résultats attendus à partir d'août 2027.",
+    "imageUrl": null,
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-30T01:52:51",
+    "slug": "bourse-postdoc-unesco-twas-fapesp-2027"
   },
   {
     "titre": "Bourses d'études supérieures Oxford-Pershing Square",
@@ -2383,6 +2653,112 @@
     "slug": "bourse-queen-elizabeth-commonwealth-2027"
   },
   {
+    "titre": "Académie des migrations d'Afrique de l'Est (EAMA) 2027",
+    "seo_slug": "bourse-eama-afrique-est-2027",
+    "organisation": "Institut universitaire européen (EUI) en collaboration avec l'Université des États-Unis d'Afrique (USIU-Africa) et la Heinrich Böll Stiftung - Corne de l'Afrique",
+    "montant": 1000,
+    "devise": "USD",
+    "type_financement": "bourse partielle avec exonération totale des frais d'inscription",
+    "deadline": "2027-01-13",
+    "deadline_texte": "13 janvier 2027 (date limite pour le tarif plein). Date limite tarif réduit (early bird) : 7 janvier 2027. Les places sont attribuées au fur et à mesure des candidatures.",
+    "niveau_etudes": [
+      "Master",
+      "Doctorat",
+      "Professionnel"
+    ],
+    "domaines": [
+      "Migration",
+      "Climat",
+      "Développement",
+      "Gouvernance",
+      "Politiques publiques"
+    ],
+    "pays_eligibles": [
+      "Afrique de l'Est",
+      "Corne de l'Afrique",
+      "Économies à faible revenu et à revenu intermédiaire inférieur (selon la Banque mondiale)"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais (excellente maîtrise écrite et orale)",
+    "documents_requis": [
+      "Formulaire de candidature en ligne",
+      "Justificatif de diplôme de Master ou expérience équivalente",
+      "Preuve d'expérience professionnelle ou de recherche en migration internationale",
+      "Justificatifs de voyage et d'hébergement (hôtel et billets d'avion) pour le remboursement de la bourse"
+    ],
+    "avantages": [
+      "Soutien financier jusqu'à 1 000 USD (maximum) pour couvrir partiellement les frais de voyage et d'hébergement",
+      "Exonération totale des frais d'inscription (full fee waiver)",
+      "Lettre d'invitation pour la demande de visa préparée par les organisateurs",
+      "Frais de scolarité inclus",
+      "Tous les supports de cours inclus",
+      "Déjeuners et pauses café les jours de cours inclus"
+    ],
+    "eligibilite": [
+      "Diplôme de Master pertinent ou expérience équivalente",
+      "Solide parcours professionnel et/ou de recherche en migration internationale",
+      "Excellente maîtrise de l'anglais (écrit et oral)",
+      "Disponibilité pour assister à l'intégralité des sessions du programme",
+      "Pour la bourse : être né et résider actuellement dans une économie à faible revenu ou à revenu intermédiaire inférieur",
+      "Pour la bourse : être doctorant, universitaire en début de carrière, ou professionnel en début/milieu de carrière (politique, fonction publique, médias, ONG)",
+      "Pour la bourse : être personnellement engagé dans les questions de politique migratoire",
+      "Pour la bourse : être autonome et capable d'expliquer clairement les bénéfices attendus de sa participation",
+      "Les candidats ayant vécu une expérience de déplacement sont particulièrement encouragés à postuler"
+    ],
+    "procedure_etapes": [
+      "1. Vérifier son éligibilité (diplôme, expérience, maîtrise de l'anglais, disponibilité)",
+      "2. S'inscrire en ligne via le portail de candidature de l'EUI",
+      "3. Déposer sa candidature avant le 7 janvier 2027 (tarif réduit) ou le 13 janvier 2027 (tarif plein)",
+      "4. Pour la bourse : postuler pour une place avec exonération des frais (fee-waiver) avant la date limite",
+      "5. Attendre la sélection (places attribuées au fur et à mesure)",
+      "6. Si sélectionné, organiser et financer son voyage vers Nairobi, son transport local et son hébergement",
+      "7. Recevoir la lettre d'invitation pour le visa préparée par les organisateurs",
+      "8. Pour les boursiers : fournir les justificatifs (hôtel et billets d'avion) pour le remboursement"
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Formulaire de candidature en ligne",
+        "url": "https://apps.eui.eu/EventRegistration/Home/Login?eventId=591263"
+      },
+      {
+        "label": "Inscription pour recevoir les mises à jour",
+        "url": "https://mailchi.mp/a5808e46739f/stg_ets_catalogue"
+      },
+      {
+        "label": "Heinrich Böll Stiftung - Corne de l'Afrique",
+        "url": "https://hoa.boell.org/en"
+      },
+      {
+        "label": "Liste des économies à faible revenu et à revenu intermédiaire inférieur (Banque mondiale)",
+        "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups"
+      },
+      {
+        "label": "Profil du professeur Andrew Geddes",
+        "url": "https://www.eui.eu/people?id=andrew-peter-geddes"
+      }
+    ],
+    "mots_cles": [
+      "bourse migration Afrique de l'Est",
+      "académie migrations EAMA 2027",
+      "bourse climat migration",
+      "formation Nairobi migration",
+      "bourse Heinrich Böll",
+      "bourse études migration internationale",
+      "bourse master doctorat Afrique",
+      "formation politique migratoire"
+    ],
+    "lien_candidature": "https://apps.eui.eu/EventRegistration/Home/Login?eventId=591263",
+    "source_url": "https://exed.eui.eu/open-courses/east-africa-migration-academy?fbclid=IwY2xjawWhOzVleHRuA2FlbQIxMABwZG9mAWJyaWQRMWVHYUVZZ2FEam9xMTFlYzNzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfoh54eR7u3yNfXK0BUrfjs3SteaX_SOpqlC2Pw-LNCBhUYDleNSlKTFL2z6A_aem_JjXiEaKkBA-t1Y1e2u4h7A",
+    "statut": "ouvert",
+    "resume": "L'Académie des migrations d'Afrique de l'Est (EAMA) 2027 est une formation intensive de cinq jours qui se tiendra du 19 au 23 avril 2027 à Nairobi, au Kenya, sur le campus de l'USIU-Africa. Elle explore les liens complexes entre changement climatique, mobilité humaine, développement et gouvernance dans la région de l'Afrique de l'Est et de la Corne de l'Afrique. Grâce au soutien de la Heinrich Böll Stiftung - Corne de l'Afrique, jusqu'à cinq candidats exceptionnels nés et résidant dans des économies à faible revenu ou à revenu intermédiaire inférieur peuvent bénéficier d'une exonération totale des frais d'inscription et d'une aide financière pouvant atteindre 1 000 USD pour couvrir partiellement leurs frais de voyage et d'hébergement. Les candidatures sont évaluées au fur et à mesure, avec une date limite le 13 janvier 2027 (tarif plein) et le 7 janvier 2027 pour le tarif réduit.",
+    "imageUrl": "/docs/acad-mie-des-migrations-d-afrique-de-l-est-changement-climatique-mobilit-humaine-et-d-veloppement.png",
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-30T02:20:12",
+    "slug": "bourse-eama-afrique-est-2027"
+  },
+  {
     "titre": "Bourses de l'Institut de Doha pour les Études Supérieures",
     "seo_slug": "bourses-institut-doha-etudes-superieures",
     "organisation": "Doha Institute for Graduate Studies",
@@ -3031,6 +3407,128 @@
     "pdfLabel": null,
     "extrait_le": "2026-12-17T09:06:58",
     "slug": "bourse-erasmus-mundus-idoh-next-2027"
+  },
+  {
+    "titre": "Atelier doctoral Eurac Research sur la migration et le changement sociétal 2027 : Repenser la production de connaissances",
+    "seo_slug": "atelier-doctoral-eurac-migration-2027",
+    "organisation": "Eurac Research - Center for Migration and Societal Change",
+    "montant": 450,
+    "devise": "EUR",
+    "type_financement": "frais d'inscription (avec programme de petites bourses disponible)",
+    "deadline": "2027-01-15",
+    "deadline_texte": "15 janvier 2027 (date limite prolongée)",
+    "niveau_etudes": [
+      "Doctorat",
+      "Master avancé"
+    ],
+    "domaines": [
+      "Études migratoires",
+      "Sciences sociales",
+      "Recherche participative",
+      "Sociologie",
+      "Anthropologie",
+      "Science politique",
+      "Linguistique"
+    ],
+    "pays_eligibles": [
+      "International"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais",
+    "documents_requis": [
+      "CV (2 pages maximum recommandé)",
+      "Intérêt de recherche : adéquation de votre parcours avec le thème de l'atelier (250 mots max)",
+      "Lettre de motivation : pourquoi l'atelier vous attire et ce que vous espérez en retirer (250 mots max)",
+      "Justification de la demande de bourse (uniquement si demande de soutien financier) : pourquoi vous bénéficieriez d'une aide financière (150 mots max)"
+    ],
+    "avantages": [
+      "Participation à un atelier doctoral intensif de 5 jours (3-7 mai 2027)",
+      "Frais d'inscription de 450 EUR incluant les déjeuners et la sortie de terrain",
+      "Programme de petites bourses disponible pour couvrir les frais d'inscription et/ou d'hébergement",
+      "Sessions co-conçues et animées par les participants",
+      "Sortie de terrain organisée avec des ONG et activistes locaux",
+      "Format World Café pour des discussions en petits groupes",
+      "Dialogues transdisciplinaires avec des chercheurs et praticiens",
+      "Accès à un réseau international de chercheurs et partenaires",
+      "Liste d'options d'hébergement suggérées fournie"
+    ],
+    "eligibilite": [
+      "Principalement destiné aux doctorants",
+      "Ouvert également aux étudiants de master avancé, praticiens et décideurs politiques ayant un fort intérêt pour les approches participatives et inclusives en recherche migratoire",
+      "Atelier limité à 25 participants",
+      "Priorité pour les bourses accordée aux candidats d'institutions sous-financées, de pays non-OCDE et confrontés à des barrières systémiques à la participation académique (raciales ou ethniques)"
+    ],
+    "procedure_etapes": [
+      "1. Préparer à l'avance le CV (2 pages max recommandé)",
+      "2. Rédiger l'intérêt de recherche (250 mots max) expliquant l'adéquation de votre parcours avec le thème de l'atelier",
+      "3. Rédiger la lettre de motivation (250 mots max) expliquant votre attrait pour l'atelier et vos attentes",
+      "4. Si demande de soutien financier, rédiger la justification de bourse (150 mots max) décrivant vos barrières financières spécifiques",
+      "5. Remplir le formulaire de candidature en ligne",
+      "6. Soumettre la candidature avant le 15 janvier 2027",
+      "7. Attendre la notification de financement en janvier 2027 (pour les demandeurs de bourses)"
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Formulaire de candidature",
+        "url": "https://it.eu.surveymonkey.com/r/WTQRPM2"
+      },
+      {
+        "label": "Page officielle de l'atelier",
+        "url": "https://www.eurac.edu/en/institutes-centers/center-for-migration-and-societal-change/pages/eurac-research-phd-workshop-on-migration-and-societal-change-2027-"
+      },
+      {
+        "label": "Center for Migration and Societal Change",
+        "url": "https://www.eurac.edu/en/institutes-centers/center-for-migration-and-societal-change"
+      },
+      {
+        "label": "Partenaire : Benemérita Universidad Autónoma de Puebla (BUAP)",
+        "url": "https://www.buap.mx/"
+      },
+      {
+        "label": "Partenaire : DERM Network (Ghent University)",
+        "url": "https://dermnetwork.be/"
+      },
+      {
+        "label": "Conférencière : Blanca Cordero",
+        "url": "https://posgradosociologia.wordpress.com/dra-blanca-laura-cordero-diaz///"
+      },
+      {
+        "label": "Conférencière : Elba Illeana Cervantes López",
+        "url": "https://www.elbaicervantes.com/about"
+      },
+      {
+        "label": "Conférencier : Paolo Boccagni",
+        "url": "https://webapps.unitn.it/du/en/Persona/PER0001240/Curriculum"
+      },
+      {
+        "label": "Conférencière : Jasmin Lilian Diab",
+        "url": "https://soas.lau.edu.lb/about/people/jasmin-lilian-diab.php"
+      },
+      {
+        "label": "Conférencière : Michela Semprebon",
+        "url": "https://personale.unipr.it/ugovdocenti/person/230106"
+      }
+    ],
+    "mots_cles": [
+      "atelier doctoral migration",
+      "Eurac Research bourse",
+      "recherche participative migration",
+      "école d'été migration Italie",
+      "bourse doctorat études migratoires",
+      "atelier PhD Bolzano 2027",
+      "production de connaissances décoloniale",
+      "recherche migration communautés rurales"
+    ],
+    "lien_candidature": "https://it.eu.surveymonkey.com/r/WTQRPM2",
+    "source_url": "https://www.eurac.edu/en/institutes-centers/center-for-migration-and-societal-change/pages/eurac-research-phd-workshop-on-migration-and-societal-change-2027-?fbclid=IwY2xjawWhO5BleHRuA2FlbQIxMABwZG9mAWJyaWQRMWVHYUVZZ2FEam9xMTFlYzNzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfBxxLvtovh9ZDTIqJXdQ8kNco3T1mMdLmnIlzWqOQMIaAV3dt7CyItztIRYI_aem_CFJDJXVbAm0g99r8fSYqTg",
+    "statut": "ouvert",
+    "resume": "Eurac Research organise un atelier doctoral intensif du 3 au 7 mai 2027 à Bolzano (Italie) consacré à la production participative de connaissances dans le domaine des études migratoires. Inspiré par les approches décoloniales et antiracistes, cet événement réunit 25 participants autour de trois thèmes clés : la recherche participative dans les petites communautés, la co-production tout au long du cycle de connaissances, et les promesses et pièges de la recherche participative. Ouvert aux doctorants, étudiants de master avancé, praticiens et décideurs politiques, l'atelier propose des sessions co-conçues, une sortie de terrain et un format World Café. Les frais d'inscription s'élèvent à 450 EUR, avec un programme de petites bourses disponible pour les candidats confrontés à des barrières financières. Date limite de candidature : 15 janvier 2027.",
+    "imageUrl": null,
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-30T02:21:58",
+    "slug": "atelier-doctoral-eurac-migration-2027"
   },
   {
     "titre": "Master MITRA - Programme de Master en Études Migratoires Internationales",
@@ -4973,6 +5471,213 @@
     "slug": "bourse-radmep-master-microelectronique-2027"
   },
   {
+    "titre": "Bourse d'études supérieures à l'étranger 2027 du PTDF pour les universités du Royaume-Uni, d'Allemagne, de France et de Malaisie",
+    "seo_slug": "bourse-ptdf-2027-master-phd-etranger",
+    "organisation": "Petroleum Technology Development Fund (PTDF)",
+    "montant": null,
+    "devise": null,
+    "type_financement": "bourse complète",
+    "deadline": "2027-02-10",
+    "deadline_texte": "10 février 2027 (soit six semaines à compter de la date de publication de l'avis)",
+    "niveau_etudes": [
+      "Master",
+      "Doctorat (PhD)"
+    ],
+    "domaines": [
+      "Pétrole et gaz",
+      "Énergie",
+      "Génie géologique",
+      "Sciences et ingénierie pétrolière"
+    ],
+    "pays_eligibles": [
+      "Nigéria"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais (niveau attesté par les résultats O'Level incluant l'anglais)",
+    "documents_requis": [
+      "Certificat de licence (First Degree Certificate) ou relevé de résultats (Statement of Result)",
+      "Certificat de fin de service NYSC (National Youth Service Corps)",
+      "Résultats WAEC/GCE/SSCE/NECO et les PIN correspondants (pour vérification en ligne)",
+      "Photographie d'identité récente",
+      "Lettre d'identification du gouvernement local (Local Government Identification Letter)",
+      "Certificat de Master (candidats PhD uniquement)",
+      "Preuve d'adhésion à des associations professionnelles pertinentes",
+      "Statement of Purpose de 500 mots maximum (candidats MSc)",
+      "Proposition de recherche de 5 pages maximum (candidats PhD)",
+      "Lettre du Vice-Chancelier confirmant l'absence d'autre bourse (pour les enseignants)",
+      "Relevés de notes (transcripts) à présenter à l'entretien",
+      "Numéro d'identité national (NIN) vérifié auprès du NIMC"
+    ],
+    "avantages": [
+      "Billets d'avion aller-retour",
+      "Assurance santé",
+      "Frais de scolarité et frais de laboratoire (bench fees) le cas échéant",
+      "Indemnités de logement et de frais de vie"
+    ],
+    "eligibilite": [
+      "Candidats MSc : minimum Second Class Upper (2.1) en licence, ou Second Class Lower (2.2) avec expérience professionnelle pertinente",
+      "Candidats PhD : au moins Second Class Lower (2.2) en licence et un bon diplôme de troisième cycle",
+      "Avoir accompli le service national obligatoire NYSC",
+      "Être compétent en informatique",
+      "Posséder cinq (5) crédits O'Level incluant l'anglais et les mathématiques",
+      "Disposer d'un Numéro d'identité national (NIN) entièrement vérifié avant candidature (frais de vérification NIMC applicables)",
+      "Candidats MSc : soumettre un Statement of Purpose (500 mots max) exposant la justification de l'étude, la pertinence pour le secteur pétrolier et gazier et la contribution attendue au développement national",
+      "Candidats PhD : soumettre une proposition de recherche pertinente pour le secteur pétrolier et gazier (5 pages max) couvrant sujet, introduction/contexte, objectifs, méthodologie et approche de collecte des données",
+      "Tous les enseignants doivent soumettre une lettre de leur Vice-Chancelier confirmant qu'ils ne bénéficient actuellement d'aucune autre bourse",
+      "Le programme d'études proposé doit être cohérent avec le parcours académique antérieur du candidat",
+      "Les candidats déjà sponsorisés par le Fonds pour une catégorie (MSc/PhD) ne sont pas éligibles pour la même catégorie ou une catégorie inférieure",
+      "Les candidatures multiples entraînent une disqualification automatique",
+      "La soumission de documents illisibles ou falsifiés entraîne une disqualification automatique"
+    ],
+    "procedure_etapes": [
+      "1. Consulter la liste complète des cours sponsorisés et les formulaires de candidature sur le portail scholarship.ptdf.gov.ng",
+      "2. Vérifier son Numéro d'identité national (NIN) auprès du NIMC (des frais de vérification s'appliquent)",
+      "3. Vérifier l'éligibilité de son programme auprès des universités partenaires du PTDF (Royaume-Uni, Allemagne, France, Malaisie)",
+      "4. Préparer le Statement of Purpose (MSc, 500 mots max) ou la proposition de recherche (PhD, 5 pages max)",
+      "5. Scanner et téléverser tous les documents obligatoires en copies claires",
+      "6. Soumettre une candidature unique en ligne via le portail PTDF avant le 10 février 2027",
+      "7. Se préparer à l'entretien : les candidats présélectionnés (meilleurs candidats de chaque catégorie et de chaque État) seront invités et devront présenter leurs relevés de notes"
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Portail de candidature PTDF (liste des cours et formulaires)",
+        "url": "https://scholarship.ptdf.gov.ng"
+      }
+    ],
+    "mots_cles": [
+      "bourse PTDF 2027",
+      "bourse Nigéria master",
+      "bourse doctorat pétrole gaz",
+      "bourse études Royaume-Uni",
+      "bourse études Allemagne",
+      "bourse études France",
+      "bourse études Malaisie",
+      "bourse énergie Nigéria",
+      "PTDF overseas scholarship",
+      "bourse PhD split-site"
+    ],
+    "lien_candidature": "https://scholarship.ptdf.gov.ng",
+    "source_url": "https://scholarship.ptdf.gov.ng/guidelines?fbclid=IwY2xjawWhNx1leHRuA2FlbQIxMABwZG9mAWJyaWQRMWVHYUVZZ2FEam9xMTFlYzNzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfgIBdwTloVsS9obM2IvwNks2Qdx3-ONkpEnPHWd6Ic0BHIWIHQpC5EsuuQ8Y_aem_LxvhNxbTKIISFYd_TXMaRQ",
+    "statut": "ouvert",
+    "resume": "Le Petroleum Technology Development Fund (PTDF), agence du gouvernement fédéral nigérian chargée de développer les capacités humaines nationales dans le secteur pétrolier et gazier, lance son programme de bourses d'études supérieures à l'étranger pour l'année académique 2027. Les candidats retenus suivront un Master ou un Doctorat dans des universités partenaires sélectionnées au Royaume-Uni, en Allemagne, en France et en Malaisie, avec une prise en charge complète incluant billets d'avion, assurance santé, frais de scolarité et indemnités de vie. Les bourses de doctorat au Royaume-Uni sont limitées à des programmes en split-site entre la General Shehu Musa Yar'adua University of Geological Science and Engineering Technology et trois universités britanniques partenaires. La sélection est très compétitive et les candidatures doivent être déposées en ligne avant le 10 février 2027.",
+    "imageUrl": null,
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-30T02:01:47",
+    "slug": "bourse-ptdf-2027-master-phd-etranger"
+  },
+  {
+    "titre": "25e École d'été suisse sur le climat 2027 : Une perspective haute résolution sur la météo et le climat",
+    "seo_slug": "ecole-ete-climat-suisse-2027",
+    "organisation": "Swiss Climate Research (C2SM, ETH Zurich)",
+    "montant": 2000,
+    "devise": "CHF",
+    "type_financement": "bourse complète (frais d'inscription + voyage et visa) et bourse partielle (frais d'inscription)",
+    "deadline": "2027-02-12",
+    "deadline_texte": "12 février 2027 (date limite de candidature en ligne)",
+    "niveau_etudes": [
+      "Doctorat",
+      "Post-doctorat"
+    ],
+    "domaines": [
+      "Sciences du climat",
+      "Sciences du système terrestre",
+      "Météorologie",
+      "Modélisation climatique haute résolution",
+      "Sciences des données",
+      "Sciences de l'impact",
+      "Sciences sociales"
+    ],
+    "pays_eligibles": [
+      "Ouvert aux chercheurs en début de carrière du monde entier",
+      "Bourses complètes réservées aux universités des pays les moins avancés et à revenu faible et intermédiaire inférieur (liste DAC de l'OCDE, hors pays à revenu intermédiaire supérieur)",
+      "Bourse de frais d'inscription réservée aux universités d'un pays figurant sur la liste DAC de l'OCDE"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais",
+    "documents_requis": [
+      "CV",
+      "Résumé (abstract) des travaux de recherche actuels incluant une liste des publications les plus pertinentes (3 maximum)",
+      "Courte lettre de motivation"
+    ],
+    "avantages": [
+      "Bourse complète (maximum 2) couvrant les frais d'inscription de 1400 CHF, incluant l'hébergement en pension complète et le matériel pédagogique",
+      "Bourse complète couvrant les frais de voyage et de visa jusqu'à 2000 CHF",
+      "Bourse supplémentaire (1) couvrant uniquement les frais d'inscription de 1400 CHF",
+      "Hébergement en pension complète (full board accommodation)",
+      "Excursion incluse",
+      "Matériel pédagogique inclus",
+      "Conférences plénières de chercheurs de renommée internationale",
+      "Sessions de posters, ateliers et discussions"
+    ],
+    "eligibilite": [
+      "Chercheurs en début de carrière (doctorants et post-doctorants) du monde entier",
+      "Ouvert aux chercheurs en sciences du climat et du système terrestre, sciences des données, sciences de l'impact et sciences sociales",
+      "Participation très compétitive, limitée à un maximum de 70 participants",
+      "Tous les participants doivent présenter un poster sur leurs recherches",
+      "Pour la bourse complète : être affilié à une université d'un pays les moins avancé, à revenu faible ou intermédiaire inférieur selon la liste DAC de l'OCDE (PAS les pays à revenu intermédiaire supérieur)",
+      "Pour la bourse de frais d'inscription : être affilié à une université d'un pays figurant sur la liste DAC de l'OCDE"
+    ],
+    "procedure_etapes": [
+      "1. Vérifier son éligibilité (statut de chercheur en début de carrière et pays d'affiliation selon la liste DAC de l'OCDE pour les bourses)",
+      "2. Préparer le CV",
+      "3. Rédiger un résumé (abstract) des travaux de recherche actuels avec une liste des publications les plus pertinentes (3 maximum)",
+      "4. Rédiger une courte lettre de motivation",
+      "5. Soumettre la candidature en ligne avant le 12 février 2027 via le portail de candidature",
+      "6. Attendre la décision de sélection (participation limitée à 70 personnes)",
+      "7. Préparer un poster sur ses recherches pour la présentation durant l'école d'été"
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Portail de candidature en ligne",
+        "url": "https://c2sm.ethz.ch/education/summer-school-2027/application"
+      },
+      {
+        "label": "Flyer de l'école d'été 2027 (PDF)",
+        "url": "https://ethz.ch/content/dam/ethz/special-interest/usys/c2sm-dam/education/summerschool2027/occr_summerschool_plakat_2027_WEB.pdf"
+      },
+      {
+        "label": "Liste DAC de l'OCDE (pays éligibles aux bourses)",
+        "url": "https://www.oecd.org/en/topics/sub-issues/oda-eligibility-and-conditions/dac-list-of-oda-recipients.html"
+      },
+      {
+        "label": "Page d'accueil C2SM",
+        "url": "https://c2sm.ethz.ch/"
+      },
+      {
+        "label": "Congressi Stefano Franscini (sponsor)",
+        "url": "https://csf.ethz.ch/"
+      },
+      {
+        "label": "ETH for Development (ETH4D) (sponsor)",
+        "url": "https://eth4d.ethz.ch/"
+      }
+    ],
+    "mots_cles": [
+      "école d'été climat suisse",
+      "Swiss Climate Summer School 2027",
+      "bourse climat doctorat",
+      "bourse post-doctorat climat",
+      "modélisation climatique haute résolution",
+      "école d'été Ascona Monte Verità",
+      "bourse chercheurs début de carrière",
+      "bourse pays en développement climat",
+      "ETH Zurich école d'été",
+      "bourse météo climat 2027"
+    ],
+    "lien_candidature": "https://c2sm.ethz.ch/education/summer-school-2027/application",
+    "source_url": "https://c2sm.ethz.ch/education/summer-school-2027.html?fbclid=IwY2xjawWhPuBleHRuA2FlbQIxMABwZG9mAWJyaWQRMWVHYUVZZ2FEam9xMTFlYzNzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf5KODslaH2jYFX5DWv47TKARZCxz7Mj6F_upZdBxDVQLK-RS1L7Ysy4urUqY_aem_YcHxHYwLO7zK37Nlzxmk1Q",
+    "statut": "ouvert",
+    "resume": "La 25e École d'été suisse sur le climat (Swiss Climate Summer School 2027) invite les chercheurs en début de carrière du monde entier à Ascona, en Suisse, du 29 août au 3 septembre 2027, pour une semaine intensive consacrée à la modélisation météorologique et climatique à haute résolution. Organisée par le réseau Swiss Climate Research (C2SM, ETH Zurich), cette école d'été réunit des experts de renommée internationale autour de conférences plénières, ateliers, sessions de posters et discussions sur les extrêmes locaux, les cycles de l'eau et de l'énergie, l'intelligence artificielle et la gestion des risques climatiques. La participation, limitée à 70 personnes, est très compétitive et ouverte aux doctorants et post-doctorants. Des bourses complètes (frais d'inscription de 1400 CHF + voyage et visa jusqu'à 2000 CHF) sont proposées aux chercheurs affiliés à des universités de pays à faible revenu ou intermédiaire inférieur selon la liste DAC de l'OCDE, ainsi qu'une bourse de frais d'inscription. Les candidatures sont ouvertes jusqu'au 12 février 2027.",
+    "imageUrl": null,
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-30T02:35:19",
+    "slug": "ecole-ete-climat-suisse-2027"
+  },
+  {
     "titre": "Programme de doctorat en Innovation, Économie, Gouvernance et Développement Durable (IEGSD) - UNU-MERIT",
     "seo_slug": "bourse-doctorat-innovation-gouvernance-unu-merit-2027",
     "organisation": "UNU-MERIT (Université des Nations Unies - Institut de recherche sur l'innovation et la technologie)",
@@ -5281,6 +5986,137 @@
     "pdfLabel": null,
     "extrait_le": "2026-12-17T09:31:58",
     "slug": "bourse-erasmus-mundus-nano-ingenierie-2027"
+  },
+  {
+    "titre": "Bourse de recherche postdoctorale ARUA pour chercheurs africains en début de carrière (Cohorte 3)",
+    "seo_slug": "bourse-arua-recherche-afrique-2027",
+    "organisation": "African Research Universities Alliance (ARUA) avec le soutien de la Mastercard Foundation",
+    "montant": null,
+    "devise": null,
+    "type_financement": "bourse de recherche complète",
+    "deadline": "2027-02-15",
+    "deadline_texte": "15 février 2027",
+    "niveau_etudes": [
+      "Postdoctorat"
+    ],
+    "domaines": [
+      "Changement climatique",
+      "Énergie",
+      "Énergie, matériaux et nanotechnologie",
+      "Sécurité alimentaire",
+      "Bonne gouvernance",
+      "Recherche sur les inégalités",
+      "Migration et mobilité",
+      "Maladies non transmissibles",
+      "Notions d'identité",
+      "Sociétés post-conflit",
+      "Chômage et développement des compétences",
+      "Urbanisation et villes habitables",
+      "Eau",
+      "Maladies infectieuses avancées",
+      "Intelligence artificielle, science des données et pensée théorique et computationnelle",
+      "Économies créatives, cultures, innovation et durabilité",
+      "Ingénierie pour l'avenir",
+      "Actions sur l'environnement alimentaire pour la promotion de la santé",
+      "Génomique pour la santé en Afrique",
+      "Santé, genre et sexualités",
+      "Biologie de la conservation intégrative",
+      "Recherche interdisciplinaire sur la paix",
+      "Mathématiques",
+      "Migration et santé",
+      "Multimorbidité",
+      "Solutions fondées sur la nature pour l'adaptation et l'atténuation du changement climatique",
+      "Maladies non transmissibles et multimorbidité",
+      "Politique du développement durable",
+      "Préparation et réponse aux pandémies et chocs",
+      "Promotion de la recherche et de l'éducation sur les inégalités, la pauvreté et la privation en Afrique",
+      "Énergie renouvelable",
+      "Systèmes alimentaires durables",
+      "Gestion durable des ressources en eau et en terres",
+      "Recherche translationnelle en infection, immunité et inflammation",
+      "Gestion des ressources en eau"
+    ],
+    "pays_eligibles": [
+      "Afrique (nationalité africaine requise)"
+    ],
+    "age_maximum": 35,
+    "langue_requise": "Anglais (formulaire et documents en anglais)",
+    "documents_requis": [
+      "Lettre de motivation (Cover Letter)",
+      "CV complet",
+      "Lettre de soutien institutionnel",
+      "Preuve d'obtention du doctorat",
+      "Note de concept brève",
+      "Deux exemples d'écrits académiques",
+      "Page de données biographiques du passeport valide",
+      "Formulaire de candidature en ligne complété",
+      "Coordonnées de deux arbitres académiques",
+      "Déclaration personnelle et preuves justificatives (uniquement pour demande d'exemption d'âge)"
+    ],
+    "avantages": [
+      "Bourse de recherche de six mois",
+      "Opportunité de recherche dans un Centre d'excellence ARUA ou un Cluster de recherche Afrique-Europe",
+      "Mentorat structuré",
+      "Collaboration avec des chercheurs expérimentés",
+      "Développement professionnel",
+      "Réseautage international",
+      "Possibilité de se concentrer sur la recherche en étant dégagé des responsabilités d'enseignement",
+      "Hébergement dans un pays différent du pays d'origine pour promouvoir la collaboration transfrontalière"
+    ],
+    "eligibilite": [
+      "Être de nationalité africaine",
+      "Détenir un doctorat dans une discipline pertinente",
+      "Avoir 35 ans ou moins au moment de la candidature (sauf exemption accordée selon la section 4(b))",
+      "Travailler actuellement dans un domaine lié au Centre d'excellence ARUA ou au Cluster de recherche choisi",
+      "Disposer déjà des données pertinentes pour entreprendre la recherche",
+      "Les femmes sont fortement encouragées à postuler (au moins 70% des bourses seront attribuées à des femmes)"
+    ],
+    "procedure_etapes": [
+      "1. Télécharger l'appel à candidatures et lire les critères d'éligibilité",
+      "2. Vérifier si vous êtes éligible à une exemption d'âge (si vous avez plus de 35 ans)",
+      "3. Préparer tous les documents requis (lettre de motivation, CV complet, lettre de soutien institutionnel, preuve de doctorat, note de concept, deux exemples d'écrits académiques, page de données biographiques du passeport)",
+      "4. Remplir le formulaire de candidature en ligne avec vos informations personnelles et votre proposition de recherche",
+      "5. Sélectionner le Centre d'excellence ARUA ou le Cluster de recherche Afrique-Europe approprié",
+      "6. Téléverser tous les documents requis au format Word ou PDF",
+      "7. Fournir les coordonnées de deux arbitres académiques",
+      "8. Soumettre la candidature avant le 15 février 2027"
+    ],
+    "contacts": [],
+    "liens_utiles": [
+      {
+        "label": "Appel à candidatures (PDF)",
+        "url": "https://arua.org/wp-content/uploads/ARUA-ECR-Call-for-Appliations-Cohort-3.pdf"
+      },
+      {
+        "label": "Critères d'exemption de la limite d'âge (PDF)",
+        "url": "https://arua.org/wp-content/uploads/Age-Limit-Inclusion-Criteria-MCF-ECR-Fellowship.pdf"
+      },
+      {
+        "label": "Formulaire de candidature en ligne",
+        "url": "https://arua.org/early-career-research-fellowships/"
+      }
+    ],
+    "mots_cles": [
+      "bourse ARUA",
+      "bourse recherche Afrique",
+      "bourse postdoctorale Afrique",
+      "bourse Mastercard Foundation",
+      "bourse chercheurs africains",
+      "bourse 2027",
+      "bourse doctorat Afrique",
+      "financement recherche Afrique",
+      "bourse études Afrique",
+      "ARUA fellowship"
+    ],
+    "lien_candidature": "https://arua.org/early-career-research-fellowships/",
+    "source_url": "https://arua.org/early-career-research-fellowships/?fbclid=IwY2xjawWhPypleHRuA2FlbQIxMABwZG9mAWJyaWQRMWVHYUVZZ2FEam9xMTFlYzNzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfN8Z7RiMAIpLtWP7vOfqTkdV6wWLjjPYD9pD3NjWNsuDyt5HdWnLO7dPwLdM_aem_1Zj3ZuR1-mE0giTz6gUVQg",
+    "statut": "ouvert",
+    "resume": "L'Alliance des universités africaines de recherche (ARUA), avec le soutien de la Mastercard Foundation, lance la troisième cohorte de son programme de bourses de recherche pour les chercheurs africains en début de carrière. Quarante (40) chercheurs africains titulaires d'un doctorat et âgés de 35 ans ou moins bénéficieront de bourses de recherche de six mois dans les Centres d'excellence ARUA ou les Clusters de recherche Afrique-Europe. Les bourses débuteront en mai/juin 2027 et se termineront en octobre/novembre 2027. Au moins 70% des bourses seront attribuées à des femmes. La date limite de candidature est le 15 février 2027.",
+    "imageUrl": "/docs/screshot-2026-12-30-01-36-04.png",
+    "pdfUrl": "/docs/arua-ecr-call-for-appliations-cohort-3.pdf",
+    "pdfLabel": null,
+    "extrait_le": "2026-12-30T02:37:44",
+    "slug": "bourse-arua-recherche-afrique-2027"
   },
   {
     "titre": "Bourse InterMaths Network 2027",
@@ -5714,6 +6550,124 @@
     "pdfLabel": null,
     "extrait_le": "2026-12-07T11:30:10",
     "slug": "bourse-erasmus-mundus-imsoglo-master-2027"
+  },
+  {
+    "titre": "Bourse de doctorat ANSO-CAS-TWAS/UNESCO",
+    "seo_slug": "bourse-doctorat-anso-cas-twas-unesco-chine-2027",
+    "organisation": "Académie chinoise des sciences (CAS), The World Academy of Sciences (TWAS/UNESCO), Alliance des organisations internationales de sciences (ANSO)",
+    "montant": 7000,
+    "devise": "CNY",
+    "type_financement": "bourse complète",
+    "deadline": "2027-02-28",
+    "deadline_texte": "28 février 2027 (heure de Pékin)",
+    "niveau_etudes": [
+      "Doctorat"
+    ],
+    "domaines": [
+      "Sciences agricoles",
+      "Biologie structurale, cellulaire et moléculaire",
+      "Systèmes et organismes biologiques",
+      "Sciences médicales et de la santé, y compris neurosciences",
+      "Sciences chimiques",
+      "Sciences de l'ingénieur",
+      "Astronomie, sciences spatiales et de la Terre",
+      "Sciences mathématiques",
+      "Physique",
+      "Sciences sociales et économiques"
+    ],
+    "pays_eligibles": [
+      "Pays en développement du Sud"
+    ],
+    "age_maximum": 35,
+    "langue_requise": "Anglais ou Chinois",
+    "documents_requis": [
+      "Formulaire de candidature en ligne",
+      "Documents selon les directives de l'USTC ou de l'UCAS (voir les liens)",
+      "Lettre(s) de recommandation (référants)"
+    ],
+    "avantages": [
+      "Exonération des frais de scolarité",
+      "Allocation mensuelle de 6 000 ou 7 000 CNY (selon réussite à l'examen de qualification), jusqu'à 48 mois",
+      "Assurance santé",
+      "Exonération des frais de candidature",
+      "Indemnité de voyage international du pays d'origine vers la Chine (un aller-retour par candidat retenu)",
+      "Visa unique"
+    ],
+    "eligibilite": [
+      "Ne pas avoir la nationalité chinoise",
+      "Être ressortissant d'un pays en développement du Sud éligible",
+      "Être né après le 1er janvier 1992 (inclus)",
+      "Maîtrise de l'anglais ou du chinois",
+      "Répondre aux critères d'admission pour étudiants internationaux de l'USTC/UCAS",
+      "Ne pas occuper d'autre emploi pendant la bourse",
+      "Ne pas être actuellement inscrit en doctorat dans une université/institution en Chine",
+      "Ne pas postuler simultanément à l'USTC et à l'UCAS pour la même bourse"
+    ],
+    "procedure_etapes": [
+      "1. Consulter les directives de candidature pour l'USTC ou l'UCAS (liens fournis)",
+      "2. Créer un compte et remplir le formulaire de candidature en ligne sur le portail d'admission de l'USTC ou de l'UCAS",
+      "3. Choisir 'the CAS-ANSO Scholarship' dans le formulaire",
+      "4. Cocher la case pour être considéré pour la bourse ANSO-CAS-TWAS/UNESCO PhD",
+      "5. Téléverser tous les documents requis avant la date limite",
+      "6. S'assurer que les référants soumettent leurs lettres avant la date limite"
+    ],
+    "contacts": [
+      "isa@ustc.edu.cn",
+      "+86 551 63603343",
+      "+86 551 63600220",
+      "+86 10 82674900"
+    ],
+    "liens_utiles": [
+      {
+        "label": "Portail d'admission USTC",
+        "url": "https://isa.ustc.edu.cn/#/"
+      },
+      {
+        "label": "Portail d'admission UCAS",
+        "url": "https://is.ucas.ac.cn/#/login"
+      },
+      {
+        "label": "Guide de candidature pour les étudiants diplômés de l'USTC",
+        "url": "https://ic.ustc.edu.cn/en/v7info.php?Nav_x=9"
+      },
+      {
+        "label": "Appel à candidatures pour les programmes doctoraux pour étudiants internationaux de l'UCAS",
+        "url": "https://english.ucas.ac.cn/index.php/admission/international-students/financial-aid"
+      },
+      {
+        "label": "Liste des pays en développement du Sud éligibles",
+        "url": "https://twas.org/developing-countries-south"
+      },
+      {
+        "label": "Site officiel de l'ANSO",
+        "url": "http://www.anso.org.cn"
+      },
+      {
+        "label": "Site officiel de l'Académie chinoise des sciences (CAS)",
+        "url": "http://english.cas.cn"
+      }
+    ],
+    "mots_cles": [
+      "bourse doctorat Chine",
+      "bourse ANSO CAS TWAS UNESCO",
+      "bourse PhD Chine 2027",
+      "bourse études doctorales pays en développement",
+      "financement doctorat Chine",
+      "bourse complète Chine",
+      "ANSO scholarship",
+      "TWAS UNESCO PhD",
+      "bourse recherche climat",
+      "bourse jeunes scientifiques"
+    ],
+    "lien_candidature": "https://isa.ustc.edu.cn/#/",
+    "source_url": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship?fbclid=IwY2xjawWhNIlleHRuA2FlbQIxMABwZG9mAWJyaWQRMWVHYUVZZ2FEam9xMTFlYzNzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf2FK7dzmTmzRghSXST3A38iHh2uAKAref8e3mhFd_h4-tAVnqoXlEv71i-KY_aem_ZmFrZWR1bW15MTZieXRlcw",
+    "statut": "ouvert",
+    "resume": "La bourse de doctorat ANSO-CAS-TWAS/UNESCO offre jusqu'à 40 places à des étudiants de pays en développement du Sud pour poursuivre un doctorat en Chine pendant 4 ans maximum. Elle couvre les frais de scolarité, une allocation mensuelle de 6 000 à 7 000 CNY, l'assurance santé, le voyage international et le visa. Les candidats doivent être nés après le 1er janvier 1992, maîtriser l'anglais ou le chinois et ne pas avoir la nationalité chinoise. Date limite de candidature : 28 février 2027 (heure de Pékin).",
+    "imageUrl": null,
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-30T01:51:41",
+    "slug": "bourse-doctorat-anso-cas-twas-unesco-chine-2027"
   },
   {
     "titre": "Bourses de doctorat du Président de l'Imperial College London",
@@ -7183,6 +8137,336 @@
     "imageUrl": null,
     "extrait_le": "2026-11-09T17:04:50",
     "slug": "bourse-global-sustainability-leaders-undergraduate-2027"
+  },
+  {
+    "titre": "Prix TWAS-Siwei Cheng en Sciences Économiques",
+    "seo_slug": "prix-twas-siwei-cheng-economie-2027",
+    "organisation": "TWAS (The World Academy of Sciences) - Fondation Siwei Cheng",
+    "montant": 10000,
+    "devise": "USD",
+    "type_financement": "prix scientifique (récompense en numéraire + plaque)",
+    "deadline": "2027-11-15",
+    "deadline_texte": "15 novembre 2027 (date limite de soumission des nominations en ligne)",
+    "niveau_etudes": [
+      "Doctorat",
+      "Chercheur senior",
+      "Scientifique établi"
+    ],
+    "domaines": [
+      "Sciences économiques",
+      "Économie du développement",
+      "Économie appliquée"
+    ],
+    "pays_eligibles": [
+      "Pays en développement du Sud"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais (plateforme de nomination en ligne en anglais)",
+    "documents_requis": [
+      "Coordonnées du proposant (nominator)",
+      "Coordonnées du candidat (nominee) et informations générales, incluant le pays de résidence et de travail des 10 dernières années",
+      "Domaine scientifique de la nomination (un seul domaine)",
+      "Citation suggérée (20-25 mots soulignant les réalisations scientifiques du candidat)",
+      "Déclaration de soutien expliquant les travaux du candidat, leur importance et leur caractère exceptionnel",
+      "Notice biographique du candidat en style narratif (avec détails sur tout séjour à l'étranger hors pays d'origine durant les 10 dernières années)",
+      "Projet prospectif décrivant les activités futures prévues pour renforcer les capacités scientifiques dans son pays ou un autre pays éligible",
+      "CV bref du candidat",
+      "Diplômes obtenus",
+      "Postes professionnels occupés",
+      "Brève information sur l'adhésion à des académies et sociétés savantes",
+      "Brève information sur les prix et distinctions reçus",
+      "Liste des 12 publications les plus significatives dans un format internationalement acceptable",
+      "Liste complète des publications du candidat (à téléverser séparément sur la plateforme en ligne)",
+      "Indice h Google Scholar, nombre de citations et lien vers la fiche ORCID",
+      "Coordonnées (notamment adresses email) de cinq référents couvrant une large distribution géographique",
+      "Autorisation du candidat pour le traitement de ses données personnelles (conformément à l'Art. 13 du Décret législatif italien 196/2003)",
+      "Rapports de référents (soumis uniquement via la plateforme en ligne, minimum 3 rapports significatifs requis)"
+    ],
+    "avantages": [
+      "Récompense de 10 000 USD en sciences économiques",
+      "Plaque commémorative",
+      "Remise officielle du prix lors d'une occasion spéciale, souvent coïncidant avec la Conférence générale de la TWAS"
+    ],
+    "eligibilite": [
+      "Être un scientifique économiste",
+      "Avoir vécu et travaillé dans un pays en développement pendant au moins 10 ans immédiatement avant la nomination",
+      "Répondre à au moins l'une des deux qualifications : réalisation de recherche scientifique en sciences économiques d'une importance exceptionnelle pour le développement de la pensée scientifique, OU contribution exceptionnelle à l'application des sciences économiques au développement durable",
+      "La contribution exceptionnelle peut être définie par rapport aux opportunités existantes et aux possibilités réalistes disponibles pour le candidat (s'applique particulièrement aux candidats de pays scientifiquement défavorisés)",
+      "Les membres de la TWAS ne sont PAS éligibles",
+      "Les auto-nominations et les nominations par des membres du jury ne sont PAS considérées"
+    ],
+    "procedure_etapes": [
+      "1. Vérifier l'éligibilité du candidat (scientifique économiste, 10 ans de résidence/travail dans un pays en développement, non-membre TWAS)",
+      "2. Préparer tous les documents requis en respectant les limites de caractères et formats (PDF uniquement, les fichiers Word ne sont pas acceptés)",
+      "3. Obtenir le consentement préalable des cinq référents avant de partager leurs noms et adresses email",
+      "4. Accéder à la plateforme de nomination en ligne et cliquer sur le bouton 'NEW NOMINATION'",
+      "5. Remplir le formulaire avec les coordonnées du proposant et du candidat",
+      "6. Renseigner le domaine scientifique, la citation suggérée et la déclaration de soutien",
+      "7. Téléverser la notice biographique narrative, le CV bref, les diplômes, les postes professionnels, les adhésions et distinctions",
+      "8. Téléverser la liste des 12 publications principales et la liste complète des publications séparément",
+      "9. Indiquer l'indice h Google Scholar, le nombre de citations et le lien ORCID",
+      "10. Saisir les coordonnées des cinq référents (les référents seront contactés par email par la TWAS)",
+      "11. Vérifier les données saisies via le bouton de vérification du menu (les champs manquants ou non acceptés apparaissent en rouge)",
+      "12. Soumettre la nomination complète avant le 15 novembre 2027",
+      "13. Le candidat devra soumettre en ligne son autorisation de traitement des données personnelles et son acceptation avant la date limite indiquée"
+    ],
+    "contacts": [
+      "awards@twas.org",
+      "+39 040 2240 3387"
+    ],
+    "liens_utiles": [
+      {
+        "label": "Plateforme de nouvelle nomination",
+        "url": "https://onlineforms.twas.org/apply/316"
+      },
+      {
+        "label": "Reprendre une nomination sauvegardée",
+        "url": "https://onlineforms.twas.org/"
+      },
+      {
+        "label": "Guide PDF - Conseils pour les candidats",
+        "url": "http://onlineforms.twas.org/documents/Applicants_tutorial.pdf"
+      },
+      {
+        "label": "Liste des pays en développement du Sud éligibles",
+        "url": "https://twas.org/developing-countries-south"
+      }
+    ],
+    "mots_cles": [
+      "prix TWAS Siwei Cheng",
+      "bourse sciences économiques",
+      "TWAS award economic sciences",
+      "prix scientifique pays en développement",
+      "récompense économie 10000 USD",
+      "nomination TWAS 2027",
+      "prix économiste pays du Sud",
+      "TWAS Siwei Cheng Award"
+    ],
+    "lien_candidature": "https://onlineforms.twas.org/apply/316",
+    "source_url": "https://twas.org/opportunity/twas-siwei-cheng-award-economic-sciences?fbclid=IwY2xjawWhNSBleHRuA2FlbQIxMABwZG9mAWJyaWQRMWVHYUVZZ2FEam9xMTFlYzNzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfN8Z7RiMAIpLtWP7vOfqTkdV6wWLjjPYD9pD3NjWNsuDyt5HdWnLO7dPwLdM_aem_1Zj3ZuR1-mE0giTz6gUVQg",
+    "statut": "ouvert",
+    "resume": "Le Prix TWAS-Siwei Cheng en Sciences Économiques récompense chaque année un économiste ayant vécu et travaillé dans un pays en développement pendant au moins dix ans, pour une contribution scientifique exceptionnelle au développement de la pensée économique ou à l'application des sciences économiques au développement durable. Financé par la Fondation Siwei Cheng de l'Université de l'Académie chinoise des sciences, ce prix d'un montant de 10 000 USD est accompagné d'une plaque et remis lors d'une occasion officielle, souvent en marge de la Conférence générale de la TWAS. Les nominations, ouvertes aux académies des sciences, conseils nationaux de recherche, universités et institutions scientifiques, doivent être soumises en ligne avant le 15 novembre 2027. Les candidatures de femmes scientifiques et de chercheurs issus de pays scientifiquement défavorisés sont particulièrement encouragées.",
+    "imageUrl": null,
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-30T01:55:01",
+    "slug": "prix-twas-siwei-cheng-economie-2027"
+  },
+  {
+    "titre": "Prix TWAS",
+    "seo_slug": "prix-twas-scientifiques-pays-en-developpement-2027",
+    "organisation": "The World Academy of Sciences (TWAS)",
+    "montant": 10000,
+    "devise": "USD",
+    "type_financement": "prix",
+    "deadline": "2027-11-15",
+    "deadline_texte": "15 novembre 2027",
+    "niveau_etudes": [],
+    "domaines": [
+      "Agriculture, Nutrition et Systèmes Alimentaires",
+      "Sciences Biologiques",
+      "Sciences Chimiques",
+      "Sciences de la Terre, du Climat et de l'Environnement",
+      "Sciences de l'Ingénierie",
+      "Sciences de l'Information et Technologies des Données",
+      "Sciences Mathématiques",
+      "Sciences Médicales et de la Santé",
+      "Physique, Astronomie et Sciences Spatiales",
+      "Sciences Sociales (à l'exclusion des Sciences Économiques), Humanités et Arts"
+    ],
+    "pays_eligibles": [
+      "Pays en développement du Sud"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais",
+    "documents_requis": [
+      "Formulaire de nomination en ligne",
+      "Coordonnées du proposant",
+      "Coordonnées du candidat et informations générales (y compris le pays de résidence et de travail au cours des 10 dernières années)",
+      "Domaine scientifique (un seul)",
+      "Citation suggérée (20-25 mots)",
+      "Déclaration de soutien",
+      "Biographie du candidat (style narratif)",
+      "Projet prospectif",
+      "CV bref du candidat",
+      "Diplômes obtenus",
+      "Postes professionnels",
+      "Informations sur l'adhésion à des académies et sociétés",
+      "Informations sur les prix et distinctions reçus",
+      "Liste des 12 publications les plus significatives",
+      "Liste complète des publications (à télécharger séparément)",
+      "Indice h de Google Scholar, nombre de citations et lien vers ORCID",
+      "Coordonnées de cinq référents",
+      "Autorisation du candidat pour le traitement des données personnelles"
+    ],
+    "avantages": [
+      "Prix de 10 000 USD",
+      "Plaque commémorative",
+      "Présentation lors d'une occasion spéciale (souvent la Conférence générale de la TWAS)"
+    ],
+    "eligibilite": [
+      "Scientifiques ayant travaillé et vécu dans un pays en développement pendant au moins dix ans immédiatement avant leur nomination",
+      "Réalisation de recherche scientifique d'une importance exceptionnelle pour le développement de la pensée scientifique OU contribution exceptionnelle à l'application de la science et de la technologie au développement durable",
+      "Les membres de la TWAS ne sont pas éligibles",
+      "Les nominations par des membres du jury dans les disciplines où ils servent ne seront pas considérées",
+      "Les auto-nominations ne seront pas considérées"
+    ],
+    "procedure_etapes": [
+      "1. Vérifier les conditions d'éligibilité",
+      "2. Préparer tous les documents requis",
+      "3. Remplir le formulaire de nomination en ligne (bouton 'NEW NOMINATION')",
+      "4. Sauvegarder et vérifier les données saisies",
+      "5. Soumettre la nomination avant le 15 novembre 2027"
+    ],
+    "contacts": [
+      "awards@twas.org"
+    ],
+    "liens_utiles": [
+      {
+        "label": "Formulaire de nomination en ligne",
+        "url": "https://onlineforms.twas.org/apply/316"
+      },
+      {
+        "label": "Reprendre une nomination sauvegardée",
+        "url": "https://onlineforms.twas.org/"
+      },
+      {
+        "label": "Guide de candidature (PDF)",
+        "url": "http://onlineforms.twas.org/documents/Applicants_tutorial.pdf"
+      },
+      {
+        "label": "Liste des pays en développement du Sud",
+        "url": "/developing-countries-south"
+      },
+      {
+        "label": "Liste des lauréats 1985–",
+        "url": "/recipients-twas-awards-and-prizes"
+      },
+      {
+        "label": "Prix TWAS-Siwei Cheng en Sciences Économiques",
+        "url": "/opportunity/twas-siwei-cheng-award-economic-sciences"
+      }
+    ],
+    "mots_cles": [
+      "prix TWAS",
+      "bourse scientifique",
+      "pays en développement",
+      "recherche scientifique",
+      "TWAS awards",
+      "prix scientifique international",
+      "financement recherche",
+      "scientifiques du Sud"
+    ],
+    "lien_candidature": "https://onlineforms.twas.org/apply/316",
+    "source_url": "https://twas.org/opportunity/twas-awards?fbclid=IwY2xjawWhNbxleHRuA2FlbQIxMABwZG9mAWJyaWQRMWVHYUVZZ2FEam9xMTFlYzNzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfRK6SObiZgRtnNB5_wB4TnGr-gIRKw9vC7vVkSQm_dk6N3eE85dBKzyeeCxM_aem_J_yFzyFTbuBodl2bL_0UgA",
+    "statut": "ouvert",
+    "resume": "Les Prix TWAS (anciennement Prix TWAS) récompensent des scientifiques individuels issus de pays en développement pour leur contribution exceptionnelle à la connaissance scientifique dans neuf domaines ou à l'application de la science et de la technologie au développement durable. Dix prix de 10 000 USD chacun sont décernés, accompagnés d'une plaque. Les candidats doivent avoir travaillé et vécu dans un pays en développement pendant au moins dix ans avant leur nomination. Les nominations sont acceptées jusqu'au 15 novembre 2027.",
+    "imageUrl": null,
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-30T01:57:19",
+    "slug": "prix-twas-scientifiques-pays-en-developpement-2027"
+  },
+  {
+    "titre": "Prix TWAS Apex",
+    "seo_slug": "prix-twas-apex-2029",
+    "organisation": "TWAS (The World Academy of Sciences)",
+    "montant": 100000,
+    "devise": "USD",
+    "type_financement": "prix",
+    "deadline": "2027-11-15",
+    "deadline_texte": "15 novembre 2027 (date limite de soumission des nominations en ligne)",
+    "niveau_etudes": [],
+    "domaines": [
+      "Science, technologie et innovation pour le développement durable",
+      "Solidarité et paix"
+    ],
+    "pays_eligibles": [
+      "Pays en développement du Sud"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais",
+    "documents_requis": [
+      "Coordonnées du proposant",
+      "Coordonnées du candidat (les auto-nominations ne sont pas acceptées) et informations générales sur le candidat, y compris le pays où il/elle a travaillé et vécu au cours des 10 dernières années",
+      "Brève citation suggérée (20 mots maximum) soulignant la réalisation scientifique exceptionnelle du candidat en science et technologie quantiques. Maximum 300 caractères (espaces inclus)",
+      "Déclaration de soutien d'environ 200 mots résumant les réalisations scientifiques du candidat. Maximum 3000 caractères (espaces inclus)",
+      "Rédaction narrative de 5 à 6 pages du candidat mettant en évidence ses principales réalisations scientifiques. Maximum 25000 caractères (espaces inclus)",
+      "Projet prospectif décrivant les activités futures prévues du candidat pour renforcer les capacités scientifiques dans son pays ou un autre pays éligible, et/ou promouvoir l'application de la science et de la technologie pour le développement durable. Maximum 10000 caractères (espaces inclus)",
+      "Informations sur le doctorat (diplôme, année, institution de délivrance)",
+      "Informations sur tout séjour à l'étranger au cours des dix dernières années. Maximum 5000 caractères (espaces inclus)",
+      "CV succinct du candidat. Maximum 20000 caractères (espaces inclus)",
+      "Liste de 20 publications les plus significatives du candidat au maximum",
+      "Liste complète des publications du candidat à télécharger séparément sur la plateforme en ligne",
+      "Informations sur les prix, distinctions et reconnaissances antérieurs reçus par le candidat",
+      "Indice h de Google Scholar et nombre de citations",
+      "Autorisation du candidat pour traiter ses données personnelles aux fins de sa nomination, conformément à l'article 13 du décret législatif italien 196/2003 (à soumettre uniquement via la plateforme en ligne)"
+    ],
+    "avantages": [
+      "Prix monétaire de 100 000 USD",
+      "Jeton commémoratif de reconnaissance",
+      "Certificat soulignant les principales contributions du lauréat à la science",
+      "Présentation lors d'une cérémonie spéciale organisée par la TWAS, souvent en coïncidence avec la Conférence générale de la TWAS"
+    ],
+    "eligibilite": [
+      "Être un scientifique individuel ayant démontré une excellence dans l'avancement de la science, de la technologie et de l'innovation pour le développement durable, la solidarité et la paix",
+      "Être ressortissant d'un pays en développement",
+      "Vivre et travailler dans le Sud global depuis au moins les 10 dernières années",
+      "Les réalisations scientifiques exceptionnelles d'importance internationale doivent avoir été effectuées dans des institutions de pays en développement",
+      "Les personnes ayant déjà reçu le Prix Trieste de la science ou le Prix TWAS-Lenovo de la science (tous deux administrés par la TWAS) ou d'autres prix internationaux prestigieux d'une valeur monétaire équivalente ou supérieure à celle du Prix TWAS Apex ne sont pas éligibles",
+      "Les auto-nominations et les nominations par des membres du jury ne sont pas acceptées",
+      "Les membres de la TWAS (Fellows) sont éligibles pour le Prix TWAS Apex"
+    ],
+    "procedure_etapes": [
+      "1. Vérifier les critères d'éligibilité du candidat",
+      "2. Préparer tous les documents requis en respectant les limites de caractères et les formats (PDF uniquement, les fichiers Word ne seront pas téléchargés)",
+      "3. Accéder à la plateforme de nomination en ligne et cliquer sur le bouton 'NEW NOMINATION'",
+      "4. Remplir le formulaire avec les coordonnées du proposant et du candidat, la citation, la déclaration de soutien, la rédaction narrative, le projet prospectif, les informations sur le doctorat, les séjours à l'étranger, le CV, la liste des publications, les prix antérieurs, l'indice h et le nombre de citations",
+      "5. Télécharger la liste complète des publications séparément sur la plateforme",
+      "6. Soumettre l'autorisation de traitement des données personnelles du candidat via la plateforme",
+      "7. Utiliser le bouton de vérification du formulaire pour s'assurer que tous les champs obligatoires sont remplis et que les données sont acceptées (les champs non acceptés ou manquants seront surlignés en rouge)",
+      "8. Corriger les champs en rouge et relancer la vérification jusqu'à ce que tout soit valide",
+      "9. Soumettre la nomination en ligne avant le 15 novembre 2027 (il est recommandé de ne pas attendre la date limite)"
+    ],
+    "contacts": [
+      "awards@twas.org",
+      "+39 040 2240 3387"
+    ],
+    "liens_utiles": [
+      {
+        "label": "Plateforme de nomination en ligne (nouvelle nomination)",
+        "url": "https://onlineforms.twas.org/apply/315"
+      },
+      {
+        "label": "Guide de candidature (PDF)",
+        "url": "http://onlineforms.twas.org/documents/Applicants_tutorial.pdf"
+      },
+      {
+        "label": "Liste des pays en développement du Sud",
+        "url": "https://twas.org/developing-countries-south"
+      }
+    ],
+    "mots_cles": [
+      "prix TWAS Apex",
+      "bourse scientifique",
+      "prix scientifique international",
+      "TWAS award",
+      "science technologie innovation",
+      "développement durable",
+      "pays en développement",
+      "Sud global",
+      "100000 USD",
+      "nomination scientifique"
+    ],
+    "lien_candidature": "https://onlineforms.twas.org/apply/315",
+    "source_url": "https://twas.org/opportunity/twas-apex-award?fbclid=IwY2xjawWhNkdleHRuA2FlbQIxMABwZG9mAWJyaWQRMWVHYUVZZ2FEam9xMTFlYzNzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEflUvYUqhKjgGzb8wX78dlg81n2DoJCZY7A3OSdN7WJB8DWIgBYpIt6FL8n1A_aem_92RdjprUZDm8pR0jp4g5Ag",
+    "statut": "ouvert",
+    "resume": "Le Prix TWAS Apex est l'une des plus prestigieuses distinctions décernées aux scientifiques des pays en développement. Doté d'une récompense de 100 000 USD, il honore un scientifique exceptionnel ayant contribué de manière remarquable à l'avancement de la science, de la technologie et de l'innovation pour le développement durable, la solidarité et la paix. Les candidats doivent être ressortissants d'un pays en développement et avoir vécu et travaillé dans le Sud global au moins ces 10 dernières années. Les nominations sont acceptées jusqu'au 15 novembre 2027 via la plateforme en ligne de la TWAS.",
+    "imageUrl": null,
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-30T01:59:21",
+    "slug": "prix-twas-apex-2029"
   },
   {
     "titre": "Bourse La Trobe High Achiever",
@@ -23656,6 +24940,113 @@
     "pdfLabel": null,
     "extrait_le": "2026-12-23T16:55:42",
     "slug": "bourse-ediss-master-erasmus-2026"
+  },
+  {
+    "titre": "École d'été Migration, Diversité et Discrimination : Approches Intersectionnelles",
+    "seo_slug": "ecole-ete-migration-diversite-discrimination-2027",
+    "organisation": "University of Groningen (RUG) & University of the Basque Country (EHU)",
+    "montant": 1500,
+    "devise": "EUR",
+    "type_financement": "bourse complète et partielle",
+    "deadline": null,
+    "deadline_texte": "Date limite non spécifiée dans le texte fourni (candidatures via le formulaire en ligne ; vérifier la page officielle)",
+    "niveau_etudes": [
+      "Master",
+      "Doctorat",
+      "Postdoctorat",
+      "Chercheur en début de carrière"
+    ],
+    "domaines": [
+      "Sociologie",
+      "Anthropologie",
+      "Sciences politiques",
+      "Études migratoires",
+      "Études religieuses",
+      "Études de genre",
+      "Sciences sociales",
+      "Sciences humaines"
+    ],
+    "pays_eligibles": [
+      "Pays-Bas (universités ENLIGHT)",
+      "Espagne (UAB - GRACE-ETN)",
+      "Pays à revenu faible ou intermédiaire",
+      "International (toutes nationalités selon catégorie de financement)"
+    ],
+    "age_maximum": null,
+    "langue_requise": "Anglais",
+    "documents_requis": [
+      "Curriculum Vitae (max. 2 pages)",
+      "Lettre de motivation (max. 1 page) précisant pourquoi vous souhaitez rejoindre l'école, ce que vous apporterez et ce que vous espérez apprendre"
+    ],
+    "avantages": [
+      "10 places entièrement financées pour participants des universités ENLIGHT : frais de voyage en classe économique (jusqu'à 500 €), hébergement en logement étudiant, frais d'inscription, supports de cours, pauses café, 5 déjeuners et 2 dîners",
+      "3 places entièrement financées pour participants de l'institution partenaire non-ENLIGHT GRACE-ETN (UAB) : frais de voyage (jusqu'à 500 €), hébergement, frais d'inscription, supports, pauses café, 5 déjeuners et 2 dîners",
+      "5 places entièrement financées pour étudiants dont l'université d'origine est située dans un pays à revenu faible ou intermédiaire : frais de voyage (jusqu'à 1500 €), hébergement, supports, pauses café, 5 déjeuners et 2 dîners",
+      "6 places partiellement financées : frais de voyage (jusqu'à 500 €), frais d'inscription, supports, pauses café, 5 déjeuners et 2 dîners inclus ; hébergement à la charge du participant",
+      "Aucun frais d'inscription (financement tiers d'Enlight)",
+      "Certificat de participation (28 heures de charge de travail)",
+      "Badge académique / Proof of Competence (crédential numérique via la plateforme EduBadges de SURF)",
+      "Intégration au réseau d'alumni GRACE-ETN",
+      "Possibilité de demande de reconnaissance de crédits auprès de l'institution d'origine"
+    ],
+    "eligibilite": [
+      "Avoir au minimum commencé son programme de Master au moment de la candidature",
+      "Maîtrise suffisante de l'anglais pour participer activement aux discussions et présenter son travail",
+      "Candidats des sciences sociales et humaines priorisés",
+      "Familiarité de base avec la recherche académique",
+      "Intérêt pour les perspectives interdisciplinaires sur la migration, la diversité, la discrimination et la participation culturelle",
+      "Motivation à s'engager de manière critique dans les débats théoriques, études de cas empiriques et discussions entre pairs",
+      "Public cible : étudiants de Master, doctorants, postdoctorants et chercheurs en début de carrière"
+    ],
+    "procedure_etapes": [
+      "1. Remplir le formulaire de candidature en ligne",
+      "2. Téléverser le Curriculum Vitae (max. 2 pages)",
+      "3. Téléverser la lettre de motivation (max. 1 page)",
+      "4. Préparer 8 heures de lecture préalable (littérature sélectionnée sur religion, équité et justice environnementale)",
+      "5. Participer aux 5 jours intensifs (12-16 juillet 2027, Bilbao, Espagne)",
+      "6. Présenter et discuter son propre travail lors des sessions en petits groupes",
+      "7. Réaliser le devoir final pour obtenir le Proof of Competence (badge numérique)"
+    ],
+    "contacts": [
+      "Manoela Carpenedo",
+      "Julia Martínez-Ariño",
+      "grace-etn rug.nl"
+    ],
+    "liens_utiles": [
+      {
+        "label": "Page officielle de l'école d'été",
+        "url": "https://www.rug.nl/education/summer-winter-schools/religion-equity-environmental-justice/?lang=en"
+      },
+      {
+        "label": "Comment postuler (formulaire en ligne)",
+        "url": "https://www.rug.nl/education/summer-winter-schools/religion-equity-environmental-justice/#application"
+      },
+      {
+        "label": "Écoles d'été de l'Université de Groningen",
+        "url": "https://www.rug.nl/education/summer-winter-schools/"
+      }
+    ],
+    "mots_cles": [
+      "école d'été migration",
+      "bourse diversité discrimination",
+      "école d'été Groningen",
+      "approches intersectionnelles",
+      "bourse études migration Espagne",
+      "école d'été Bilbao 2027",
+      "bourse sciences sociales",
+      "GRACE-ETN",
+      "ENLIGHT bourse",
+      "école d'été religion diversité"
+    ],
+    "lien_candidature": "https://www.rug.nl/education/summer-winter-schools/religion-equity-environmental-justice/#application",
+    "source_url": "https://www.rug.nl/education/summer-winter-schools/religion-equity-environmental-justice/?lang=en&fbclid=IwY2xjawWhP71leHRuA2FlbQIxMABwZG9mAWJyaWQRMWVHYUVZZ2FEam9xMTFlYzNzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf2FK7dzmTmzRghSXST3A38iHh2uAKAref8e3mhFd_h4-tAVnqoXlEv71i-KY_aem_ZmFrZWR1bW15MTZieXRlcw",
+    "statut": "ouvert",
+    "resume": "L'Université de Groningen et l'Université du Pays basque (EHU) organisent une école d'été intensive de cinq jours à Bilbao (12-16 juillet 2027) consacrée à la migration, la diversité culturelle et religieuse et la discrimination, à travers des approches intersectionnelles et interdisciplinaires. Ouverte aux étudiants de Master, doctorants, postdoctorants et chercheurs en début de carrière, elle combine conférences interactives, ateliers méthodologiques et présentations de recherche. 24 places sont disponibles, dont 18 entièrement financées (voyage jusqu'à 500 € ou 1500 €, hébergement, frais, repas) et 6 partiellement financées. Les candidats doivent soumettre un CV (2 pages max) et une lettre de motivation (1 page max) via le formulaire en ligne.",
+    "imageUrl": null,
+    "pdfUrl": null,
+    "pdfLabel": null,
+    "extrait_le": "2026-12-30T02:38:32",
+    "slug": "ecole-ete-migration-diversite-discrimination-2027"
   },
   {
     "titre": "Master conjoint Erasmus Mundus en biodiversité animale et génomique (EMABG)",
